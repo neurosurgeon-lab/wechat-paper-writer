@@ -1,0 +1,800 @@
+# JCR 2025：O
+
+[返回索引](README.md)
+
+## Journals
+
+| Journal name | Abbreviated journal | ISSN | eISSN | Editions | 2025 JIF | JIF quartile | JIF percentile | JIF rank |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OASIS-Observatorio de Analisis de los Sistemas Internacionales | OASIS-OBS ANAL SIST | 1657-7558 | 2346-2132 | ESCI | 0.4 | Q4 | 14.2 | 149/173 |
+| Obere Extremitaet-Schulter-Ellenbogen-Hand-Upper Extremity-Shoulder Elbow Hand | OBERE EXTREMITAET-SC | 1862-6599 | 1862-6602 | ESCI | 0.2 | Q4 | 2.4 | 144/147 |
+| Obesities | OBESITIES-BASEL | N/A | 2673-4168 | ESCI | 1.6 | Q4 | 20.6 | 91/114 |
+| Obesity | OBESITY | 1930-7381 | 1930-739X | SCIE | 4.9 | Q1 | 75.9 | 28/114 |
+| Obesity Facts | OBESITY FACTS | 1662-4025 | 1662-4033 | SCIE | 4.1 | Q2 | 68.9 | 36/114 |
+| Obesity Pillars | OBES PILLARS | N/A | 2667-3681 | ESCI | 5.3 | Q1 | 88.8 | 38/336 |
+| Obesity Research &amp; Clinical Practice | OBES RES CLIN PRACT | 1871-403X | 1878-0318 | SCIE | 2.4 | Q3 | 36.4 | 73/114 |
+| Obesity Reviews | OBES REV | 1467-7881 | 1467-789X | SCIE | 7.6 | Q1 | 90.7 | 19/198 |
+| Obesity Science &amp; Practice | OBES SCI PRACT | 2055-2238 | 2055-2238 | ESCI | 2.5 | Q3 | 34.6 | 130/198 |
+| OBESITY SURGERY | OBES SURG | 0960-8923 | 1708-0428 | SCIE | 3.4 | Q1 | 85.2 | 48/321 |
+| OBETS-Revista de Ciencias Sociales | OBETS-REV CIENC SOC | 1989-1385 | 1989-1385 | ESCI | 0.8 | Q3 | 43.8 | 155/275 |
+| Obra Digital-Revista de Comunicacion | OBRA DIGIT-REV COMUN | 2014-5039 | 2014-5039 | ESCI | 0.4 | Q4 | 18.3 | 186/227 |
+| Obrabotka Metallov-Metal Working and Material Science | OBRAB METALLOV | 1994-6309 | 2541-819X | ESCI | 0.4 | Q4 | 7.7 | 90/97 |
+| Obradoiro de Historia Moderna | OBRADOIRO HIST MOD | 1133-0481 | 2340-0013 | ESCI | 0.7 | Q1 | 87.4 | 70/553 |
+| Obrana a Strategie-Defence &amp; Strategy | OBRANA STRAT | 1214-6463 | 1802-7199 | ESCI | 1.0 | Q3 | 37.2 | 209/332 |
+| Obrazovanie i Nauka-Education and Science | OBRAZOVANIE NAUKA | 1994-5639 | 2310-5828 | ESCI | 0.5 | Q4 | 21.0 | 601/760 |
+| Observar | OBSERVAR | 1988-5105 | 1988-5105 | ESCI | 0.5 | N/A | N/A | N/A |
+| Observatorio Medioambiental | OBS MEDIOAMBIENT | 1139-1987 | 1988-3277 | ESCI | 0.1 | Q4 | 1.7 | 199/202 |
+| OBSERVATORY | OBSERVATORY | 0029-7704 | N/A | SCIE | 1.3 | Q3 | 27.3 | 63/86 |
+| Obstetric Medicine | OBSTET MED | 1753-495X | 1753-4968 | ESCI | 0.7 | Q4 | 12.9 | 125/143 |
+| OBSTETRICAL &amp; GYNECOLOGICAL SURVEY | OBSTET GYNECOL SURV | 0029-7828 | 1533-9866 | SCIE | 4.7 | Q1 | 92.0 | 12/143 |
+| Obstetrician &amp; Gynaecologist | OBSTET GYNAECOL | 1467-2561 | 1744-4667 | ESCI | 1.3 | Q4 | 23.4 | 110/143 |
+| Obstetrics &amp; Gynecology Science | OBSTET GYNECOL SCI | 2287-8572 | 2287-8580 | ESCI | 2.5 | Q2 | 63.3 | 53/143 |
+| OBSTETRICS AND GYNECOLOGY | OBSTET GYNECOL | 0029-7844 | 0029-7844 | SCIE | 5.1 | Q1 | 93.4 | 10/143 |
+| OBSTETRICS AND GYNECOLOGY CLINICS OF NORTH AMERICA | OBSTET GYN CLIN N AM | 0889-8545 | 1558-0474 | SCIE | 1.9 | Q3 | 41.6 | 84/143 |
+| Obstetrics and Gynecology International | OBSTET GYNECOL INT | 1687-9589 | 1687-9597 | ESCI | 2.1 | Q2 | 51.4 | 70/143 |
+| Occasional Papers on Religion in Eastern Europe | OCCAS PAP RELIG E EU | N/A | 2693-2229 | ESCI | 0.3 | N/A | N/A | N/A |
+| OCCUPATIONAL AND ENVIRONMENTAL MEDICINE | OCCUP ENVIRON MED | 1351-0711 | 1470-7926 | SCIE | 3.2 | Q2 | 73.0 | 120/443 |
+| Occupational Health Science | OCCUP HEALTH SCI | 2367-0134 | 2367-0142 | ESCI | 2.4 | Q2 | 56.5 | 193/443 |
+| OCCUPATIONAL MEDICINE-OXFORD | OCCUP MED-OXFORD | 0962-7480 | 1471-8405 | SCIE | 2.4 | Q2 | 56.5 | 193/443 |
+| OCCUPATIONAL THERAPY IN HEALTH CARE | OCCUP THER HEALTH CA | 0738-0577 | 1541-3098 | ESCI | 0.9 | Q4 | 18.6 | 143/175 |
+| Occupational Therapy in Mental Health | OCCUP THER MENT HEAL | 0164-212X | 1541-3101 | ESCI | 0.8 | Q4 | 14.0 | 151/175 |
+| Occupational Therapy International | OCCUP THER INT | 0966-7903 | 1557-0703 | SCIE, SSCI | 2.2 | Q2 | 67.1 | 58/175 |
+| OCEAN &amp; COASTAL MANAGEMENT | OCEAN COAST MANAGE | 0964-5691 | 1873-524X | SCIE | 5.9 | Q1 | 94.8 | 4/67 |
+| Ocean and Coastal Research | OCEAN COAST RES | N/A | 2675-2824 | SCIE | 1.3 | Q3 | 37.5 | 78/124 |
+| OCEAN DEVELOPMENT AND INTERNATIONAL LAW | OCEAN DEV INT LAW | 0090-8320 | 1521-0642 | SSCI | 1.9 | Q1 | 86.1 | 62/443 |
+| OCEAN DYNAMICS | OCEAN DYNAM | 1616-7341 | 1616-7228 | SCIE | 2.5 | Q2 | 59.0 | 28/67 |
+| Ocean Engineering | OCEAN ENG | 0029-8018 | 1873-5258 | SCIE | 6.3 | Q1 | 98.1 | 1/26 |
+| OCEAN MODELLING | OCEAN MODEL | 1463-5003 | 1463-5011 | SCIE | 3.1 | Q2 | 73.9 | 18/67 |
+| Ocean Science | OCEAN SCI | 1812-0784 | 1812-0792 | SCIE | 3.9 | Q1 | 88.8 | 8/67 |
+| Ocean Science Journal | OCEAN SCI J | 1738-5261 | 2005-7172 | SCIE | 1.5 | Q3 | 44.0 | 70/124 |
+| Ocean Systems Engineering-An International Journal | OCEAN SYST ENG | 2093-6702 | 2093-677X | ESCI | 1.0 | Q4 | 8.3 | 17/18 |
+| Ocean Yearbook | OCEAN YEARB | 0191-8575 | 2211-6001 | ESCI | 1.0 | Q4 | 13.1 | 176/202 |
+| Ocean-Land-Atmosphere Research | OCEAN LAND ATMOS RES | N/A | 2771-0378 | ESCI | 5.4 | Q1 | 91.8 | 6/67 |
+| OCEANIA | OCEANIA | 0029-8077 | 1834-4461 | SSCI | 0.6 | Q3 | 33.2 | 96/143 |
+| OCEANIC LINGUISTICS | OCEAN LINGUIST | 0029-8115 | 1527-9421 | AHCI | 0.5 | N/A | N/A | N/A |
+| OCEANOGRAPHY | OCEANOGRAPHY | 1042-8275 | 1042-8275 | SCIE | 2.7 | Q2 | 66.4 | 23/67 |
+| OCEANOLOGIA | OCEANOLOGIA | 0078-3234 | 2300-7370 | SCIE | 2.6 | Q2 | 64.9 | 24/67 |
+| OCEANOLOGICAL AND HYDROBIOLOGICAL STUDIES | OCEANOL HYDROBIOL ST | 1730-413X | 1897-3191 | SCIE | 0.8 | Q4 | 11.2 | 60/67 |
+| OCEANOLOGY | OCEANOLOGY+ | 0001-4370 | 1531-8508 | SCIE | 0.7 | Q4 | 9.7 | 61/67 |
+| Oceans-Switzerland | OCEANS-BASEL | N/A | 2673-1924 | ESCI | 2.5 | Q2 | 74.6 | 32/124 |
+| Ochrona Przed Korozja | OCHR PRZED KOROZ | 0473-7733 | 2449-9501 | ESCI | 0.4 | Q4 | 2.0 | 463/472 |
+| Ochsner Journal | OCHSNER J | 1524-5012 | 2831-4107 | ESCI | 1.5 | Q2 | 56.1 | 148/336 |
+| OCL-Oilseeds and Fats Crops and Lipids | OCL OILS FAT CROP LI | 2272-6977 | 2257-6614 | ESCI | 1.6 | Q3 | 45.5 | 73/133 |
+| Ocnos-Journal of Reading Research | OCNOS | 1885-446X | 2254-9099 | ESCI | 0.8 | Q3 | 30.6 | 528/760 |
+| OCTOBER | OCTOBER | 0162-2870 | 1536-013X | AHCI | 0.2 | N/A | N/A | N/A |
+| OCULAR IMMUNOLOGY AND INFLAMMATION | OCUL IMMUNOL INFLAMM | 0927-3948 | 1744-5078 | SCIE | 1.7 | Q3 | 39.3 | 60/98 |
+| Ocular Oncology and Pathology | OCUL ONCOL PATHOL | 2296-4681 | 2296-4657 | ESCI | 1.2 | Q4 | 23.0 | 76/98 |
+| Ocular Surface | OCUL SURF | 1542-0124 | 1937-5913 | SCIE | 6.6 | Q1 | 94.4 | 6/98 |
+| ODONATOLOGICA | ODONATOLOGICA | 0375-0183 | 0375-0183 | SCIE | 0.5 | Q4 | 10.5 | 99/110 |
+| Odontoestomatologia | ODONTOESTOMATOLOGIA | 0797-0374 | 1688-9339 | ESCI | 0.3 | Q4 | 8.2 | 152/165 |
+| Odontology | ODONTOLOGY | 1618-1247 | 1618-1255 | SCIE | 2.6 | Q2 | 66.4 | 56/165 |
+| Odovtos International Journal of Dental Sciences | ODOVTOS INT J DENT S | 1659-1046 | 2215-3411 | ESCI | 0.9 | Q4 | 19.7 | 133/165 |
+| OECOLOGIA | OECOLOGIA | 0029-8549 | 1432-1939 | SCIE | 2.5 | Q2 | 50.5 | 102/205 |
+| Oeconomia Copernicana | OECON COPERNIC | 2083-1277 | 2353-1827 | SSCI | 13.8 | Q1 | 99.9 | 1/626 |
+| Oeconomia-History Methodology Philosophy | OECONOMIA | 2113-5207 | 2269-8450 | ESCI | 0.7 | Q4 | 23.7 | 478/626 |
+| OENO One | OENO ONE | N/A | 2494-1271 | SCIE | 3.0 | Q2 | 72.2 | 13/45 |
+| OFIOLITI | OFIOLITI | 0391-2612 | N/A | SCIE | 0.5 | Q4 | 13.9 | 53/61 |
+| Ogigia-Revista Electronica de Estudios Hispanicos | OGIGIA | 1887-3731 | 1887-3731 | ESCI | 0.4 | N/A | N/A | N/A |
+| Oido Pensante | OIDO PENSANTE | 2250-7116 | 2250-7116 | ESCI | 0.4 | N/A | N/A | N/A |
+| OIKOS | OIKOS | 0030-1299 | 1600-0706 | SCIE | 3.0 | Q2 | 63.7 | 75/205 |
+| Oil Crop Science | OIL CROP SCI | 2096-2428 | 2666-626X | ESCI | 4.4 | Q1 | 82.3 | 51/285 |
+| OIL SHALE | OIL SHALE | 0208-189X | 1736-7492 | SCIE | 1.9 | Q2 | 52.3 | 11/22 |
+| OLBA | OLBA | 1301-7667 | N/A | AHCI | 0.1 | N/A | N/A | N/A |
+| Olho d Agua | OLHO AGUA | 2177-3807 | 2177-3807 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| OMEGA-INTERNATIONAL JOURNAL OF MANAGEMENT SCIENCE | OMEGA-INT J MANAGE S | 0305-0483 | 1873-5274 | SSCI; SCIE | 6.9 | Q1 | 89.4 | 12/109 |
+| OMEGA-JOURNAL OF DEATH AND DYING | OMEGA-J DEATH DYING | 0030-2228 | 1541-3764 | SSCI | 1.5 | Q3 | 44.4 | 124/222 |
+| OMICS-A JOURNAL OF INTEGRATIVE BIOLOGY | OMICS | 1536-2310 | 1557-8100 | SCIE | 2.0 | Q3 | 32.0 | 131/192 |
+| On the Horizon | HORIZON-UK | 1074-8121 | 2054-1708 | ESCI | 1.6 | Q2 | 56.3 | 333/760 |
+| On the Waterfront | WATERFRONT | 1139-7365 | 1139-7365 | ESCI | 0.4 | N/A | N/A | N/A |
+| Onati Socio-Legal Series | ONATI SOCIO-LEGAL S | N/A | 2079-5971 | ESCI | 0.6 | Q2 | 50.5 | 220/443 |
+| ONCOGENE | ONCOGENE | 0950-9232 | 1476-5594 | SCIE | 9.1 | Q1 | 94.5 | 11/192 |
+| Oncogenesis | ONCOGENESIS | 2157-9024 | 2157-9024 | SCIE | 6.0 | Q1 | 80.9 | 64/333 |
+| OncoImmunology | ONCOIMMUNOLOGY | 2162-402X | 2162-402X | SCIE | 6.2 | Q1 | 82.1 | 60/333 |
+| Oncologie | ONCOLOGIE | 1292-3818 | 1765-2839 | SCIE | 2.1 | Q3 | 29.3 | 236/333 |
+| ONCOLOGIST | ONCOLOGIST | 1083-7159 | 1549-490X | SCIE | 4.7 | Q2 | 71.0 | 97/333 |
+| ONCOLOGY | ONCOLOGY-BASEL | 0030-2414 | 1423-0232 | SCIE | 1.9 | Q4 | 22.4 | 259/333 |
+| Oncology and Therapy | ONCOL THER | 2366-1070 | 2366-1089 | ESCI | 3.4 | Q2 | 55.7 | 148/333 |
+| Oncology in Clinical Practice | ONCOL CLIN PRACT | 2450-1654 | 2450-6478 | ESCI | 0.5 | Q4 | 5.0 | 317/333 |
+| Oncology Letters | ONCOL LETT | 1792-1074 | 1792-1082 | SCIE | 2.1 | Q3 | 29.3 | 236/333 |
+| ONCOLOGY NURSING FORUM | ONCOL NURS FORUM | 0190-535X | 1538-0688 | SCIE, SSCI; SCIE | 1.7 | Q3 | 45.6 | 106/194 |
+| ONCOLOGY REPORTS | ONCOL REP | 1021-335X | 1791-2431 | SCIE | 4.7 | Q2 | 71.0 | 97/333 |
+| ONCOLOGY RESEARCH | ONCOL RES | 0965-0407 | 1555-3906 | SCIE | 4.6 | Q2 | 69.8 | 101/333 |
+| Oncology Research and Treatment | ONCOL RES TREAT | 2296-5270 | 2296-5262 | SCIE | 1.4 | Q4 | 14.0 | 287/333 |
+| Oncology Reviews | ONCOL REV | 1970-5565 | 1970-5557 | ESCI | 4.0 | Q2 | 65.3 | 116/333 |
+| ONCOLOGY-NEW YORK | ONCOLOGY-NY | 0890-9091 | 2767-7389 | SCIE | 2.0 | Q4 | 25.1 | 250/333 |
+| OncoTargets and Therapy | ONCOTARGETS THER | 1178-6930 | 1178-6930 | SCIE | 2.4 | Q3 | 35.9 | 214/333 |
+| ONDERSTEPOORT JOURNAL OF VETERINARY RESEARCH | ONDERSTEPOORT J VET | 0030-2465 | 2219-0635 | SCIE | 1.6 | Q2 | 55.6 | 76/170 |
+| One Earth | ONE EARTH | 2590-3330 | 2590-3322 | SCIE; SSCI | 15.5 | Q1 | 98.3 | 4/202 |
+| One Ecosystem | ONE ECOSYSTEM | N/A | 2367-8194 | ESCI | 1.9 | Q3 | 38.3 | 127/205 |
+| One Health | ONE HEALTH-AMSTERDAM | N/A | 2352-7714 | SCIE | 5.3 | Q1 | 90.0 | 45/443 |
+| One Health Advances | ONE HEALTH ADV | N/A | 2731-9970 | ESCI | 5.0 | Q1 | 88.1 | 53/443 |
+| One Health Outlook | ONE HEALTH OUTLOOK | 2524-4655 | 2524-4655 | ESCI | 5.9 | Q1 | 92.4 | 34/443 |
+| Onkologie | ONKOLOGIE-GER | 2731-7226 | 2731-7234 | SCIE | 0.2 | Q4 | 2.3 | 326/333 |
+| Onkologija | ONKOLOGIJA | 1408-1741 | 1581-3215 | ESCI | 0.1 | Q4 | 0.8 | 331/333 |
+| Onkourologiya | ONKOUROLOGIYA | 1726-9776 | 1996-1812 | ESCI | 0.1 | Q4 | 0.8 | 331/333 |
+| ONLINE INFORMATION REVIEW | ONLINE INFORM REV | 1468-4527 | 1468-4535 | SCIE; SSCI | 3.8 | Q1 | 79.4 | 36/172 |
+| Online Journal of Communication and Media Technologies | ONLINE J COMMUN MEDI | 1986-3497 | 1986-3497 | ESCI | 2.3 | Q2 | 72.9 | 62/227 |
+| Online Journal of Public Health Informatics | ONLINE J PUBLIC HLTH | N/A | 1947-2579 | ESCI | 1.4 | Q4 | 21.4 | 153/194 |
+| Online Learning | ONLINE LEARN | 2472-5749 | 2472-5730 | ESCI | 3.1 | Q1 | 84.1 | 121/760 |
+| Online Social Networks and Media | ONLINE SOC NETW MED | N/A | 2468-6964 | ESCI | 3.6 | Q1 | 92.2 | 22/275 |
+| Onoma | ONOMA | 0078-463X | 1783-1644 | ESCI | 0.2 | Q4 | 9.1 | 284/312 |
+| Onomazein | ONOMAZEIN | 0717-1285 | 0718-5758 | AHCI; SSCI | 0.3 | Q4 | 15.5 | 264/312 |
+| OPEC Energy Review | OPEC ENERGY REV | 1753-0229 | 1753-0237 | ESCI | 2.3 | Q2 | 66.5 | 210/626 |
+| Open Access Emergency Medicine | OPEN ACCESS EMERG M | 1179-1500 | 1179-1500 | ESCI | 1.7 | Q2 | 53.6 | 26/55 |
+| Open Access Journal of Clinical Trials | OPEN ACCESS J CLIN T | 1179-1519 | 1179-1519 | ESCI | 0.8 | Q4 | 14.9 | 163/191 |
+| Open Access Journal of Contraception | OPEN ACCESS J CONTR | N/A | 1179-1527 | ESCI | 2.8 | Q2 | 73.1 | 39/143 |
+| Open Access Journal of Sports Medicine | OPEN ACCESS J SPORTS | 1179-1543 | 1179-1543 | ESCI | 2.1 | Q2 | 52.6 | 65/136 |
+| Open Access Rheumatology-Research and Reviews | OPEN ACCESS RHEUMATO | 1179-156X | 1179-156X | ESCI | 3.4 | Q2 | 68.1 | 19/58 |
+| Open Agriculture | OPEN AGRIC | 2391-9531 | 2391-9531 | ESCI | 1.7 | Q2 | 57.4 | 41/95 |
+| Open Archaeology | OPEN ARCHAEOL | 2300-6560 | 2300-6560 | AHCI | 1.3 | N/A | N/A | N/A |
+| Open Astronomy | OPEN ASTRON | N/A | 2543-6376 | SCIE | 0.5 | Q4 | 7.6 | 80/86 |
+| Open Biology | OPEN BIOL | N/A | 2046-2441 | SCIE | 3.1 | Q3 | 41.6 | 192/328 |
+| Open Cardiovascular Medicine Journal | OPEN CARDIOVASC MED | N/A | 1874-1924 | ESCI | 0.5 | Q4 | 9.5 | 215/237 |
+| Open Ceramics | OPEN CERAM | 2666-5395 | 2666-5395 | ESCI | 3.4 | Q1 | 77.9 | 8/34 |
+| Open Chemistry | OPEN CHEM | 2391-5420 | 2391-5420 | SCIE | 2.4 | Q3 | 40.6 | 149/250 |
+| Open Computer Science | OPEN COMPUT SCI | 2299-1093 | 2299-1093 | ESCI | 1.2 | Q3 | 34.6 | 96/146 |
+| Open Cultural Studies | OPEN CULT STUD | 2451-3474 | 2451-3474 | ESCI | 0.4 | Q3 | 35.6 | 43/66 |
+| Open Dentistry Journal | OPEN DENT J | 1874-2106 | 1874-2106 | ESCI | 0.9 | Q4 | 19.7 | 133/165 |
+| OPEN ECONOMIES REVIEW | OPEN ECON REV | 0923-7992 | 1573-708X | SSCI | 0.9 | Q3 | 29.5 | 442/626 |
+| Open Engineering | OPEN ENG | 2391-5439 | 2391-5439 | ESCI | 1.4 | Q3 | 42.4 | 103/178 |
+| Open Forum Infectious Diseases | OPEN FORUM INFECT DI | 2328-8957 | 2328-8957 | SCIE | 3.8 | Q2 | 71.3 | 41/141 |
+| Open Geosciences | OPEN GEOSCI | 2391-5447 | 2391-5447 | SCIE | 1.7 | Q3 | 34.2 | 171/259 |
+| Open Heart | OPEN HEART | 2053-3624 | 2053-3624 | ESCI | 3.1 | Q2 | 61.8 | 91/237 |
+| Open House International-Sustainable &amp; Smart Architecture and Urban Studies | OPEN HOUSE INT | 0168-2601 | 2633-9838 | AHCI; SSCI | 2.5 | Q2 | 61.0 | 34/86 |
+| Open Insight | OPEN INSIGHT | 2007-2406 | 2395-8936 | ESCI | 0.1 | N/A | N/A | N/A |
+| Open Learning | OPEN LEARN | 0268-0513 | 1469-9958 | ESCI | 2.4 | Q2 | 74.9 | 191/760 |
+| Open Library of Humanities | OPEN LIBR HUMANIT | N/A | 2056-6700 | ESCI | 0.6 | N/A | N/A | N/A |
+| Open Life Sciences | OPEN LIFE SCI | 2391-5412 | 2391-5412 | SCIE | 2.3 | Q2 | 61.8 | 41/106 |
+| Open Linguistics | OPEN LINGUIST | 2300-9969 | 2300-9969 | ESCI | 0.8 | Q3 | 37.3 | 196/312 |
+| Open Mathematics | OPEN MATH | 2391-5455 | 2391-5455 | SCIE | 0.8 | Q2 | 56.4 | 215/492 |
+| Open Medicine | OPEN MED-WARSAW | 2391-5463 | 2391-5463 | SCIE | 1.8 | Q2 | 62.4 | 127/336 |
+| Open Mind-Discoveries in Cognitive Science | OPEN MIND-CAMBRIDGE | N/A | 2470-2986 | ESCI | 2.9 | Q2 | 70.7 | 31/104 |
+| Open Ophthalmology Journal | OPEN OPHTHALMOL J | 1874-3641 | 1874-3641 | ESCI | 0.6 | Q4 | 7.7 | 91/98 |
+| Open Philosophy | OPEN PHILOS | N/A | 2543-8875 | ESCI | 0.2 | N/A | N/A | N/A |
+| Open Physics | OPEN PHYS | 2391-5471 | 2391-5471 | SCIE | 2.8 | Q2 | 68.3 | 36/112 |
+| Open Praxis | OPEN PRAX | 2304-070X | 2304-070X | ESCI | 5.0 | Q1 | 93.9 | 47/760 |
+| OPEN SYSTEMS &amp; INFORMATION DYNAMICS | OPEN SYST INF DYN | 1230-1612 | 1793-7191 | SCIE | 1.4 | Q2 | 53.8 | 79/170 |
+| Open Theology | OPEN THEOL | 2300-6579 | 2300-6579 | ESCI | 0.7 | N/A | N/A | N/A |
+| Open Veterinary Journal | OPEN VET J | 2226-4485 | 2218-6050 | ESCI | 1.6 | Q2 | 55.6 | 76/170 |
+| OPERA | OPERA | 0030-3526 | 0030-3526 | AHCI | 0.1 | N/A | N/A | N/A |
+| OPERA QUARTERLY | OPERA QUART | 0736-0053 | 1476-2870 | AHCI | 0.1 | N/A | N/A | N/A |
+| Opera-Colombia | OPERA-COLOMB | 1657-8651 | 2346-2159 | ESCI | 0.1 | Q4 | 1.5 | 96/97 |
+| Operational Research | OPER RES-GER | 1109-2858 | 1866-1505 | SCIE | 3.0 | Q2 | 63.8 | 40/109 |
+| Operations and Supply Chain Management-An International Journal | OPER SUPPLY CHAIN MA | 1979-3561 | 2579-9363 | ESCI | 2.2 | Q3 | 37.9 | 265/426 |
+| Operations Management Research | OPER MANAGE RES | 1936-9735 | 1936-9743 | SSCI | 6.2 | Q1 | 80.9 | 82/426 |
+| OPERATIONS RESEARCH | OPER RES | 0030-364X | N/A | SSCI; SCIE | 3.0 | Q2 | 63.8 | 40/109 |
+| Operations Research and Decisions | OPER RES DECIS | 2081-8858 | 2391-6060 | ESCI | 1.3 | Q4 | 17.0 | 91/109 |
+| Operations Research for Health Care | OPER RES HEALTH CARE | 2211-6923 | 2211-6923 | ESCI | 1.5 | Q4 | 24.0 | 148/194 |
+| OPERATIONS RESEARCH LETTERS | OPER RES LETT | 0167-6377 | 1872-7468 | SCIE | 1.0 | Q4 | 10.6 | 98/109 |
+| Operations Research Perspectives | OPER RES PERSPECT | N/A | 2214-7160 | SCIE | 3.3 | Q2 | 65.6 | 38/109 |
+| OPERATIVE DENTISTRY | OPER DENT | 0361-7734 | 1559-2863 | SCIE | 2.3 | Q2 | 59.7 | 67/165 |
+| Operative Neurosurgery | OPER NEUROSURG | 2332-4252 | 2332-4260 | SCIE | 1.6 | Q3 | 45.3 | 176/321 |
+| Operative Orthopadie und Traumatologie | OPER ORTHOP TRAUMATO | 0934-6694 | 1439-0981 | SCIE | 1.1 | Q4 | 24.8 | 111/147 |
+| Operative Techniques in Orthopaedics | OPER TECH ORTHOP | 1048-6666 | 1558-3848 | ESCI | 0.3 | Q4 | 5.8 | 139/147 |
+| OPERATIVE TECHNIQUES IN SPORTS MEDICINE | OPER TECHN SPORT MED | 1060-1872 | 1557-9794 | SCIE | 0.7 | Q4 | 16.7 | 268/321 |
+| Operators and Matrices | OPER MATRICES | 1846-3886 | 1846-3886 | SCIE | 0.7 | Q3 | 47.5 | 259/492 |
+| OPHTHALMIC AND PHYSIOLOGICAL OPTICS | OPHTHAL PHYSL OPT | 0275-5408 | 1475-1313 | SCIE | 3.4 | Q1 | 77.0 | 23/98 |
+| OPHTHALMIC EPIDEMIOLOGY | OPHTHAL EPIDEMIOL | 0928-6586 | 1744-5086 | SCIE | 1.6 | Q3 | 36.2 | 63/98 |
+| OPHTHALMIC GENETICS | OPHTHALMIC GENET | 1381-6810 | 1744-5094 | SCIE | 1.0 | Q4 | 17.9 | 81/98 |
+| OPHTHALMIC PLASTIC AND RECONSTRUCTIVE SURGERY | OPHTHAL PLAST RECONS | 0740-9303 | 1537-2677 | SCIE | 1.6 | Q3 | 45.3 | 176/321 |
+| OPHTHALMIC RESEARCH | OPHTHALMIC RES | 0030-3747 | 1423-0259 | SCIE | 2.1 | Q3 | 48.5 | 51/98 |
+| Ophthalmic Surgery Lasers &amp; Imaging Retina | OSLI RETINA | 2325-8160 | 2325-8179 | SCIE | 1.1 | Q3 | 29.4 | 227/321 |
+| OPHTHALMOLOGICA | OPHTHALMOLOGICA | 0030-3755 | 1423-0267 | SCIE | 2.3 | Q2 | 59.7 | 40/98 |
+| Ophthalmologie | OPHTHALMOLOGIE | 2731-720X | 2731-7218 | SCIE | 0.6 | Q4 | 7.7 | 91/98 |
+| OPHTHALMOLOGY | OPHTHALMOLOGY | 0161-6420 | 1549-4713 | SCIE | 10.9 | Q1 | 98.5 | 2/98 |
+| Ophthalmology and Therapy | OPHTHALMOL THER | 2193-8245 | 2193-6528 | SCIE | 4.2 | Q1 | 82.1 | 18/98 |
+| Ophthalmology Glaucoma | OPHTHALMOL GLAUCOMA | 2589-4234 | 2589-4196 | ESCI | 3.3 | Q1 | 76.0 | 24/98 |
+| Ophthalmology Retina | OPHTHALMOL RETINA | 2468-6530 | N/A | ESCI | 5.9 | Q1 | 91.3 | 9/98 |
+| Ophthalmology Science | OPHTHALMOL SCI | 2666-9145 | 2666-9145 | ESCI | 5.0 | Q1 | 87.2 | 13/98 |
+| Opir Materialiv i Teoria Sporud-Strength of Materials and Theory of Structures | OPIR MATERIALIV TEOR | N/A | 2410-2547 | ESCI | 0.4 | Q4 | 6.8 | 35/37 |
+| Opsearch | OPSEARCH | 0030-3887 | 0975-0320 | ESCI | 1.7 | Q3 | 31.7 | 75/109 |
+| Optica | OPTICA | 2334-2536 | 2334-2536 | SCIE | 8.8 | Q1 | 91.1 | 12/129 |
+| OPTICA APPLICATA | OPT APPL | 0078-5466 | 1899-7015 | SCIE | 0.5 | Q4 | 5.8 | 122/129 |
+| Optica Pura y Aplicada | OPT PURA APL | 0030-3917 | 2171-8814 | ESCI | 0.2 | Q4 | 1.2 | 128/129 |
+| Optica Quantum | OPT QUANTUM | N/A | 2837-6714 | ESCI | 5.1 | Q1 | 80.2 | 26/129 |
+| OPTICAL ENGINEERING | OPT ENG | 0091-3286 | 1560-2303 | SCIE | 1.2 | Q4 | 22.1 | 101/129 |
+| OPTICAL FIBER TECHNOLOGY | OPT FIBER TECHNOL | 1068-5200 | 1095-9912 | SCIE | 2.7 | Q2 | 54.7 | 59/129 |
+| OPTICAL MATERIALS | OPT MATER | 0925-3467 | 1873-1252 | SCIE | 4.3 | Q2 | 73.3 | 35/129 |
+| Optical Materials Express | OPT MATER EXPRESS | 2159-3930 | 2159-3930 | SCIE | 2.6 | Q2 | 52.3 | 62/129 |
+| OPTICAL MEMORY AND NEURAL NETWORKS | OPT MEMORY NEURAL | 1060-992X | 1934-7898 | ESCI | 0.9 | Q4 | 12.8 | 113/129 |
+| OPTICAL REVIEW | OPT REV | 1340-6000 | 1349-9432 | SCIE | 1.0 | Q4 | 18.2 | 106/129 |
+| Optical Switching and Networking | OPT SWITCH NETW | 1573-4277 | 1872-9770 | SCIE | 5.5 | Q1 | 82.6 | 23/129 |
+| Optics | OPTICS-BASEL | N/A | 2673-3269 | ESCI | 1.8 | Q3 | 36.0 | 83/129 |
+| OPTICS AND LASER TECHNOLOGY | OPT LASER TECHNOL | 0030-3992 | 1879-2545 | SCIE | 5.2 | Q1 | 81.8 | 24/129 |
+| OPTICS AND LASERS IN ENGINEERING | OPT LASER ENG | 0143-8166 | 1873-0302 | SCIE | 4.2 | Q2 | 71.7 | 37/129 |
+| OPTICS AND SPECTROSCOPY | OPT SPECTROSC+ | 0030-400X | 1562-6911 | SCIE | 0.7 | Q4 | 12.8 | 38/43 |
+| OPTICS COMMUNICATIONS | OPT COMMUN | 0030-4018 | 1873-0310 | SCIE | 2.7 | Q2 | 54.7 | 59/129 |
+| Optics Continuum | OPT CONTINUUM | N/A | 2770-0208 | ESCI | 1.5 | Q3 | 28.3 | 93/129 |
+| OPTICS EXPRESS | OPT EXPRESS | 1094-4087 | 1094-4087 | SCIE | 3.4 | Q2 | 65.5 | 45/129 |
+| OPTICS LETTERS | OPT LETT | 0146-9592 | 1539-4794 | SCIE | 3.3 | Q2 | 64.0 | 47/129 |
+| OPTIMAL CONTROL APPLICATIONS &amp; METHODS | OPTIM CONTR APPL MET | 0143-2087 | 1099-1514 | SCIE | 2.1 | Q1 | 81.3 | 65/345 |
+| OPTIMIZATION | OPTIMIZATION | 0233-1934 | 1029-4945 | SCIE | 1.8 | Q2 | 74.3 | 89/345 |
+| OPTIMIZATION AND ENGINEERING | OPTIM ENG | 1389-4420 | 1573-2924 | SCIE | 2.3 | Q2 | 69.0 | 43/137 |
+| Optimization Letters | OPTIM LETT | 1862-4472 | 1862-4480 | SCIE | 1.3 | Q2 | 57.0 | 149/345 |
+| OPTIMIZATION METHODS &amp; SOFTWARE | OPTIM METHOD SOFTW | 1055-6788 | 1029-4937 | SCIE | 1.5 | Q2 | 66.2 | 117/345 |
+| Opto-Electronic Advances | OPTO-ELECTRON ADV | 2096-4579 | 2097-3993 | SCIE | 22.4 | Q1 | 95.7 | 6/129 |
+| Opto-Electronic Science | OPTO-ELECTRON SCI | 2097-0382 | 2097-4000 | ESCI | 26.9 | Q1 | 97.3 | 4/129 |
+| OPTO-ELECTRONICS REVIEW | OPTO-ELECTRON REV | 1230-3402 | 1896-3757 | SCIE | 0.9 | Q4 | 12.8 | 113/129 |
+| Optoelectronics and Advanced Materials-Rapid Communications | OPTOELECTRON ADV MAT | 1842-6573 | 2065-3824 | SCIE | 0.5 | Q4 | 5.8 | 122/129 |
+| Optoelectronics Instrumentation and Data Processing | OPTOELECTRON INSTRUM | 8756-6990 | 1934-7944 | ESCI | 0.4 | Q4 | 12.9 | 98/112 |
+| Optoelectronics Letters | OPTOELECTRON LETT | 1673-1905 | 1993-5013 | ESCI | 1.4 | Q4 | 23.6 | 99/129 |
+| OPTOMETRY AND VISION SCIENCE | OPTOMETRY VISION SCI | 1040-5488 | 1538-9235 | SCIE | 2.4 | Q2 | 62.8 | 37/98 |
+| Opus | OPUS | 1517-7017 | 1517-7017 | ESCI | 0.2 | N/A | N/A | N/A |
+| Opuscula Mathematica | OPUSC MATH | 1232-9274 | 2300-6919 | ESCI | 2.2 | Q1 | 93.4 | 33/492 |
+| Opuscula-Annual of the Swedish Institutes at Athens and Rome | OPUSCULA-ANNU SWEDIS | 2000-0898 | 2000-0898 | AHCI | 0.2 | N/A | N/A | N/A |
+| OR SPECTRUM | OR SPECTRUM | 0171-6468 | 1436-6304 | SCIE | 2.3 | Q3 | 50.0 | 55/109 |
+| Oral &amp; Maxillofacial Pathology Journal | ORAL MAXILLOFAC PATH | 0976-1225 | 2322-0384 | ESCI | 0.1 | Q4 | 2.7 | 161/165 |
+| Oral and Maxillofacial Surgery Clinics of North America | ORAL MAXIL SURG CLIN | 1042-3699 | 1558-1365 | SCIE | 1.3 | Q3 | 28.2 | 119/165 |
+| Oral and Maxillofacial Surgery-Heidelberg | ORAL MAXILLOFAC SURG | 1865-1550 | 1865-1569 | ESCI | 1.6 | Q3 | 37.3 | 104/165 |
+| ORAL DISEASES | ORAL DIS | 1354-523X | 1601-0825 | SCIE | 3.1 | Q1 | 75.5 | 41/165 |
+| Oral Health &amp; Preventive Dentistry | ORAL HLTH PREV DENT | 1602-1622 | 1757-9996 | SCIE | 1.7 | Q3 | 41.5 | 97/165 |
+| Oral History Review | ORAL HIST REV | 0094-0798 | 1533-8592 | AHCI, SSCI | 1.4 | Q1 | 98.6 | 8/553 |
+| ORAL ONCOLOGY | ORAL ONCOL | 1368-8375 | 1879-0593 | SCIE | 4.0 | Q1 | 86.4 | 23/165 |
+| Oral Radiology | ORAL RADIOL | 0911-6028 | 1613-9674 | SCIE | 2.3 | Q2 | 59.7 | 67/165 |
+| Oral Science International | ORAL SCI INT | 1348-8643 | 1881-4204 | ESCI | 0.5 | Q4 | 11.8 | 146/165 |
+| Oral Surgery Oral Medicine Oral Pathology Oral Radiology | OR SURG OR MED OR PA | 2212-4403 | 2212-4411 | SCIE | 2.4 | Q2 | 62.1 | 63/165 |
+| Oral-Health Diseases Therapies and Technologies | ORAL-BASEL | 2673-6373 | 2673-6373 | ESCI | 1.5 | Q3 | 34.2 | 109/165 |
+| ORBIS LITTERARUM | ORBIS LIT | 0105-7510 | 1600-0730 | AHCI | 0.3 | N/A | N/A | N/A |
+| Orbis Tertius | ORB TERT | 1851-7811 | 1851-7811 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| Orbit-The International Journal on Orbital Disorders-Oculoplastic and Lacrimal Surgery | ORBIT-ABINGDON | 0167-6830 | 1744-5108 | ESCI | 0.8 | Q4 | 11.7 | 87/98 |
+| Orbital-The Electronic Journal of Chemistry | ORBITAL | 1984-6428 | 1984-6428 | ESCI | 0.8 | Q4 | 15.8 | 211/250 |
+| ORDER-A JOURNAL ON THE THEORY OF ORDERED SETS AND ITS APPLICATIONS | ORDER | 0167-8094 | 1572-9273 | SCIE | 0.4 | Q4 | 17.4 | 407/492 |
+| Ore and Energy Resource Geology | ORE ENERGY RESOUR GE | N/A | 2666-2612 | ESCI | 1.0 | Q3 | 45.1 | 34/61 |
+| ORE GEOLOGY REVIEWS | ORE GEOL REV | 0169-1368 | 1872-7360 | SCIE | 4.3 | Q1 | 97.5 | 2/61 |
+| OREGON HISTORICAL QUARTERLY | OREG HIST QUART | 0030-4727 | N/A | AHCI | 0.2 | Q3 | 47.1 | 293/553 |
+| ORGANIC &amp; BIOMOLECULAR CHEMISTRY | ORG BIOMOL CHEM | 1477-0520 | 1477-0539 | SCIE | 2.8 | Q2 | 71.6 | 17/58 |
+| Organic Agriculture | ORG AGR | 1879-4238 | 1879-4246 | ESCI | 3.6 | Q2 | 75.3 | 24/95 |
+| Organic Chemistry Frontiers | ORG CHEM FRONT | N/A | 2052-4129 | SCIE | 4.5 | Q1 | 90.5 | 6/58 |
+| Organic Communications | ORG COMMUN | 1307-6175 | 1307-6175 | ESCI | 1.5 | Q3 | 35.3 | 38/58 |
+| ORGANIC ELECTRONICS | ORG ELECTRON | 1566-1199 | 1878-5530 | SCIE | 2.9 | Q3 | 50.0 | 96/191 |
+| ORGANIC GEOCHEMISTRY | ORG GEOCHEM | 0146-6380 | 1873-5290 | SCIE | 2.8 | Q2 | 66.5 | 35/103 |
+| ORGANIC LETTERS | ORG LETT | 1523-7060 | 1523-7052 | SCIE | 4.7 | Q1 | 92.2 | 5/58 |
+| ORGANIC PREPARATIONS AND PROCEDURES INTERNATIONAL | ORG PREP PROCED INT | 0030-4948 | 1945-5453 | SCIE | 1.1 | Q3 | 26.7 | 43/58 |
+| ORGANIC PROCESS RESEARCH &amp; DEVELOPMENT | ORG PROCESS RES DEV | 1083-6160 | 1520-586X | SCIE | 3.3 | Q1 | 78.4 | 13/58 |
+| ORGANIC SYNTHESES | ORG SYNTH | 0078-6209 | 2333-3553 | ESCI | 0.7 | Q4 | 12.9 | 51/58 |
+| Organics | ORGANICS | N/A | 2673-401X | ESCI | 3.2 | Q2 | 75.0 | 15/58 |
+| Organisational and Social Dynamics | ORGAN SOC DYN | 1474-2780 | 2044-3765 | ESCI | 0.1 | Q4 | 1.3 | 114/115 |
+| Organised Sound | ORGAN SOUND | 1355-7718 | 1469-8153 | AHCI | 0.5 | N/A | N/A | N/A |
+| ORGANISMS DIVERSITY &amp; EVOLUTION | ORG DIVERS EVOL | 1439-6092 | 1618-1077 | SCIE | 1.8 | Q2 | 72.4 | 51/183 |
+| Organizacija | ORGANIZACIJA | 1318-5454 | 1581-1832 | ESCI | 1.3 | Q4 | 21.7 | 334/426 |
+| ORGANIZATION | ORGANIZATION | 1350-5084 | 1461-7323 | SSCI | 3.3 | Q2 | 55.8 | 189/426 |
+| ORGANIZATION &amp; ENVIRONMENT | ORGAN ENVIRON | 1086-0266 | 1552-7417 | SSCI | 8.1 | Q1 | 90.7 | 40/426 |
+| ORGANIZATION SCIENCE | ORGAN SCI | 1047-7039 | N/A | SSCI | 5.7 | Q1 | 79.0 | 90/426 |
+| ORGANIZATION STUDIES | ORGAN STUD | 0170-8406 | 1741-3044 | SSCI | 6.4 | Q1 | 81.3 | 80/426 |
+| Organization Technology and Management in Construction | ORGAN TECHNOL MANAG | 1847-5450 | 1847-6228 | ESCI | 0.9 | Q4 | 14.0 | 367/426 |
+| Organization Theory | ORGAN THEOR | N/A | 2631-7877 | ESCI | 7.0 | Q1 | 84.4 | 67/426 |
+| ORGANIZATIONAL BEHAVIOR AND HUMAN DECISION PROCESSES | ORGAN BEHAV HUM DEC | 0749-5978 | 1095-9920 | SSCI | 5.0 | Q1 | 92.9 | 6/77 |
+| ORGANIZATIONAL DYNAMICS | ORGAN DYN | 0090-2616 | 1873-3530 | SSCI | 6.3 | Q1 | 88.3 | 14/115 |
+| Organizational Psychology Review | ORGAN PSYCHOL REV | 2041-3866 | 2041-3874 | SSCI | 3.8 | Q1 | 77.0 | 27/115 |
+| ORGANIZATIONAL RESEARCH METHODS | ORGAN RES METHODS | 1094-4281 | 1552-7425 | SSCI | 8.7 | Q1 | 95.2 | 6/115 |
+| Organizations and Markets in Emerging Economies | ORGAN MARKET EMERG E | 2029-4581 | 2345-0037 | ESCI | 1.0 | Q3 | 33.8 | 415/626 |
+| Organizatsionnaya Psikologiya | ORGAN PSIKOL | 2312-5942 | 2312-5942 | ESCI | 0.3 | Q4 | 3.0 | 112/115 |
+| Organogenesis | ORGANOGENESIS | 1547-6278 | 1555-8592 | SCIE | 6.3 | Q1 | 88.5 | 5/39 |
+| Organoids | ORGANOIDS-BASEL | N/A | 2674-1172 | ESCI | 2.8 | Q3 | 31.2 | 143/207 |
+| ORGANOMETALLICS | ORGANOMETALLICS | 0276-7333 | 1520-6041 | SCIE | 2.4 | Q2 | 57.8 | 25/58 |
+| Organon F | ORGANON F | 1335-0668 | 2585-7150 | AHCI | 0.2 | N/A | N/A | N/A |
+| Oriens | ORIENS | 0078-6527 | 1877-8372 | AHCI | 0.7 | N/A | N/A | N/A |
+| ORIENTAL INSECTS | ORIENT INSECTS | 0030-5316 | 2157-8745 | SCIE | 0.7 | Q4 | 16.8 | 92/110 |
+| Oriental Journal of Chemistry | ORIENT J CHEM | 0970-020X | 2231-5039 | ESCI | 0.7 | Q4 | 13.0 | 218/250 |
+| Origini | ORIGINI | 0474-6805 | 0474-6805 | AHCI | 0.1 | N/A | N/A | N/A |
+| ORIGINS OF LIFE AND EVOLUTION OF BIOSPHERES | ORIGINS LIFE EVOL B | 0169-6149 | 1573-0875 | SCIE | 1.4 | Q3 | 36.3 | 68/106 |
+| ORIZZONTI | ORIZZONTI | 1591-2787 | 1724-1936 | ESCI | 0.1 | N/A | N/A | N/A |
+| ORL-Journal for Oto-Rhino-Laryngology Head and Neck Surgery | ORL J OTO-RHINO-LARY | 0301-1569 | 1423-0275 | SCIE | 2.0 | Q2 | 75.4 | 17/67 |
+| Ornamental Horticulture-Revista Brasileira de Horticultura Ornamental | ORNAM HORTIC-REV BRA | N/A | 2447-536X | ESCI | 1.1 | Q3 | 26.5 | 210/285 |
+| Ornamental Plant Research | ORNAM PLANT RES | N/A | 2769-2094 | ESCI | 3.1 | Q2 | 74.4 | 12/45 |
+| ORNIS FENNICA | ORNIS FENNICA | 0030-5685 | 0030-5685 | SCIE | 0.7 | Q3 | 32.8 | 20/29 |
+| ORNIS HUNGARICA | ORNIS HUNGARICA | 1215-1610 | 2061-9588 | ESCI | 0.4 | Q4 | 12.1 | 26/29 |
+| Ornithological Applications | ORNITHOL APPL | 0010-5422 | 2732-4621 | SCIE | 2.7 | Q1 | 94.8 | 2/29 |
+| ORNITHOLOGICAL SCIENCE | ORNITHOL SCI | 1347-0558 | 1347-0558 | SCIE | 0.5 | Q4 | 15.5 | 25/29 |
+| Ornithology | ORNITHOLOGY | 0004-8038 | 2732-4613 | SCIE | 1.9 | Q1 | 87.9 | 4/29 |
+| Ornithology Research | ORNITHOL RES | N/A | 2662-673X | SCIE | 0.8 | Q3 | 39.7 | 18/29 |
+| ORNITOLOGIA NEOTROPICAL | ORNITOL NEOTROP | 1075-4377 | 1075-4377 | SCIE | 0.4 | Q4 | 12.1 | 26/29 |
+| Orphanet Journal of Rare Diseases | ORPHANET J RARE DIS | N/A | 1750-1172 | SCIE | 3.6 | Q2 | 68.5 | 61/192 |
+| Orthodontics &amp; Craniofacial Research | ORTHOD CRANIOFAC RES | 1601-6335 | 1601-6343 | SCIE | 2.7 | Q2 | 68.8 | 52/165 |
+| Orthopadie | ORTHOPADIE | 2731-7145 | 2731-7153 | SCIE | 0.8 | Q4 | 18.7 | 120/147 |
+| Orthopaedic Journal of Sports Medicine | ORTHOP J SPORTS MED | N/A | 2325-9671 | SCIE | 2.9 | Q1 | 77.2 | 34/147 |
+| Orthopaedic Nursing | ORTHOP NURS | 0744-6020 | 1542-538X | SCIE, SSCI; SCIE | 0.9 | Q4 | 20.1 | 118/147 |
+| Orthopaedic Surgery | ORTHOP SURG | 1757-7853 | 1757-7861 | SCIE | 2.5 | Q2 | 68.4 | 47/147 |
+| Orthopaedics &amp; Traumatology-Surgery &amp; Research | ORTHOP TRAUMATOL-SUR | 1877-0568 | 1877-0568 | SCIE | 2.7 | Q1 | 77.4 | 73/321 |
+| ORTHOPEDIC CLINICS OF NORTH AMERICA | ORTHOP CLIN N AM | 0030-5898 | 1558-1373 | SCIE | 2.0 | Q2 | 52.7 | 70/147 |
+| Orthopedic Research and Reviews | ORTHOP RES REV | N/A | 1179-1462 | ESCI | 2.0 | Q2 | 52.7 | 70/147 |
+| Orthopedic Reviews | ORTHOP REV | 2035-8237 | 2035-8164 | ESCI | 1.6 | Q3 | 39.8 | 89/147 |
+| ORTHOPEDICS | ORTHOPEDICS | 0147-7447 | 1938-2367 | SCIE | 1.3 | Q3 | 28.9 | 105/147 |
+| ORVOSI HETILAP | ORVOSI HETILAP | 0030-6002 | 1788-6120 | SCIE | 1.0 | Q3 | 44.8 | 186/336 |
+| ORYX | ORYX | 0030-6053 | 1365-3008 | SCIE | 2.6 | Q2 | 63.0 | 29/77 |
+| OSAKA JOURNAL OF MATHEMATICS | OSAKA J MATH | 0030-6126 | N/A | SCIE | 0.4 | Q4 | 17.4 | 407/492 |
+| OSGOODE HALL LAW JOURNAL | OSGOODE HALL LAW J | 0030-6185 | 0030-6185 | ESCI | 0.5 | Q3 | 45.0 | 244/443 |
+| OSIRIS | OSIRIS | 0369-7827 | 1933-8287 | AHCI, SCIE, SSCI | 1.3 | Q1 | 78.8 | 24/111 |
+| Osmanli Arastirmalari-The Journal of Ottoman Studies | OSMAN ARASTIRMALARI | 0255-0636 | 0255-0636 | AHCI | &lt;0.1 | Q4 | 10.9 | 493/553 |
+| Osong Public Health and Research Perspectives | OSONG PUBLIC HEALTH | 2210-9099 | 2233-6052 | ESCI | 1.4 | Q4 | 23.1 | 341/443 |
+| Osteoarthritis and Cartilage | OSTEOARTHR CARTILAGE | 1063-4584 | 1522-9653 | SCIE | 9.2 | Q1 | 98.3 | 3/147 |
+| Osteoarthritis and Cartilage Open | OSTEOARTHR CARTIL OP | N/A | 2665-9131 | ESCI | 2.9 | Q1 | 77.2 | 34/147 |
+| Osteologie | OSTEOLOGIE | 1019-1291 | 2567-5818 | ESCI | 0.6 | Q4 | 13.3 | 128/147 |
+| Osteoporosis and Sarcopenia | OSTEOPORO SARCOPENIA | 2405-5255 | 2405-5263 | ESCI | 2.4 | Q2 | 64.3 | 53/147 |
+| OSTEOPOROSIS INTERNATIONAL | OSTEOPOROSIS INT | 0937-941X | 1433-2965 | SCIE | 5.4 | Q1 | 80.1 | 40/198 |
+| Osterreichische Zeitschrift fuer Soziologie | OSTERR Z SOZIOL | 1011-0070 | 1862-2585 | ESCI | 0.4 | Q4 | 16.0 | 187/222 |
+| OSTERREICHISCHE ZEITSCHRIFT FUR VOLKSKUNDE | OSTERR Z VOLSKUNDE | 0029-9669 | N/A | AHCI | 0.1 | N/A | N/A | N/A |
+| Osterreichisches Religionspadagogisches Forum | OSTERR RELIG FORUM | 1018-1539 | 1018-1539 | ESCI | 0.2 | N/A | N/A | N/A |
+| OSTEUROPA | OSTEUROPA | 0030-6428 | 2509-3444 | SSCI | 0.1 | Q4 | 6.8 | 310/332 |
+| OSTRICH | OSTRICH | 0030-6525 | 1727-947X | SCIE | 0.7 | Q3 | 32.8 | 20/29 |
+| OTJR-Occupational Therapy Journal of Research | OTJR-OCCUP THER J RE | 1539-4492 | 1938-2383 | SSCI | 1.4 | Q3 | 36.9 | 111/175 |
+| OTO Open | OTO OPEN | N/A | 2473-974X | ESCI | 1.6 | Q2 | 57.5 | 29/67 |
+| OTOLARYNGOLOGIC CLINICS OF NORTH AMERICA | OTOLARYNG CLIN N AM | 0030-6665 | 1557-8259 | SCIE | 1.9 | Q2 | 70.9 | 20/67 |
+| Otolaryngology Case Reports | OTOLARYNG CASE REP | 2468-5488 | 2468-5488 | ESCI | 0.3 | Q4 | 12.7 | 59/67 |
+| OTOLARYNGOLOGY-HEAD AND NECK SURGERY | OTOLARYNG HEAD NECK | 0194-5998 | 1097-6817 | SCIE | 2.6 | Q1 | 85.8 | 10/67 |
+| OTOLOGY &amp; NEUROTOLOGY | OTOL NEUROTOL | 1531-7129 | 1537-4505 | SCIE | 1.7 | Q2 | 60.4 | 27/67 |
+| Otology &amp; Neurotology Open | OTOL NEUROTOL OPEN | N/A | 2766-3604 | ESCI | 1.3 | Q3 | 42.5 | 39/67 |
+| Otoritas-Jurnal Ilmu Pemerintahan | OTORITAS | 2088-3706 | 2502-9320 | ESCI | 0.3 | Q4 | 15.2 | 282/332 |
+| OUD HOLLAND | OUD HOLLAND | N/A | 1875-0176 | AHCI | 0.2 | N/A | N/A | N/A |
+| OUTLOOK ON AGRICULTURE | OUTLOOK AGR | 0030-7270 | 2043-6866 | SCIE | 3.2 | Q2 | 71.1 | 28/95 |
+| OVERLAND | OVERLAND | 0030-7416 | N/A | AHCI | 0.4 | N/A | N/A | N/A |
+| Ovidius University Annals of Chemistry | OVIDIUS UNIV ANN CHE | 1583-2430 | 2286-038X | ESCI | 1.2 | Q4 | 23.0 | 193/250 |
+| OXFORD ART JOURNAL | OXFORD ART J | 0142-6540 | 1741-7287 | AHCI | 0.1 | N/A | N/A | N/A |
+| OXFORD BULLETIN OF ECONOMICS AND STATISTICS | OXFORD B ECON STAT | 0305-9049 | 1468-0084 | SSCI; SCIE | 2.1 | Q1 | 79.7 | 35/170 |
+| Oxford Development Studies | OXF DEV STUD | 1360-0818 | 1469-9966 | ESCI | 1.6 | Q3 | 34.1 | 44/66 |
+| OXFORD ECONOMIC PAPERS-NEW SERIES | OXFORD ECON PAP | 0030-7653 | 1464-3812 | SSCI | 2.8 | Q1 | 75.5 | 154/626 |
+| OXFORD GERMAN STUDIES | OXFORD GER STUD | 0078-7191 | 1745-9214 | AHCI | 0.2 | N/A | N/A | N/A |
+| Oxford Journal of Archaeology | OXFORD J ARCHAEOL | 0262-5253 | 1468-0092 | AHCI | 0.8 | N/A | N/A | N/A |
+| Oxford Journal of Law and Religion | OXF J LAW RELIG | 2047-0770 | 2047-0789 | ESCI | 0.8 | Q2 | 60.2 | 177/443 |
+| Oxford Journal of Legal Studies | OXFORD J LEGAL STUD | 0143-6503 | 1464-3820 | SSCI | 1.4 | Q1 | 75.5 | 109/443 |
+| OXFORD LITERARY REVIEW | OXFORD LITERARY REV | 0305-1498 | 1757-1634 | AHCI | 0.4 | N/A | N/A | N/A |
+| Oxford Medical Case Reports | OXF MED CASE REP | 2053-8855 | 2053-8855 | ESCI | 0.6 | Q3 | 32.6 | 227/336 |
+| Oxford Open Climate Change | OXFORD OPEN CLIM CH | N/A | 2634-4068 | ESCI | 6.3 | Q1 | 84.9 | 31/202 |
+| Oxford Open Energy | OXF OPEN ENERGY | N/A | 2752-5082 | ESCI | 3.4 | Q2 | 55.7 | 90/202 |
+| Oxford Open Materials Science | OXF OPEN MATER SCI | 2633-6979 | 2633-6979 | ESCI | 4.3 | Q2 | 56.0 | 208/472 |
+| OXFORD REVIEW OF ECONOMIC POLICY | OXFORD REV ECON POL | 0266-903X | 1460-2121 | SSCI | 2.0 | Q2 | 61.7 | 240/626 |
+| OXFORD REVIEW OF EDUCATION | OXFORD REV EDUC | 0305-4985 | 1465-3915 | SSCI | 2.3 | Q2 | 73.8 | 200/760 |
+| Oxygen | OXYGEN-BASEL | N/A | 2673-9801 | ESCI | 3.7 | Q2 | 53.5 | 153/328 |
+| OZONE-SCIENCE &amp; ENGINEERING | OZONE-SCI ENG | 0191-9512 | 1547-6545 | SCIE | 2.3 | Q3 | 27.2 | 288/395 |
+
+## Category_Quartiles
+
+| Journal name | ISSN | eISSN | Category | Edition | JIF quartile | JIF percentile | JIF rank | 2025 JIF |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OASIS-Observatorio de Analisis de los Sistemas Internacionales | 1657-7558 | 2346-2132 | INTERNATIONAL RELATIONS | ESCI | Q4 | 14.2 | 149/173 | 0.4 |
+| Obere Extremitaet-Schulter-Ellenbogen-Hand-Upper Extremity-Shoulder Elbow Hand | 1862-6599 | 1862-6602 | ORTHOPEDICS | ESCI | Q4 | 2.4 | 144/147 | 0.2 |
+| Obesities | N/A | 2673-4168 | ENDOCRINOLOGY &amp; METABOLISM | ESCI | Q4 | 17.4 | 164/198 | 1.6 |
+| Obesities | N/A | 2673-4168 | NUTRITION &amp; DIETETICS | ESCI | Q4 | 20.6 | 91/114 | 1.6 |
+| Obesity | 1930-7381 | 1930-739X | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q1 | 75.5 | 49/198 | 4.9 |
+| Obesity | 1930-7381 | 1930-739X | NUTRITION &amp; DIETETICS | SCIE | Q1 | 75.9 | 28/114 | 4.9 |
+| Obesity Facts | 1662-4025 | 1662-4033 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q2 | 65.9 | 68/198 | 4.1 |
+| Obesity Facts | 1662-4025 | 1662-4033 | NUTRITION &amp; DIETETICS | SCIE | Q2 | 68.9 | 36/114 | 4.1 |
+| Obesity Pillars | N/A | 2667-3681 | ENDOCRINOLOGY &amp; METABOLISM | ESCI | Q1 | 78.5 | 43/198 | 5.3 |
+| Obesity Pillars | N/A | 2667-3681 | MEDICINE, GENERAL &amp; INTERNAL | ESCI | Q1 | 88.8 | 38/336 | 5.3 |
+| Obesity Research &amp; Clinical Practice | 1871-403X | 1878-0318 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q3 | 32.1 | 135/198 | 2.4 |
+| Obesity Research &amp; Clinical Practice | 1871-403X | 1878-0318 | NUTRITION &amp; DIETETICS | SCIE | Q3 | 36.4 | 73/114 | 2.4 |
+| Obesity Reviews | 1467-7881 | 1467-789X | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q1 | 90.7 | 19/198 | 7.6 |
+| Obesity Science &amp; Practice | 2055-2238 | 2055-2238 | ENDOCRINOLOGY &amp; METABOLISM | ESCI | Q3 | 34.6 | 130/198 | 2.5 |
+| OBESITY SURGERY | 0960-8923 | 1708-0428 | SURGERY | SCIE | Q1 | 85.2 | 48/321 | 3.4 |
+| OBETS-Revista de Ciencias Sociales | 1989-1385 | 1989-1385 | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q3 | 43.8 | 155/275 | 0.8 |
+| Obra Digital-Revista de Comunicacion | 2014-5039 | 2014-5039 | COMMUNICATION | ESCI | Q4 | 18.3 | 186/227 | 0.4 |
+| Obrabotka Metallov-Metal Working and Material Science | 1994-6309 | 2541-819X | METALLURGY &amp; METALLURGICAL ENGINEERING | ESCI | Q4 | 7.7 | 90/97 | 0.4 |
+| Obradoiro de Historia Moderna | 1133-0481 | 2340-0013 | HISTORY | ESCI | Q1 | 87.4 | 70/553 | 0.7 |
+| Obrana a Strategie-Defence &amp; Strategy | 1214-6463 | 1802-7199 | INTERNATIONAL RELATIONS | ESCI | Q3 | 34.4 | 114/173 | 1.0 |
+| Obrana a Strategie-Defence &amp; Strategy | 1214-6463 | 1802-7199 | POLITICAL SCIENCE | ESCI | Q3 | 37.2 | 209/332 | 1.0 |
+| Obrazovanie i Nauka-Education and Science | 1994-5639 | 2310-5828 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 21.0 | 601/760 | 0.5 |
+| Observar | 1988-5105 | 1988-5105 | ART | ESCI | N/A | N/A | N/A | 0.5 |
+| Observatorio Medioambiental | 1139-1987 | 1988-3277 | ENVIRONMENTAL STUDIES | ESCI | Q4 | 1.7 | 199/202 | 0.1 |
+| OBSERVATORY | 0029-7704 | N/A | ASTRONOMY &amp; ASTROPHYSICS | SCIE | Q3 | 27.3 | 63/86 | 1.3 |
+| Obstetric Medicine | 1753-495X | 1753-4968 | OBSTETRICS &amp; GYNECOLOGY | ESCI | Q4 | 12.9 | 125/143 | 0.7 |
+| OBSTETRICAL &amp; GYNECOLOGICAL SURVEY | 0029-7828 | 1533-9866 | OBSTETRICS &amp; GYNECOLOGY | SCIE | Q1 | 92.0 | 12/143 | 4.7 |
+| Obstetrician &amp; Gynaecologist | 1467-2561 | 1744-4667 | OBSTETRICS &amp; GYNECOLOGY | ESCI | Q4 | 23.4 | 110/143 | 1.3 |
+| Obstetrics &amp; Gynecology Science | 2287-8572 | 2287-8580 | OBSTETRICS &amp; GYNECOLOGY | ESCI | Q2 | 63.3 | 53/143 | 2.5 |
+| OBSTETRICS AND GYNECOLOGY | 0029-7844 | 0029-7844 | OBSTETRICS &amp; GYNECOLOGY | SCIE | Q1 | 93.4 | 10/143 | 5.1 |
+| OBSTETRICS AND GYNECOLOGY CLINICS OF NORTH AMERICA | 0889-8545 | 1558-0474 | OBSTETRICS &amp; GYNECOLOGY | SCIE | Q3 | 41.6 | 84/143 | 1.9 |
+| Obstetrics and Gynecology International | 1687-9589 | 1687-9597 | OBSTETRICS &amp; GYNECOLOGY | ESCI | Q2 | 51.4 | 70/143 | 2.1 |
+| Occasional Papers on Religion in Eastern Europe | N/A | 2693-2229 | RELIGION | ESCI | N/A | N/A | N/A | 0.3 |
+| OCCUPATIONAL AND ENVIRONMENTAL MEDICINE | 1351-0711 | 1470-7926 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q2 | 73.0 | 120/443 | 3.2 |
+| Occupational Health Science | 2367-0134 | 2367-0142 | PSYCHOLOGY, APPLIED | ESCI | Q3 | 49.1 | 59/115 | 2.4 |
+| Occupational Health Science | 2367-0134 | 2367-0142 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q2 | 56.5 | 193/443 | 2.4 |
+| OCCUPATIONAL MEDICINE-OXFORD | 0962-7480 | 1471-8405 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q2 | 56.5 | 193/443 | 2.4 |
+| OCCUPATIONAL THERAPY IN HEALTH CARE | 0738-0577 | 1541-3098 | REHABILITATION | ESCI | Q4 | 18.6 | 143/175 | 0.9 |
+| Occupational Therapy in Mental Health | 0164-212X | 1541-3101 | REHABILITATION | ESCI | Q4 | 14.0 | 151/175 | 0.8 |
+| Occupational Therapy International | 0966-7903 | 1557-0703 | REHABILITATION | SCIE, SSCI | Q2 | 67.1 | 58/175 | 2.2 |
+| OCEAN &amp; COASTAL MANAGEMENT | 0964-5691 | 1873-524X | OCEANOGRAPHY | SCIE | Q1 | 94.8 | 4/67 | 5.9 |
+| OCEAN &amp; COASTAL MANAGEMENT | 0964-5691 | 1873-524X | WATER RESOURCES | SCIE | Q1 | 88.3 | 16/132 | 5.9 |
+| Ocean and Coastal Research | N/A | 2675-2824 | MARINE &amp; FRESHWATER BIOLOGY | SCIE | Q3 | 37.5 | 78/124 | 1.3 |
+| Ocean and Coastal Research | N/A | 2675-2824 | OCEANOGRAPHY | SCIE | Q4 | 20.1 | 54/67 | 1.3 |
+| OCEAN DEVELOPMENT AND INTERNATIONAL LAW | 0090-8320 | 1521-0642 | INTERNATIONAL RELATIONS | SSCI | Q2 | 63.3 | 64/173 | 1.9 |
+| OCEAN DEVELOPMENT AND INTERNATIONAL LAW | 0090-8320 | 1521-0642 | LAW | SSCI | Q1 | 86.1 | 62/443 | 1.9 |
+| OCEAN DYNAMICS | 1616-7341 | 1616-7228 | OCEANOGRAPHY | SCIE | Q2 | 59.0 | 28/67 | 2.5 |
+| Ocean Engineering | 0029-8018 | 1873-5258 | ENGINEERING, CIVIL | SCIE | Q1 | 89.4 | 21/193 | 6.3 |
+| Ocean Engineering | 0029-8018 | 1873-5258 | ENGINEERING, MARINE | SCIE | Q1 | 98.1 | 1/26 | 6.3 |
+| Ocean Engineering | 0029-8018 | 1873-5258 | ENGINEERING, OCEAN | SCIE | Q1 | 97.2 | 1/18 | 6.3 |
+| Ocean Engineering | 0029-8018 | 1873-5258 | OCEANOGRAPHY | SCIE | Q1 | 96.3 | 3/67 | 6.3 |
+| OCEAN MODELLING | 1463-5003 | 1463-5011 | METEOROLOGY &amp; ATMOSPHERIC SCIENCES | SCIE | Q3 | 46.1 | 62/114 | 3.1 |
+| OCEAN MODELLING | 1463-5003 | 1463-5011 | OCEANOGRAPHY | SCIE | Q2 | 73.9 | 18/67 | 3.1 |
+| Ocean Science | 1812-0784 | 1812-0792 | METEOROLOGY &amp; ATMOSPHERIC SCIENCES | SCIE | Q2 | 64.5 | 41/114 | 3.9 |
+| Ocean Science | 1812-0784 | 1812-0792 | OCEANOGRAPHY | SCIE | Q1 | 88.8 | 8/67 | 3.9 |
+| Ocean Science Journal | 1738-5261 | 2005-7172 | MARINE &amp; FRESHWATER BIOLOGY | SCIE | Q3 | 44.0 | 70/124 | 1.5 |
+| Ocean Science Journal | 1738-5261 | 2005-7172 | OCEANOGRAPHY | SCIE | Q3 | 27.6 | 49/67 | 1.5 |
+| Ocean Systems Engineering-An International Journal | 2093-6702 | 2093-677X | ENGINEERING, OCEAN | ESCI | Q4 | 8.3 | 17/18 | 1.0 |
+| Ocean Yearbook | 0191-8575 | 2211-6001 | ENVIRONMENTAL STUDIES | ESCI | Q4 | 13.1 | 176/202 | 1.0 |
+| Ocean-Land-Atmosphere Research | N/A | 2771-0378 | METEOROLOGY &amp; ATMOSPHERIC SCIENCES | ESCI | Q1 | 85.5 | 17/114 | 5.4 |
+| Ocean-Land-Atmosphere Research | N/A | 2771-0378 | OCEANOGRAPHY | ESCI | Q1 | 91.8 | 6/67 | 5.4 |
+| OCEANIA | 0029-8077 | 1834-4461 | ANTHROPOLOGY | SSCI | Q3 | 33.2 | 96/143 | 0.6 |
+| OCEANIC LINGUISTICS | 0029-8115 | 1527-9421 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 0.5 |
+| OCEANOGRAPHY | 1042-8275 | 1042-8275 | OCEANOGRAPHY | SCIE | Q2 | 66.4 | 23/67 | 2.7 |
+| OCEANOLOGIA | 0078-3234 | 2300-7370 | OCEANOGRAPHY | SCIE | Q2 | 64.9 | 24/67 | 2.6 |
+| OCEANOLOGICAL AND HYDROBIOLOGICAL STUDIES | 1730-413X | 1897-3191 | OCEANOGRAPHY | SCIE | Q4 | 11.2 | 60/67 | 0.8 |
+| OCEANOLOGY | 0001-4370 | 1531-8508 | OCEANOGRAPHY | SCIE | Q4 | 9.7 | 61/67 | 0.7 |
+| Oceans-Switzerland | N/A | 2673-1924 | MARINE &amp; FRESHWATER BIOLOGY | ESCI | Q2 | 74.6 | 32/124 | 2.5 |
+| Oceans-Switzerland | N/A | 2673-1924 | OCEANOGRAPHY | ESCI | Q2 | 59.0 | 28/67 | 2.5 |
+| Ochrona Przed Korozja | 0473-7733 | 2449-9501 | MATERIALS SCIENCE, MULTIDISCIPLINARY | ESCI | Q4 | 2.0 | 463/472 | 0.4 |
+| Ochsner Journal | 1524-5012 | 2831-4107 | MEDICINE, GENERAL &amp; INTERNAL | ESCI | Q2 | 56.1 | 148/336 | 1.5 |
+| OCL-Oilseeds and Fats Crops and Lipids | 2272-6977 | 2257-6614 | AGRONOMY | ESCI | Q3 | 45.5 | 73/133 | 1.6 |
+| Ocnos-Journal of Reading Research | 1885-446X | 2254-9099 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q3 | 30.6 | 528/760 | 0.8 |
+| OCTOBER | 0162-2870 | 1536-013X | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | 0.2 |
+| OCULAR IMMUNOLOGY AND INFLAMMATION | 0927-3948 | 1744-5078 | OPHTHALMOLOGY | SCIE | Q3 | 39.3 | 60/98 | 1.7 |
+| Ocular Oncology and Pathology | 2296-4681 | 2296-4657 | OPHTHALMOLOGY | ESCI | Q4 | 23.0 | 76/98 | 1.2 |
+| Ocular Surface | 1542-0124 | 1937-5913 | OPHTHALMOLOGY | SCIE | Q1 | 94.4 | 6/98 | 6.6 |
+| ODONATOLOGICA | 0375-0183 | 0375-0183 | ENTOMOLOGY | SCIE | Q4 | 10.5 | 99/110 | 0.5 |
+| Odontoestomatologia | 0797-0374 | 1688-9339 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | ESCI | Q4 | 8.2 | 152/165 | 0.3 |
+| Odontology | 1618-1247 | 1618-1255 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q2 | 66.4 | 56/165 | 2.6 |
+| Odovtos International Journal of Dental Sciences | 1659-1046 | 2215-3411 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | ESCI | Q4 | 19.7 | 133/165 | 0.9 |
+| OECOLOGIA | 0029-8549 | 1432-1939 | ECOLOGY | SCIE | Q2 | 50.5 | 102/205 | 2.5 |
+| Oeconomia Copernicana | 2083-1277 | 2353-1827 | ECONOMICS | SSCI | Q1 | 99.9 | 1/626 | 13.8 |
+| Oeconomia-History Methodology Philosophy | 2113-5207 | 2269-8450 | ECONOMICS | ESCI | Q4 | 23.7 | 478/626 | 0.7 |
+| OENO One | N/A | 2494-1271 | FOOD SCIENCE &amp; TECHNOLOGY | SCIE | Q3 | 46.3 | 101/187 | 3.0 |
+| OENO One | N/A | 2494-1271 | HORTICULTURE | SCIE | Q2 | 72.2 | 13/45 | 3.0 |
+| OFIOLITI | 0391-2612 | N/A | GEOLOGY | SCIE | Q4 | 13.9 | 53/61 | 0.5 |
+| Ogigia-Revista Electronica de Estudios Hispanicos | 1887-3731 | 1887-3731 | HUMANITIES, MULTIDISCIPLINARY | ESCI | N/A | N/A | N/A | 0.4 |
+| Oido Pensante | 2250-7116 | 2250-7116 | MUSIC | ESCI | N/A | N/A | N/A | 0.4 |
+| OIKOS | 0030-1299 | 1600-0706 | ECOLOGY | SCIE | Q2 | 63.7 | 75/205 | 3.0 |
+| Oil Crop Science | 2096-2428 | 2666-626X | PLANT SCIENCES | ESCI | Q1 | 82.3 | 51/285 | 4.4 |
+| OIL SHALE | 0208-189X | 1736-7492 | ENERGY &amp; FUELS | SCIE | Q4 | 13.9 | 165/191 | 1.9 |
+| OIL SHALE | 0208-189X | 1736-7492 | ENGINEERING, PETROLEUM | SCIE | Q2 | 52.3 | 11/22 | 1.9 |
+| OLBA | 1301-7667 | N/A | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 0.1 |
+| Olho d Agua | 2177-3807 | 2177-3807 | LITERARY THEORY &amp; CRITICISM | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| OMEGA-INTERNATIONAL JOURNAL OF MANAGEMENT SCIENCE | 0305-0483 | 1873-5274 | MANAGEMENT | SSCI | Q1 | 83.9 | 69/426 | 6.9 |
+| OMEGA-INTERNATIONAL JOURNAL OF MANAGEMENT SCIENCE | 0305-0483 | 1873-5274 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q1 | 89.4 | 12/109 | 6.9 |
+| OMEGA-JOURNAL OF DEATH AND DYING | 0030-2228 | 1541-3764 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q3 | 44.4 | 124/222 | 1.5 |
+| OMEGA-JOURNAL OF DEATH AND DYING | 0030-2228 | 1541-3764 | SOCIAL SCIENCES, BIOMEDICAL | SSCI | Q3 | 30.2 | 34/48 | 1.5 |
+| OMICS-A JOURNAL OF INTEGRATIVE BIOLOGY | 1536-2310 | 1557-8100 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q4 | 24.2 | 137/180 | 2.0 |
+| OMICS-A JOURNAL OF INTEGRATIVE BIOLOGY | 1536-2310 | 1557-8100 | GENETICS &amp; HEREDITY | SCIE | Q3 | 32.0 | 131/192 | 2.0 |
+| On the Horizon | 1074-8121 | 2054-1708 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q2 | 56.3 | 333/760 | 1.6 |
+| On the Waterfront | 1139-7365 | 1139-7365 | ARCHITECTURE | ESCI | N/A | N/A | N/A | 0.4 |
+| Onati Socio-Legal Series | N/A | 2079-5971 | LAW | ESCI | Q2 | 50.5 | 220/443 | 0.6 |
+| ONCOGENE | 0950-9232 | 1476-5594 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q1 | 90.7 | 31/328 | 9.1 |
+| ONCOGENE | 0950-9232 | 1476-5594 | CELL BIOLOGY | SCIE | Q1 | 84.3 | 33/207 | 9.1 |
+| ONCOGENE | 0950-9232 | 1476-5594 | GENETICS &amp; HEREDITY | SCIE | Q1 | 94.5 | 11/192 | 9.1 |
+| ONCOGENE | 0950-9232 | 1476-5594 | ONCOLOGY | SCIE | Q1 | 88.7 | 38/333 | 9.1 |
+| Oncogenesis | 2157-9024 | 2157-9024 | ONCOLOGY | SCIE | Q1 | 80.9 | 64/333 | 6.0 |
+| OncoImmunology | 2162-402X | 2162-402X | IMMUNOLOGY | SCIE | Q1 | 80.6 | 36/183 | 6.2 |
+| OncoImmunology | 2162-402X | 2162-402X | ONCOLOGY | SCIE | Q1 | 82.1 | 60/333 | 6.2 |
+| Oncologie | 1292-3818 | 1765-2839 | ONCOLOGY | SCIE | Q3 | 29.3 | 236/333 | 2.1 |
+| ONCOLOGIST | 1083-7159 | 1549-490X | ONCOLOGY | SCIE | Q2 | 71.0 | 97/333 | 4.7 |
+| ONCOLOGY | 0030-2414 | 1423-0232 | ONCOLOGY | SCIE | Q4 | 22.4 | 259/333 | 1.9 |
+| Oncology and Therapy | 2366-1070 | 2366-1089 | ONCOLOGY | ESCI | Q2 | 55.7 | 148/333 | 3.4 |
+| Oncology in Clinical Practice | 2450-1654 | 2450-6478 | ONCOLOGY | ESCI | Q4 | 5.0 | 317/333 | 0.5 |
+| Oncology Letters | 1792-1074 | 1792-1082 | ONCOLOGY | SCIE | Q3 | 29.3 | 236/333 | 2.1 |
+| ONCOLOGY NURSING FORUM | 0190-535X | 1538-0688 | NURSING | SCIE, SSCI | Q3 | 45.6 | 106/194 | 1.7 |
+| ONCOLOGY NURSING FORUM | 0190-535X | 1538-0688 | ONCOLOGY | SCIE | Q4 | 18.2 | 273/333 | 1.7 |
+| ONCOLOGY REPORTS | 1021-335X | 1791-2431 | ONCOLOGY | SCIE | Q2 | 71.0 | 97/333 | 4.7 |
+| ONCOLOGY RESEARCH | 0965-0407 | 1555-3906 | ONCOLOGY | SCIE | Q2 | 69.8 | 101/333 | 4.6 |
+| Oncology Research and Treatment | 2296-5270 | 2296-5262 | ONCOLOGY | SCIE | Q4 | 14.0 | 287/333 | 1.4 |
+| Oncology Reviews | 1970-5565 | 1970-5557 | ONCOLOGY | ESCI | Q2 | 65.3 | 116/333 | 4.0 |
+| ONCOLOGY-NEW YORK | 0890-9091 | 2767-7389 | ONCOLOGY | SCIE | Q4 | 25.1 | 250/333 | 2.0 |
+| OncoTargets and Therapy | 1178-6930 | 1178-6930 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q3 | 32.5 | 122/180 | 2.4 |
+| OncoTargets and Therapy | 1178-6930 | 1178-6930 | ONCOLOGY | SCIE | Q3 | 35.9 | 214/333 | 2.4 |
+| ONDERSTEPOORT JOURNAL OF VETERINARY RESEARCH | 0030-2465 | 2219-0635 | VETERINARY SCIENCES | SCIE | Q2 | 55.6 | 76/170 | 1.6 |
+| One Earth | 2590-3330 | 2590-3322 | ENVIRONMENTAL SCIENCES | SCIE | Q1 | 97.8 | 9/395 | 15.5 |
+| One Earth | 2590-3330 | 2590-3322 | ENVIRONMENTAL STUDIES | SSCI | Q1 | 98.3 | 4/202 | 15.5 |
+| One Earth | 2590-3330 | 2590-3322 | GREEN &amp; SUSTAINABLE SCIENCE &amp; TECHNOLOGY | SCIE | Q1 | 95.2 | 6/114 | 15.5 |
+| One Ecosystem | N/A | 2367-8194 | ECOLOGY | ESCI | Q3 | 38.3 | 127/205 | 1.9 |
+| One Ecosystem | N/A | 2367-8194 | ENVIRONMENTAL SCIENCES | ESCI | Q4 | 19.6 | 318/395 | 1.9 |
+| One Health | N/A | 2352-7714 | INFECTIOUS DISEASES | SCIE | Q1 | 86.2 | 20/141 | 5.3 |
+| One Health | N/A | 2352-7714 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q1 | 90.0 | 45/443 | 5.3 |
+| One Health Advances | N/A | 2731-9970 | INFECTIOUS DISEASES | ESCI | Q1 | 84.0 | 23/141 | 5.0 |
+| One Health Advances | N/A | 2731-9970 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q1 | 88.1 | 53/443 | 5.0 |
+| One Health Outlook | 2524-4655 | 2524-4655 | INFECTIOUS DISEASES | ESCI | Q1 | 89.7 | 15/141 | 5.9 |
+| One Health Outlook | 2524-4655 | 2524-4655 | MICROBIOLOGY | ESCI | Q1 | 81.7 | 31/167 | 5.9 |
+| One Health Outlook | 2524-4655 | 2524-4655 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q1 | 92.4 | 34/443 | 5.9 |
+| Onkologie | 2731-7226 | 2731-7234 | ONCOLOGY | SCIE | Q4 | 2.3 | 326/333 | 0.2 |
+| Onkologija | 1408-1741 | 1581-3215 | ONCOLOGY | ESCI | Q4 | 0.8 | 331/333 | 0.1 |
+| Onkourologiya | 1726-9776 | 1996-1812 | ONCOLOGY | ESCI | Q4 | 0.8 | 331/333 | 0.1 |
+| ONLINE INFORMATION REVIEW | 1468-4527 | 1468-4535 | COMPUTER SCIENCE, INFORMATION SYSTEMS | SCIE | Q2 | 58.8 | 110/266 | 3.8 |
+| ONLINE INFORMATION REVIEW | 1468-4527 | 1468-4535 | INFORMATION SCIENCE &amp; LIBRARY SCIENCE | SSCI | Q1 | 79.4 | 36/172 | 3.8 |
+| Online Journal of Communication and Media Technologies | 1986-3497 | 1986-3497 | COMMUNICATION | ESCI | Q2 | 72.9 | 62/227 | 2.3 |
+| Online Journal of Public Health Informatics | N/A | 1947-2579 | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q4 | 21.4 | 153/194 | 1.4 |
+| Online Journal of Public Health Informatics | N/A | 1947-2579 | MEDICAL INFORMATICS | ESCI | Q4 | 4.6 | 52/54 | 1.4 |
+| Online Learning | 2472-5749 | 2472-5730 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q1 | 84.1 | 121/760 | 3.1 |
+| Online Social Networks and Media | N/A | 2468-6964 | COMPUTER SCIENCE, INFORMATION SYSTEMS | ESCI | Q2 | 57.0 | 115/266 | 3.6 |
+| Online Social Networks and Media | N/A | 2468-6964 | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q1 | 92.2 | 22/275 | 3.6 |
+| Onoma | 0078-463X | 1783-1644 | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | 0.2 |
+| Onoma | 0078-463X | 1783-1644 | LINGUISTICS | ESCI | Q4 | 9.1 | 284/312 | 0.2 |
+| Onomazein | 0717-1285 | 0718-5758 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 0.3 |
+| Onomazein | 0717-1285 | 0718-5758 | LINGUISTICS | SSCI | Q4 | 15.5 | 264/312 | 0.3 |
+| OPEC Energy Review | 1753-0229 | 1753-0237 | ECONOMICS | ESCI | Q2 | 66.5 | 210/626 | 2.3 |
+| Open Access Emergency Medicine | 1179-1500 | 1179-1500 | EMERGENCY MEDICINE | ESCI | Q2 | 53.6 | 26/55 | 1.7 |
+| Open Access Journal of Clinical Trials | 1179-1519 | 1179-1519 | MEDICINE, RESEARCH &amp; EXPERIMENTAL | ESCI | Q4 | 14.9 | 163/191 | 0.8 |
+| Open Access Journal of Contraception | N/A | 1179-1527 | OBSTETRICS &amp; GYNECOLOGY | ESCI | Q2 | 73.1 | 39/143 | 2.8 |
+| Open Access Journal of Sports Medicine | 1179-1543 | 1179-1543 | SPORT SCIENCES | ESCI | Q2 | 52.6 | 65/136 | 2.1 |
+| Open Access Rheumatology-Research and Reviews | 1179-156X | 1179-156X | RHEUMATOLOGY | ESCI | Q2 | 68.1 | 19/58 | 3.4 |
+| Open Agriculture | 2391-9531 | 2391-9531 | AGRICULTURE, MULTIDISCIPLINARY | ESCI | Q2 | 57.4 | 41/95 | 1.7 |
+| Open Archaeology | 2300-6560 | 2300-6560 | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 1.3 |
+| Open Astronomy | N/A | 2543-6376 | ASTRONOMY &amp; ASTROPHYSICS | SCIE | Q4 | 7.6 | 80/86 | 0.5 |
+| Open Biology | N/A | 2046-2441 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q3 | 41.6 | 192/328 | 3.1 |
+| Open Cardiovascular Medicine Journal | N/A | 1874-1924 | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | ESCI | Q4 | 9.5 | 215/237 | 0.5 |
+| Open Ceramics | 2666-5395 | 2666-5395 | MATERIALS SCIENCE, CERAMICS | ESCI | Q1 | 77.9 | 8/34 | 3.4 |
+| Open Chemistry | 2391-5420 | 2391-5420 | CHEMISTRY, MULTIDISCIPLINARY | SCIE | Q3 | 40.6 | 149/250 | 2.4 |
+| Open Computer Science | 2299-1093 | 2299-1093 | COMPUTER SCIENCE, THEORY &amp; METHODS | ESCI | Q3 | 34.6 | 96/146 | 1.2 |
+| Open Cultural Studies | 2451-3474 | 2451-3474 | CULTURAL STUDIES | ESCI | Q3 | 35.6 | 43/66 | 0.4 |
+| Open Dentistry Journal | 1874-2106 | 1874-2106 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | ESCI | Q4 | 19.7 | 133/165 | 0.9 |
+| OPEN ECONOMIES REVIEW | 0923-7992 | 1573-708X | ECONOMICS | SSCI | Q3 | 29.5 | 442/626 | 0.9 |
+| Open Engineering | 2391-5439 | 2391-5439 | ENGINEERING, MULTIDISCIPLINARY | ESCI | Q3 | 42.4 | 103/178 | 1.4 |
+| Open Forum Infectious Diseases | 2328-8957 | 2328-8957 | IMMUNOLOGY | SCIE | Q2 | 56.0 | 81/183 | 3.8 |
+| Open Forum Infectious Diseases | 2328-8957 | 2328-8957 | INFECTIOUS DISEASES | SCIE | Q2 | 71.3 | 41/141 | 3.8 |
+| Open Forum Infectious Diseases | 2328-8957 | 2328-8957 | MICROBIOLOGY | SCIE | Q2 | 54.8 | 76/167 | 3.8 |
+| Open Geosciences | 2391-5447 | 2391-5447 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q3 | 34.2 | 171/259 | 1.7 |
+| Open Heart | 2053-3624 | 2053-3624 | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | ESCI | Q2 | 61.8 | 91/237 | 3.1 |
+| Open House International-Sustainable &amp; Smart Architecture and Urban Studies | 0168-2601 | 2633-9838 | ARCHITECTURE | AHCI | N/A | N/A | N/A | 2.5 |
+| Open House International-Sustainable &amp; Smart Architecture and Urban Studies | 0168-2601 | 2633-9838 | ENVIRONMENTAL STUDIES | SSCI | Q3 | 39.4 | 123/202 | 2.5 |
+| Open House International-Sustainable &amp; Smart Architecture and Urban Studies | 0168-2601 | 2633-9838 | URBAN STUDIES | SSCI | Q2 | 61.0 | 34/86 | 2.5 |
+| Open Insight | 2007-2406 | 2395-8936 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.1 |
+| Open Learning | 0268-0513 | 1469-9958 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q2 | 74.9 | 191/760 | 2.4 |
+| Open Library of Humanities | N/A | 2056-6700 | HUMANITIES, MULTIDISCIPLINARY | ESCI | N/A | N/A | N/A | 0.6 |
+| Open Life Sciences | 2391-5412 | 2391-5412 | BIOLOGY | SCIE | Q2 | 61.8 | 41/106 | 2.3 |
+| Open Linguistics | 2300-9969 | 2300-9969 | LINGUISTICS | ESCI | Q3 | 37.3 | 196/312 | 0.8 |
+| Open Mathematics | 2391-5455 | 2391-5455 | MATHEMATICS | SCIE | Q2 | 56.4 | 215/492 | 0.8 |
+| Open Medicine | 2391-5463 | 2391-5463 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q2 | 62.4 | 127/336 | 1.8 |
+| Open Mind-Discoveries in Cognitive Science | N/A | 2470-2986 | PSYCHOLOGY, EXPERIMENTAL | ESCI | Q2 | 70.7 | 31/104 | 2.9 |
+| Open Ophthalmology Journal | 1874-3641 | 1874-3641 | OPHTHALMOLOGY | ESCI | Q4 | 7.7 | 91/98 | 0.6 |
+| Open Philosophy | N/A | 2543-8875 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.2 |
+| Open Physics | 2391-5471 | 2391-5471 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q2 | 68.3 | 36/112 | 2.8 |
+| Open Praxis | 2304-070X | 2304-070X | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q1 | 93.9 | 47/760 | 5.0 |
+| OPEN SYSTEMS &amp; INFORMATION DYNAMICS | 1230-1612 | 1793-7191 | PHYSICS, MATHEMATICAL | SCIE | Q3 | 41.8 | 36/61 | 1.4 |
+| OPEN SYSTEMS &amp; INFORMATION DYNAMICS | 1230-1612 | 1793-7191 | STATISTICS &amp; PROBABILITY | SCIE | Q2 | 53.8 | 79/170 | 1.4 |
+| Open Theology | 2300-6579 | 2300-6579 | RELIGION | ESCI | N/A | N/A | N/A | 0.7 |
+| Open Veterinary Journal | 2226-4485 | 2218-6050 | VETERINARY SCIENCES | ESCI | Q2 | 55.6 | 76/170 | 1.6 |
+| OPERA | 0030-3526 | 0030-3526 | MUSIC | AHCI | N/A | N/A | N/A | 0.1 |
+| OPERA QUARTERLY | 0736-0053 | 1476-2870 | MUSIC | AHCI | N/A | N/A | N/A | 0.1 |
+| Opera-Colombia | 1657-8651 | 2346-2159 | PUBLIC ADMINISTRATION | ESCI | Q4 | 1.5 | 96/97 | 0.1 |
+| Operational Research | 1109-2858 | 1866-1505 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q2 | 63.8 | 40/109 | 3.0 |
+| Operations and Supply Chain Management-An International Journal | 1979-3561 | 2579-9363 | MANAGEMENT | ESCI | Q3 | 37.9 | 265/426 | 2.2 |
+| Operations Management Research | 1936-9735 | 1936-9743 | MANAGEMENT | SSCI | Q1 | 80.9 | 82/426 | 6.2 |
+| OPERATIONS RESEARCH | 0030-364X | N/A | MANAGEMENT | SSCI | Q3 | 49.9 | 214/426 | 3.0 |
+| OPERATIONS RESEARCH | 0030-364X | N/A | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q2 | 63.8 | 40/109 | 3.0 |
+| Operations Research and Decisions | 2081-8858 | 2391-6060 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | ESCI | Q4 | 17.0 | 91/109 | 1.3 |
+| Operations Research for Health Care | 2211-6923 | 2211-6923 | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q4 | 24.0 | 148/194 | 1.5 |
+| OPERATIONS RESEARCH LETTERS | 0167-6377 | 1872-7468 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q4 | 10.6 | 98/109 | 1.0 |
+| Operations Research Perspectives | N/A | 2214-7160 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q2 | 65.6 | 38/109 | 3.3 |
+| OPERATIVE DENTISTRY | 0361-7734 | 1559-2863 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q2 | 59.7 | 67/165 | 2.3 |
+| Operative Neurosurgery | 2332-4252 | 2332-4260 | CLINICAL NEUROLOGY | SCIE | Q4 | 23.8 | 226/296 | 1.6 |
+| Operative Neurosurgery | 2332-4252 | 2332-4260 | SURGERY | SCIE | Q3 | 45.3 | 176/321 | 1.6 |
+| Operative Orthopadie und Traumatologie | 0934-6694 | 1439-0981 | ORTHOPEDICS | SCIE | Q4 | 24.8 | 111/147 | 1.1 |
+| Operative Techniques in Orthopaedics | 1048-6666 | 1558-3848 | ORTHOPEDICS | ESCI | Q4 | 5.8 | 139/147 | 0.3 |
+| OPERATIVE TECHNIQUES IN SPORTS MEDICINE | 1060-1872 | 1557-9794 | SPORT SCIENCES | SCIE | Q4 | 12.1 | 120/136 | 0.7 |
+| OPERATIVE TECHNIQUES IN SPORTS MEDICINE | 1060-1872 | 1557-9794 | SURGERY | SCIE | Q4 | 16.7 | 268/321 | 0.7 |
+| Operators and Matrices | 1846-3886 | 1846-3886 | MATHEMATICS | SCIE | Q3 | 47.5 | 259/492 | 0.7 |
+| OPHTHALMIC AND PHYSIOLOGICAL OPTICS | 0275-5408 | 1475-1313 | OPHTHALMOLOGY | SCIE | Q1 | 77.0 | 23/98 | 3.4 |
+| OPHTHALMIC EPIDEMIOLOGY | 0928-6586 | 1744-5086 | OPHTHALMOLOGY | SCIE | Q3 | 36.2 | 63/98 | 1.6 |
+| OPHTHALMIC GENETICS | 1381-6810 | 1744-5094 | GENETICS &amp; HEREDITY | SCIE | Q4 | 9.1 | 175/192 | 1.0 |
+| OPHTHALMIC GENETICS | 1381-6810 | 1744-5094 | OPHTHALMOLOGY | SCIE | Q4 | 17.9 | 81/98 | 1.0 |
+| OPHTHALMIC PLASTIC AND RECONSTRUCTIVE SURGERY | 0740-9303 | 1537-2677 | OPHTHALMOLOGY | SCIE | Q3 | 36.2 | 63/98 | 1.6 |
+| OPHTHALMIC PLASTIC AND RECONSTRUCTIVE SURGERY | 0740-9303 | 1537-2677 | SURGERY | SCIE | Q3 | 45.3 | 176/321 | 1.6 |
+| OPHTHALMIC RESEARCH | 0030-3747 | 1423-0259 | OPHTHALMOLOGY | SCIE | Q3 | 48.5 | 51/98 | 2.1 |
+| Ophthalmic Surgery Lasers &amp; Imaging Retina | 2325-8160 | 2325-8179 | OPHTHALMOLOGY | SCIE | Q4 | 20.9 | 78/98 | 1.1 |
+| Ophthalmic Surgery Lasers &amp; Imaging Retina | 2325-8160 | 2325-8179 | SURGERY | SCIE | Q3 | 29.4 | 227/321 | 1.1 |
+| OPHTHALMOLOGICA | 0030-3755 | 1423-0267 | OPHTHALMOLOGY | SCIE | Q2 | 59.7 | 40/98 | 2.3 |
+| Ophthalmologie | 2731-720X | 2731-7218 | OPHTHALMOLOGY | SCIE | Q4 | 7.7 | 91/98 | 0.6 |
+| OPHTHALMOLOGY | 0161-6420 | 1549-4713 | OPHTHALMOLOGY | SCIE | Q1 | 98.5 | 2/98 | 10.9 |
+| Ophthalmology and Therapy | 2193-8245 | 2193-6528 | OPHTHALMOLOGY | SCIE | Q1 | 82.1 | 18/98 | 4.2 |
+| Ophthalmology Glaucoma | 2589-4234 | 2589-4196 | OPHTHALMOLOGY | ESCI | Q1 | 76.0 | 24/98 | 3.3 |
+| Ophthalmology Retina | 2468-6530 | N/A | OPHTHALMOLOGY | ESCI | Q1 | 91.3 | 9/98 | 5.9 |
+| Ophthalmology Science | 2666-9145 | 2666-9145 | OPHTHALMOLOGY | ESCI | Q1 | 87.2 | 13/98 | 5.0 |
+| Opir Materialiv i Teoria Sporud-Strength of Materials and Theory of Structures | N/A | 2410-2547 | MATERIALS SCIENCE, CHARACTERIZATION &amp; TESTING | ESCI | Q4 | 6.8 | 35/37 | 0.4 |
+| Opsearch | 0030-3887 | 0975-0320 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | ESCI | Q3 | 31.7 | 75/109 | 1.7 |
+| Optica | 2334-2536 | 2334-2536 | OPTICS | SCIE | Q1 | 91.1 | 12/129 | 8.8 |
+| OPTICA APPLICATA | 0078-5466 | 1899-7015 | OPTICS | SCIE | Q4 | 5.8 | 122/129 | 0.5 |
+| Optica Pura y Aplicada | 0030-3917 | 2171-8814 | OPTICS | ESCI | Q4 | 1.2 | 128/129 | 0.2 |
+| Optica Quantum | N/A | 2837-6714 | OPTICS | ESCI | Q1 | 80.2 | 26/129 | 5.1 |
+| Optica Quantum | N/A | 2837-6714 | QUANTUM SCIENCE &amp; TECHNOLOGY | ESCI | Q1 | 76.8 | 7/28 | 5.1 |
+| OPTICAL ENGINEERING | 0091-3286 | 1560-2303 | OPTICS | SCIE | Q4 | 22.1 | 101/129 | 1.2 |
+| OPTICAL FIBER TECHNOLOGY | 1068-5200 | 1095-9912 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | SCIE | Q3 | 49.7 | 186/369 | 2.7 |
+| OPTICAL FIBER TECHNOLOGY | 1068-5200 | 1095-9912 | OPTICS | SCIE | Q2 | 54.7 | 59/129 | 2.7 |
+| OPTICAL FIBER TECHNOLOGY | 1068-5200 | 1095-9912 | TELECOMMUNICATIONS | SCIE | Q3 | 41.3 | 75/127 | 2.7 |
+| OPTICAL MATERIALS | 0925-3467 | 1873-1252 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q2 | 56.0 | 208/472 | 4.3 |
+| OPTICAL MATERIALS | 0925-3467 | 1873-1252 | OPTICS | SCIE | Q2 | 73.3 | 35/129 | 4.3 |
+| Optical Materials Express | 2159-3930 | 2159-3930 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q3 | 34.0 | 312/472 | 2.6 |
+| Optical Materials Express | 2159-3930 | 2159-3930 | OPTICS | SCIE | Q2 | 52.3 | 62/129 | 2.6 |
+| OPTICAL MEMORY AND NEURAL NETWORKS | 1060-992X | 1934-7898 | OPTICS | ESCI | Q4 | 12.8 | 113/129 | 0.9 |
+| OPTICAL REVIEW | 1340-6000 | 1349-9432 | OPTICS | SCIE | Q4 | 18.2 | 106/129 | 1.0 |
+| Optical Switching and Networking | 1573-4277 | 1872-9770 | COMPUTER SCIENCE, INFORMATION SYSTEMS | SCIE | Q1 | 79.5 | 55/266 | 5.5 |
+| Optical Switching and Networking | 1573-4277 | 1872-9770 | OPTICS | SCIE | Q1 | 82.6 | 23/129 | 5.5 |
+| Optical Switching and Networking | 1573-4277 | 1872-9770 | TELECOMMUNICATIONS | SCIE | Q1 | 76.0 | 31/127 | 5.5 |
+| Optics | N/A | 2673-3269 | OPTICS | ESCI | Q3 | 36.0 | 83/129 | 1.8 |
+| OPTICS AND LASER TECHNOLOGY | 0030-3992 | 1879-2545 | OPTICS | SCIE | Q1 | 81.8 | 24/129 | 5.2 |
+| OPTICS AND LASER TECHNOLOGY | 0030-3992 | 1879-2545 | PHYSICS, APPLIED | SCIE | Q1 | 76.2 | 46/191 | 5.2 |
+| OPTICS AND LASERS IN ENGINEERING | 0143-8166 | 1873-0302 | OPTICS | SCIE | Q2 | 71.7 | 37/129 | 4.2 |
+| OPTICS AND SPECTROSCOPY | 0030-400X | 1562-6911 | OPTICS | SCIE | Q4 | 9.7 | 117/129 | 0.7 |
+| OPTICS AND SPECTROSCOPY | 0030-400X | 1562-6911 | SPECTROSCOPY | SCIE | Q4 | 12.8 | 38/43 | 0.7 |
+| OPTICS COMMUNICATIONS | 0030-4018 | 1873-0310 | OPTICS | SCIE | Q2 | 54.7 | 59/129 | 2.7 |
+| Optics Continuum | N/A | 2770-0208 | OPTICS | ESCI | Q3 | 28.3 | 93/129 | 1.5 |
+| OPTICS EXPRESS | 1094-4087 | 1094-4087 | OPTICS | SCIE | Q2 | 65.5 | 45/129 | 3.4 |
+| OPTICS LETTERS | 0146-9592 | 1539-4794 | OPTICS | SCIE | Q2 | 64.0 | 47/129 | 3.3 |
+| OPTIMAL CONTROL APPLICATIONS &amp; METHODS | 0143-2087 | 1099-1514 | AUTOMATION &amp; CONTROL SYSTEMS | SCIE | Q3 | 47.2 | 47/88 | 2.1 |
+| OPTIMAL CONTROL APPLICATIONS &amp; METHODS | 0143-2087 | 1099-1514 | MATHEMATICS, APPLIED | SCIE | Q1 | 81.3 | 65/345 | 2.1 |
+| OPTIMAL CONTROL APPLICATIONS &amp; METHODS | 0143-2087 | 1099-1514 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q3 | 45.4 | 60/109 | 2.1 |
+| OPTIMIZATION | 0233-1934 | 1029-4945 | MATHEMATICS, APPLIED | SCIE | Q2 | 74.3 | 89/345 | 1.8 |
+| OPTIMIZATION | 0233-1934 | 1029-4945 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q3 | 35.3 | 71/109 | 1.8 |
+| OPTIMIZATION AND ENGINEERING | 1389-4420 | 1573-2924 | ENGINEERING, MULTIDISCIPLINARY | SCIE | Q2 | 60.4 | 71/178 | 2.3 |
+| OPTIMIZATION AND ENGINEERING | 1389-4420 | 1573-2924 | MATHEMATICS, INTERDISCIPLINARY APPLICATIONS | SCIE | Q2 | 69.0 | 43/137 | 2.3 |
+| OPTIMIZATION AND ENGINEERING | 1389-4420 | 1573-2924 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q3 | 50.0 | 55/109 | 2.3 |
+| Optimization Letters | 1862-4472 | 1862-4480 | MATHEMATICS, APPLIED | SCIE | Q2 | 57.0 | 149/345 | 1.3 |
+| Optimization Letters | 1862-4472 | 1862-4480 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q4 | 17.0 | 91/109 | 1.3 |
+| OPTIMIZATION METHODS &amp; SOFTWARE | 1055-6788 | 1029-4937 | COMPUTER SCIENCE, SOFTWARE ENGINEERING | SCIE | Q3 | 25.4 | 96/128 | 1.5 |
+| OPTIMIZATION METHODS &amp; SOFTWARE | 1055-6788 | 1029-4937 | MATHEMATICS, APPLIED | SCIE | Q2 | 66.2 | 117/345 | 1.5 |
+| OPTIMIZATION METHODS &amp; SOFTWARE | 1055-6788 | 1029-4937 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q4 | 25.2 | 82/109 | 1.5 |
+| Opto-Electronic Advances | 2096-4579 | 2097-3993 | OPTICS | SCIE | Q1 | 95.7 | 6/129 | 22.4 |
+| Opto-Electronic Science | 2097-0382 | 2097-4000 | OPTICS | ESCI | Q1 | 97.3 | 4/129 | 26.9 |
+| OPTO-ELECTRONICS REVIEW | 1230-3402 | 1896-3757 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | SCIE | Q4 | 10.2 | 332/369 | 0.9 |
+| OPTO-ELECTRONICS REVIEW | 1230-3402 | 1896-3757 | OPTICS | SCIE | Q4 | 12.8 | 113/129 | 0.9 |
+| OPTO-ELECTRONICS REVIEW | 1230-3402 | 1896-3757 | PHYSICS, APPLIED | SCIE | Q4 | 9.2 | 174/191 | 0.9 |
+| Optoelectronics and Advanced Materials-Rapid Communications | 1842-6573 | 2065-3824 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q4 | 2.9 | 459/472 | 0.5 |
+| Optoelectronics and Advanced Materials-Rapid Communications | 1842-6573 | 2065-3824 | OPTICS | SCIE | Q4 | 5.8 | 122/129 | 0.5 |
+| Optoelectronics Instrumentation and Data Processing | 8756-6990 | 1934-7944 | PHYSICS, MULTIDISCIPLINARY | ESCI | Q4 | 12.9 | 98/112 | 0.4 |
+| Optoelectronics Letters | 1673-1905 | 1993-5013 | OPTICS | ESCI | Q4 | 23.6 | 99/129 | 1.4 |
+| OPTOMETRY AND VISION SCIENCE | 1040-5488 | 1538-9235 | OPHTHALMOLOGY | SCIE | Q2 | 62.8 | 37/98 | 2.4 |
+| Opus | 1517-7017 | 1517-7017 | MUSIC | ESCI | N/A | N/A | N/A | 0.2 |
+| Opuscula Mathematica | 1232-9274 | 2300-6919 | MATHEMATICS | ESCI | Q1 | 93.4 | 33/492 | 2.2 |
+| Opuscula-Annual of the Swedish Institutes at Athens and Rome | 2000-0898 | 2000-0898 | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 0.2 |
+| OR SPECTRUM | 0171-6468 | 1436-6304 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q3 | 50.0 | 55/109 | 2.3 |
+| Oral &amp; Maxillofacial Pathology Journal | 0976-1225 | 2322-0384 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | ESCI | Q4 | 2.7 | 161/165 | 0.1 |
+| Oral and Maxillofacial Surgery Clinics of North America | 1042-3699 | 1558-1365 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q3 | 28.2 | 119/165 | 1.3 |
+| Oral and Maxillofacial Surgery-Heidelberg | 1865-1550 | 1865-1569 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | ESCI | Q3 | 37.3 | 104/165 | 1.6 |
+| ORAL DISEASES | 1354-523X | 1601-0825 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q1 | 75.5 | 41/165 | 3.1 |
+| Oral Health &amp; Preventive Dentistry | 1602-1622 | 1757-9996 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q3 | 41.5 | 97/165 | 1.7 |
+| Oral History Review | 0094-0798 | 1533-8592 | HISTORY | AHCI, SSCI | Q1 | 98.6 | 8/553 | 1.4 |
+| ORAL ONCOLOGY | 1368-8375 | 1879-0593 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q1 | 86.4 | 23/165 | 4.0 |
+| ORAL ONCOLOGY | 1368-8375 | 1879-0593 | ONCOLOGY | SCIE | Q2 | 65.3 | 116/333 | 4.0 |
+| Oral Radiology | 0911-6028 | 1613-9674 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q2 | 59.7 | 67/165 | 2.3 |
+| Oral Science International | 1348-8643 | 1881-4204 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | ESCI | Q4 | 11.8 | 146/165 | 0.5 |
+| Oral Surgery Oral Medicine Oral Pathology Oral Radiology | 2212-4403 | 2212-4411 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q2 | 62.1 | 63/165 | 2.4 |
+| Oral-Health Diseases Therapies and Technologies | 2673-6373 | 2673-6373 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | ESCI | Q3 | 34.2 | 109/165 | 1.5 |
+| ORBIS LITTERARUM | 0105-7510 | 1600-0730 | LITERATURE | AHCI | N/A | N/A | N/A | 0.3 |
+| Orbis Tertius | 1851-7811 | 1851-7811 | LITERATURE | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| Orbit-The International Journal on Orbital Disorders-Oculoplastic and Lacrimal Surgery | 0167-6830 | 1744-5108 | OPHTHALMOLOGY | ESCI | Q4 | 11.7 | 87/98 | 0.8 |
+| Orbital-The Electronic Journal of Chemistry | 1984-6428 | 1984-6428 | CHEMISTRY, MULTIDISCIPLINARY | ESCI | Q4 | 15.8 | 211/250 | 0.8 |
+| ORDER-A JOURNAL ON THE THEORY OF ORDERED SETS AND ITS APPLICATIONS | 0167-8094 | 1572-9273 | MATHEMATICS | SCIE | Q4 | 17.4 | 407/492 | 0.4 |
+| Ore and Energy Resource Geology | N/A | 2666-2612 | GEOLOGY | ESCI | Q3 | 45.1 | 34/61 | 1.0 |
+| Ore and Energy Resource Geology | N/A | 2666-2612 | MINING &amp; MINERAL PROCESSING | ESCI | Q4 | 24.3 | 27/35 | 1.0 |
+| ORE GEOLOGY REVIEWS | 0169-1368 | 1872-7360 | GEOLOGY | SCIE | Q1 | 97.5 | 2/61 | 4.3 |
+| ORE GEOLOGY REVIEWS | 0169-1368 | 1872-7360 | MINERALOGY | SCIE | Q1 | 85.0 | 5/30 | 4.3 |
+| ORE GEOLOGY REVIEWS | 0169-1368 | 1872-7360 | MINING &amp; MINERAL PROCESSING | SCIE | Q1 | 81.4 | 7/35 | 4.3 |
+| OREGON HISTORICAL QUARTERLY | 0030-4727 | N/A | HISTORY | AHCI | Q3 | 47.1 | 293/553 | 0.2 |
+| ORGANIC &amp; BIOMOLECULAR CHEMISTRY | 1477-0520 | 1477-0539 | CHEMISTRY, ORGANIC | SCIE | Q2 | 71.6 | 17/58 | 2.8 |
+| Organic Agriculture | 1879-4238 | 1879-4246 | AGRICULTURE, MULTIDISCIPLINARY | ESCI | Q2 | 75.3 | 24/95 | 3.6 |
+| Organic Chemistry Frontiers | N/A | 2052-4129 | CHEMISTRY, ORGANIC | SCIE | Q1 | 90.5 | 6/58 | 4.5 |
+| Organic Communications | 1307-6175 | 1307-6175 | CHEMISTRY, ORGANIC | ESCI | Q3 | 35.3 | 38/58 | 1.5 |
+| ORGANIC ELECTRONICS | 1566-1199 | 1878-5530 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q3 | 39.5 | 286/472 | 2.9 |
+| ORGANIC ELECTRONICS | 1566-1199 | 1878-5530 | PHYSICS, APPLIED | SCIE | Q3 | 50.0 | 96/191 | 2.9 |
+| ORGANIC GEOCHEMISTRY | 0146-6380 | 1873-5290 | GEOCHEMISTRY &amp; GEOPHYSICS | SCIE | Q2 | 66.5 | 35/103 | 2.8 |
+| ORGANIC LETTERS | 1523-7060 | 1523-7052 | CHEMISTRY, ORGANIC | SCIE | Q1 | 92.2 | 5/58 | 4.7 |
+| ORGANIC PREPARATIONS AND PROCEDURES INTERNATIONAL | 0030-4948 | 1945-5453 | CHEMISTRY, ORGANIC | SCIE | Q3 | 26.7 | 43/58 | 1.1 |
+| ORGANIC PROCESS RESEARCH &amp; DEVELOPMENT | 1083-6160 | 1520-586X | CHEMISTRY, APPLIED | SCIE | Q2 | 56.5 | 34/77 | 3.3 |
+| ORGANIC PROCESS RESEARCH &amp; DEVELOPMENT | 1083-6160 | 1520-586X | CHEMISTRY, ORGANIC | SCIE | Q1 | 78.4 | 13/58 | 3.3 |
+| ORGANIC SYNTHESES | 0078-6209 | 2333-3553 | CHEMISTRY, ORGANIC | ESCI | Q4 | 12.9 | 51/58 | 0.7 |
+| Organics | N/A | 2673-401X | CHEMISTRY, ORGANIC | ESCI | Q2 | 75.0 | 15/58 | 3.2 |
+| Organisational and Social Dynamics | 1474-2780 | 2044-3765 | PSYCHOLOGY, APPLIED | ESCI | Q4 | 1.3 | 114/115 | 0.1 |
+| Organised Sound | 1355-7718 | 1469-8153 | MUSIC | AHCI | N/A | N/A | N/A | 0.5 |
+| ORGANISMS DIVERSITY &amp; EVOLUTION | 1439-6092 | 1618-1077 | EVOLUTIONARY BIOLOGY | SCIE | Q4 | 23.1 | 42/54 | 1.8 |
+| ORGANISMS DIVERSITY &amp; EVOLUTION | 1439-6092 | 1618-1077 | ZOOLOGY | SCIE | Q2 | 72.4 | 51/183 | 1.8 |
+| Organizacija | 1318-5454 | 1581-1832 | MANAGEMENT | ESCI | Q4 | 21.7 | 334/426 | 1.3 |
+| ORGANIZATION | 1350-5084 | 1461-7323 | MANAGEMENT | SSCI | Q2 | 55.8 | 189/426 | 3.3 |
+| ORGANIZATION &amp; ENVIRONMENT | 1086-0266 | 1552-7417 | ENVIRONMENTAL STUDIES | SSCI | Q1 | 88.9 | 23/202 | 8.1 |
+| ORGANIZATION &amp; ENVIRONMENT | 1086-0266 | 1552-7417 | MANAGEMENT | SSCI | Q1 | 90.7 | 40/426 | 8.1 |
+| ORGANIZATION SCIENCE | 1047-7039 | N/A | MANAGEMENT | SSCI | Q1 | 79.0 | 90/426 | 5.7 |
+| ORGANIZATION STUDIES | 0170-8406 | 1741-3044 | MANAGEMENT | SSCI | Q1 | 81.3 | 80/426 | 6.4 |
+| Organization Technology and Management in Construction | 1847-5450 | 1847-6228 | MANAGEMENT | ESCI | Q4 | 14.0 | 367/426 | 0.9 |
+| Organization Theory | N/A | 2631-7877 | MANAGEMENT | ESCI | Q1 | 84.4 | 67/426 | 7.0 |
+| ORGANIZATIONAL BEHAVIOR AND HUMAN DECISION PROCESSES | 0749-5978 | 1095-9920 | MANAGEMENT | SSCI | Q2 | 74.5 | 109/426 | 5.0 |
+| ORGANIZATIONAL BEHAVIOR AND HUMAN DECISION PROCESSES | 0749-5978 | 1095-9920 | PSYCHOLOGY, APPLIED | SSCI | Q1 | 85.7 | 17/115 | 5.0 |
+| ORGANIZATIONAL BEHAVIOR AND HUMAN DECISION PROCESSES | 0749-5978 | 1095-9920 | PSYCHOLOGY, SOCIAL | SSCI | Q1 | 92.9 | 6/77 | 5.0 |
+| ORGANIZATIONAL DYNAMICS | 0090-2616 | 1873-3530 | BUSINESS | SSCI | Q1 | 81.0 | 62/323 | 6.3 |
+| ORGANIZATIONAL DYNAMICS | 0090-2616 | 1873-3530 | MANAGEMENT | SSCI | Q1 | 81.1 | 81/426 | 6.3 |
+| ORGANIZATIONAL DYNAMICS | 0090-2616 | 1873-3530 | PSYCHOLOGY, APPLIED | SSCI | Q1 | 88.3 | 14/115 | 6.3 |
+| Organizational Psychology Review | 2041-3866 | 2041-3874 | MANAGEMENT | SSCI | Q2 | 61.9 | 163/426 | 3.8 |
+| Organizational Psychology Review | 2041-3866 | 2041-3874 | PSYCHOLOGY, APPLIED | SSCI | Q1 | 77.0 | 27/115 | 3.8 |
+| ORGANIZATIONAL RESEARCH METHODS | 1094-4281 | 1552-7425 | MANAGEMENT | SSCI | Q1 | 92.6 | 32/426 | 8.7 |
+| ORGANIZATIONAL RESEARCH METHODS | 1094-4281 | 1552-7425 | PSYCHOLOGY, APPLIED | SSCI | Q1 | 95.2 | 6/115 | 8.7 |
+| Organizations and Markets in Emerging Economies | 2029-4581 | 2345-0037 | ECONOMICS | ESCI | Q3 | 33.8 | 415/626 | 1.0 |
+| Organizatsionnaya Psikologiya | 2312-5942 | 2312-5942 | PSYCHOLOGY, APPLIED | ESCI | Q4 | 3.0 | 112/115 | 0.3 |
+| Organogenesis | 1547-6278 | 1555-8592 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q1 | 81.9 | 60/328 | 6.3 |
+| Organogenesis | 1547-6278 | 1555-8592 | DEVELOPMENTAL BIOLOGY | SCIE | Q1 | 88.5 | 5/39 | 6.3 |
+| Organogenesis | 1547-6278 | 1555-8592 | ENGINEERING, BIOMEDICAL | SCIE | Q1 | 79.6 | 27/130 | 6.3 |
+| Organoids | N/A | 2674-1172 | CELL BIOLOGY | ESCI | Q3 | 31.2 | 143/207 | 2.8 |
+| ORGANOMETALLICS | 0276-7333 | 1520-6041 | CHEMISTRY, INORGANIC &amp; NUCLEAR | SCIE | Q3 | 45.6 | 25/45 | 2.4 |
+| ORGANOMETALLICS | 0276-7333 | 1520-6041 | CHEMISTRY, ORGANIC | SCIE | Q2 | 57.8 | 25/58 | 2.4 |
+| Organon F | 1335-0668 | 2585-7150 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.2 |
+| Oriens | 0078-6527 | 1877-8372 | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | 0.7 |
+| ORIENTAL INSECTS | 0030-5316 | 2157-8745 | ENTOMOLOGY | SCIE | Q4 | 16.8 | 92/110 | 0.7 |
+| Oriental Journal of Chemistry | 0970-020X | 2231-5039 | CHEMISTRY, MULTIDISCIPLINARY | ESCI | Q4 | 13.0 | 218/250 | 0.7 |
+| Origini | 0474-6805 | 0474-6805 | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 0.1 |
+| ORIGINS OF LIFE AND EVOLUTION OF BIOSPHERES | 0169-6149 | 1573-0875 | BIOLOGY | SCIE | Q3 | 36.3 | 68/106 | 1.4 |
+| ORIZZONTI | 1591-2787 | 1724-1936 | ARCHAEOLOGY | ESCI | N/A | N/A | N/A | 0.1 |
+| ORL-Journal for Oto-Rhino-Laryngology Head and Neck Surgery | 0301-1569 | 1423-0275 | OTORHINOLARYNGOLOGY | SCIE | Q2 | 75.4 | 17/67 | 2.0 |
+| Ornamental Horticulture-Revista Brasileira de Horticultura Ornamental | N/A | 2447-536X | HORTICULTURE | ESCI | Q4 | 23.3 | 35/45 | 1.1 |
+| Ornamental Horticulture-Revista Brasileira de Horticultura Ornamental | N/A | 2447-536X | PLANT SCIENCES | ESCI | Q3 | 26.5 | 210/285 | 1.1 |
+| Ornamental Plant Research | N/A | 2769-2094 | HORTICULTURE | ESCI | Q2 | 74.4 | 12/45 | 3.1 |
+| ORNIS FENNICA | 0030-5685 | 0030-5685 | ORNITHOLOGY | SCIE | Q3 | 32.8 | 20/29 | 0.7 |
+| ORNIS HUNGARICA | 1215-1610 | 2061-9588 | ORNITHOLOGY | ESCI | Q4 | 12.1 | 26/29 | 0.4 |
+| Ornithological Applications | 0010-5422 | 2732-4621 | ORNITHOLOGY | SCIE | Q1 | 94.8 | 2/29 | 2.7 |
+| ORNITHOLOGICAL SCIENCE | 1347-0558 | 1347-0558 | ORNITHOLOGY | SCIE | Q4 | 15.5 | 25/29 | 0.5 |
+| Ornithology | 0004-8038 | 2732-4613 | ORNITHOLOGY | SCIE | Q1 | 87.9 | 4/29 | 1.9 |
+| Ornithology Research | N/A | 2662-673X | ORNITHOLOGY | SCIE | Q3 | 39.7 | 18/29 | 0.8 |
+| ORNITOLOGIA NEOTROPICAL | 1075-4377 | 1075-4377 | ORNITHOLOGY | SCIE | Q4 | 12.1 | 26/29 | 0.4 |
+| Orphanet Journal of Rare Diseases | N/A | 1750-1172 | GENETICS &amp; HEREDITY | SCIE | Q2 | 68.5 | 61/192 | 3.6 |
+| Orphanet Journal of Rare Diseases | N/A | 1750-1172 | MEDICINE, RESEARCH &amp; EXPERIMENTAL | SCIE | Q2 | 58.9 | 79/191 | 3.6 |
+| Orthodontics &amp; Craniofacial Research | 1601-6335 | 1601-6343 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q2 | 68.8 | 52/165 | 2.7 |
+| Orthopadie | 2731-7145 | 2731-7153 | ORTHOPEDICS | SCIE | Q4 | 18.7 | 120/147 | 0.8 |
+| Orthopaedic Journal of Sports Medicine | N/A | 2325-9671 | ORTHOPEDICS | SCIE | Q1 | 77.2 | 34/147 | 2.9 |
+| Orthopaedic Journal of Sports Medicine | N/A | 2325-9671 | SPORT SCIENCES | SCIE | Q2 | 68.8 | 43/136 | 2.9 |
+| Orthopaedic Nursing | 0744-6020 | 1542-538X | NURSING | SCIE, SSCI | Q4 | 18.8 | 158/194 | 0.9 |
+| Orthopaedic Nursing | 0744-6020 | 1542-538X | ORTHOPEDICS | SCIE | Q4 | 20.1 | 118/147 | 0.9 |
+| Orthopaedic Surgery | 1757-7853 | 1757-7861 | ORTHOPEDICS | SCIE | Q2 | 68.4 | 47/147 | 2.5 |
+| Orthopaedics &amp; Traumatology-Surgery &amp; Research | 1877-0568 | 1877-0568 | ORTHOPEDICS | SCIE | Q2 | 73.8 | 39/147 | 2.7 |
+| Orthopaedics &amp; Traumatology-Surgery &amp; Research | 1877-0568 | 1877-0568 | SURGERY | SCIE | Q1 | 77.4 | 73/321 | 2.7 |
+| ORTHOPEDIC CLINICS OF NORTH AMERICA | 0030-5898 | 1558-1373 | ORTHOPEDICS | SCIE | Q2 | 52.7 | 70/147 | 2.0 |
+| Orthopedic Research and Reviews | N/A | 1179-1462 | ORTHOPEDICS | ESCI | Q2 | 52.7 | 70/147 | 2.0 |
+| Orthopedic Reviews | 2035-8237 | 2035-8164 | ORTHOPEDICS | ESCI | Q3 | 39.8 | 89/147 | 1.6 |
+| ORTHOPEDICS | 0147-7447 | 1938-2367 | ORTHOPEDICS | SCIE | Q3 | 28.9 | 105/147 | 1.3 |
+| ORVOSI HETILAP | 0030-6002 | 1788-6120 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q3 | 44.8 | 186/336 | 1.0 |
+| ORYX | 0030-6053 | 1365-3008 | BIODIVERSITY CONSERVATION | SCIE | Q2 | 63.0 | 29/77 | 2.6 |
+| ORYX | 0030-6053 | 1365-3008 | ECOLOGY | SCIE | Q2 | 53.4 | 96/205 | 2.6 |
+| OSAKA JOURNAL OF MATHEMATICS | 0030-6126 | N/A | MATHEMATICS | SCIE | Q4 | 17.4 | 407/492 | 0.4 |
+| OSGOODE HALL LAW JOURNAL | 0030-6185 | 0030-6185 | LAW | ESCI | Q3 | 45.0 | 244/443 | 0.5 |
+| OSIRIS | 0369-7827 | 1933-8287 | HISTORY &amp; PHILOSOPHY OF SCIENCE | AHCI, SCIE, SSCI | Q1 | 78.8 | 24/111 | 1.3 |
+| Osmanli Arastirmalari-The Journal of Ottoman Studies | 0255-0636 | 0255-0636 | ASIAN STUDIES | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| Osmanli Arastirmalari-The Journal of Ottoman Studies | 0255-0636 | 0255-0636 | HISTORY | AHCI | Q4 | 10.9 | 493/553 | &lt;0.1 |
+| Osong Public Health and Research Perspectives | 2210-9099 | 2233-6052 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q4 | 23.1 | 341/443 | 1.4 |
+| Osteoarthritis and Cartilage | 1063-4584 | 1522-9653 | ORTHOPEDICS | SCIE | Q1 | 98.3 | 3/147 | 9.2 |
+| Osteoarthritis and Cartilage | 1063-4584 | 1522-9653 | RHEUMATOLOGY | SCIE | Q1 | 92.2 | 5/58 | 9.2 |
+| Osteoarthritis and Cartilage Open | N/A | 2665-9131 | ORTHOPEDICS | ESCI | Q1 | 77.2 | 34/147 | 2.9 |
+| Osteoarthritis and Cartilage Open | N/A | 2665-9131 | RHEUMATOLOGY | ESCI | Q2 | 57.8 | 25/58 | 2.9 |
+| Osteologie | 1019-1291 | 2567-5818 | ORTHOPEDICS | ESCI | Q4 | 13.3 | 128/147 | 0.6 |
+| Osteoporosis and Sarcopenia | 2405-5255 | 2405-5263 | ENDOCRINOLOGY &amp; METABOLISM | ESCI | Q3 | 32.1 | 135/198 | 2.4 |
+| Osteoporosis and Sarcopenia | 2405-5255 | 2405-5263 | ORTHOPEDICS | ESCI | Q2 | 64.3 | 53/147 | 2.4 |
+| OSTEOPOROSIS INTERNATIONAL | 0937-941X | 1433-2965 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q1 | 80.1 | 40/198 | 5.4 |
+| Osterreichische Zeitschrift fuer Soziologie | 1011-0070 | 1862-2585 | SOCIOLOGY | ESCI | Q4 | 16.0 | 187/222 | 0.4 |
+| OSTERREICHISCHE ZEITSCHRIFT FUR VOLKSKUNDE | 0029-9669 | N/A | FOLKLORE | AHCI | N/A | N/A | N/A | 0.1 |
+| Osterreichisches Religionspadagogisches Forum | 1018-1539 | 1018-1539 | RELIGION | ESCI | N/A | N/A | N/A | 0.2 |
+| OSTEUROPA | 0030-6428 | 2509-3444 | POLITICAL SCIENCE | SSCI | Q4 | 6.8 | 310/332 | 0.1 |
+| OSTRICH | 0030-6525 | 1727-947X | ORNITHOLOGY | SCIE | Q3 | 32.8 | 20/29 | 0.7 |
+| OTJR-Occupational Therapy Journal of Research | 1539-4492 | 1938-2383 | REHABILITATION | SSCI | Q3 | 36.9 | 111/175 | 1.4 |
+| OTO Open | N/A | 2473-974X | OTORHINOLARYNGOLOGY | ESCI | Q2 | 57.5 | 29/67 | 1.6 |
+| OTOLARYNGOLOGIC CLINICS OF NORTH AMERICA | 0030-6665 | 1557-8259 | OTORHINOLARYNGOLOGY | SCIE | Q2 | 70.9 | 20/67 | 1.9 |
+| Otolaryngology Case Reports | 2468-5488 | 2468-5488 | OTORHINOLARYNGOLOGY | ESCI | Q4 | 12.7 | 59/67 | 0.3 |
+| OTOLARYNGOLOGY-HEAD AND NECK SURGERY | 0194-5998 | 1097-6817 | OTORHINOLARYNGOLOGY | SCIE | Q1 | 85.8 | 10/67 | 2.6 |
+| OTOLARYNGOLOGY-HEAD AND NECK SURGERY | 0194-5998 | 1097-6817 | SURGERY | SCIE | Q2 | 74.6 | 82/321 | 2.6 |
+| OTOLOGY &amp; NEUROTOLOGY | 1531-7129 | 1537-4505 | CLINICAL NEUROLOGY | SCIE | Q3 | 26.2 | 219/296 | 1.7 |
+| OTOLOGY &amp; NEUROTOLOGY | 1531-7129 | 1537-4505 | OTORHINOLARYNGOLOGY | SCIE | Q2 | 60.4 | 27/67 | 1.7 |
+| Otology &amp; Neurotology Open | N/A | 2766-3604 | OTORHINOLARYNGOLOGY | ESCI | Q3 | 42.5 | 39/67 | 1.3 |
+| Otoritas-Jurnal Ilmu Pemerintahan | 2088-3706 | 2502-9320 | POLITICAL SCIENCE | ESCI | Q4 | 15.2 | 282/332 | 0.3 |
+| OUD HOLLAND | N/A | 1875-0176 | ART | AHCI | N/A | N/A | N/A | 0.2 |
+| OUTLOOK ON AGRICULTURE | 0030-7270 | 2043-6866 | AGRICULTURE, MULTIDISCIPLINARY | SCIE | Q2 | 71.1 | 28/95 | 3.2 |
+| OVERLAND | 0030-7416 | N/A | LITERARY REVIEWS | AHCI | N/A | N/A | N/A | 0.4 |
+| Ovidius University Annals of Chemistry | 1583-2430 | 2286-038X | CHEMISTRY, MULTIDISCIPLINARY | ESCI | Q4 | 23.0 | 193/250 | 1.2 |
+| OXFORD ART JOURNAL | 0142-6540 | 1741-7287 | ART | AHCI | N/A | N/A | N/A | 0.1 |
+| OXFORD BULLETIN OF ECONOMICS AND STATISTICS | 0305-9049 | 1468-0084 | ECONOMICS | SSCI | Q2 | 63.5 | 229/626 | 2.1 |
+| OXFORD BULLETIN OF ECONOMICS AND STATISTICS | 0305-9049 | 1468-0084 | SOCIAL SCIENCES, MATHEMATICAL METHODS | SSCI | Q2 | 63.6 | 26/70 | 2.1 |
+| OXFORD BULLETIN OF ECONOMICS AND STATISTICS | 0305-9049 | 1468-0084 | STATISTICS &amp; PROBABILITY | SCIE | Q1 | 79.7 | 35/170 | 2.1 |
+| Oxford Development Studies | 1360-0818 | 1469-9966 | DEVELOPMENT STUDIES | ESCI | Q3 | 34.1 | 44/66 | 1.6 |
+| OXFORD ECONOMIC PAPERS-NEW SERIES | 0030-7653 | 1464-3812 | ECONOMICS | SSCI | Q1 | 75.5 | 154/626 | 2.8 |
+| OXFORD GERMAN STUDIES | 0078-7191 | 1745-9214 | LITERATURE, GERMAN, DUTCH, SCANDINAVIAN | AHCI | N/A | N/A | N/A | 0.2 |
+| Oxford Journal of Archaeology | 0262-5253 | 1468-0092 | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 0.8 |
+| Oxford Journal of Law and Religion | 2047-0770 | 2047-0789 | LAW | ESCI | Q2 | 60.2 | 177/443 | 0.8 |
+| Oxford Journal of Legal Studies | 0143-6503 | 1464-3820 | LAW | SSCI | Q1 | 75.5 | 109/443 | 1.4 |
+| OXFORD LITERARY REVIEW | 0305-1498 | 1757-1634 | LITERARY THEORY &amp; CRITICISM | AHCI | N/A | N/A | N/A | 0.4 |
+| OXFORD LITERARY REVIEW | 0305-1498 | 1757-1634 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.4 |
+| Oxford Medical Case Reports | 2053-8855 | 2053-8855 | MEDICINE, GENERAL &amp; INTERNAL | ESCI | Q3 | 32.6 | 227/336 | 0.6 |
+| Oxford Open Climate Change | N/A | 2634-4068 | ENVIRONMENTAL SCIENCES | ESCI | Q1 | 78.4 | 86/395 | 6.3 |
+| Oxford Open Climate Change | N/A | 2634-4068 | ENVIRONMENTAL STUDIES | ESCI | Q1 | 84.9 | 31/202 | 6.3 |
+| Oxford Open Energy | N/A | 2752-5082 | ENERGY &amp; FUELS | ESCI | Q3 | 31.2 | 132/191 | 3.4 |
+| Oxford Open Energy | N/A | 2752-5082 | ENVIRONMENTAL STUDIES | ESCI | Q2 | 55.7 | 90/202 | 3.4 |
+| Oxford Open Materials Science | 2633-6979 | 2633-6979 | MATERIALS SCIENCE, MULTIDISCIPLINARY | ESCI | Q2 | 56.0 | 208/472 | 4.3 |
+| OXFORD REVIEW OF ECONOMIC POLICY | 0266-903X | 1460-2121 | ECONOMICS | SSCI | Q2 | 61.7 | 240/626 | 2.0 |
+| OXFORD REVIEW OF EDUCATION | 0305-4985 | 1465-3915 | EDUCATION &amp; EDUCATIONAL RESEARCH | SSCI | Q2 | 73.8 | 200/760 | 2.3 |
+| Oxygen | N/A | 2673-9801 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | ESCI | Q2 | 53.5 | 153/328 | 3.7 |
+| OZONE-SCIENCE &amp; ENGINEERING | 0191-9512 | 1547-6545 | ENGINEERING, ENVIRONMENTAL | SCIE | Q4 | 22.2 | 69/88 | 2.3 |
+| OZONE-SCIENCE &amp; ENGINEERING | 0191-9512 | 1547-6545 | ENVIRONMENTAL SCIENCES | SCIE | Q3 | 27.2 | 288/395 | 2.3 |

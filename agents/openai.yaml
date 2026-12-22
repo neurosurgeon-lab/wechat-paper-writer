@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号医学文献写作助手"
+  short_description: "一键完成公众号双版文稿、原文图表、绘图提示词和小红书文稿"
+  default_prompt: "用 $wechat-paper-writer 对我提供的论文或指定期次执行公众号全流程，绘图环节只交付 image2.6 和 Nano Banana 3 共用的提示词 Word。"

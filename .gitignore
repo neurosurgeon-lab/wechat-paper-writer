@@ -1,0 +1,10 @@
+/output/
+/private/
+/references/jcr-2025.xlsx
+*.pdf
+*.PDF
+*二维码*
+*qrcode*
+*qr-code*
+*QRCode*
+.DS_Store

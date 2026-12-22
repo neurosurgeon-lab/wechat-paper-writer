@@ -1,0 +1,3374 @@
+# JCR 2025：P
+
+[返回索引](README.md)
+
+## Journals
+
+| Journal name | Abbreviated journal | ISSN | eISSN | Editions | 2025 JIF | JIF quartile | JIF percentile | JIF rank |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P-Adic Numbers Ultrametric Analysis and Applications | P-ADIC NUMBERS ULTRA | 2070-0466 | 2070-0474 | ESCI | 0.5 | Q4 | 9.9 | 124/137 |
+| PACE-PACING AND CLINICAL ELECTROPHYSIOLOGY | PACE | 0147-8389 | 1540-8159 | SCIE | 1.3 | Q4 | 22.6 | 184/237 |
+| PACHYDERM | PACHYDERM | 1026-2881 | N/A | SCIE | 0.3 | Q4 | 3.2 | 75/77 |
+| Pacific Accounting Review | PAC ACCOUNT REV | 0114-0582 | 2041-5494 | ESCI | 2.1 | Q2 | 53.3 | 114/243 |
+| PACIFIC AFFAIRS | PAC AFF | 0030-851X | 1715-3379 | SSCI | 1.4 | Q1 | 77.4 | 42/184 |
+| Pacific Asia Journal of the Association for Information Systems | PAC ASIA J ASSOC INF | 1943-7536 | 1943-7544 | ESCI | 2.9 | Q2 | 69.5 | 53/172 |
+| Pacific Business Review International | PAC BUS REV INT | 0974-438X | 0974-438X | ESCI | 0.2 | Q4 | 3.3 | 313/323 |
+| PACIFIC CONSERVATION BIOLOGY | PAC CONSERV BIOL | 1038-2097 | 2204-4604 | ESCI | 1.5 | Q3 | 35.7 | 50/77 |
+| Pacific Economic Review | PAC ECON REV | 1361-374X | 1468-0106 | SSCI | 1.5 | Q3 | 49.4 | 317/626 |
+| Pacific Focus | PAC FOCUS | 1225-4657 | 1976-5118 | SSCI | 1.1 | Q2 | 70.4 | 55/184 |
+| PACIFIC HISTORICAL REVIEW | PAC HIST REV | 0030-8684 | N/A | AHCI | 0.4 | Q2 | 70.8 | 162/553 |
+| PACIFIC JOURNAL OF MATHEMATICS | PAC J MATH | 0030-8730 | 1945-5844 | SCIE | 0.7 | Q3 | 47.5 | 259/492 |
+| Pacific Journal of Optimization | PAC J OPTIM | 1348-9151 | 1348-9151 | SCIE | 0.8 | Q3 | 29.4 | 244/345 |
+| Pacific Journalism Review | PAC JOURNAL REV | 1023-9499 | 2324-2035 | ESCI | 0.4 | Q4 | 18.3 | 186/227 |
+| PACIFIC NORTHWEST QUARTERLY | PAC NORTHWEST QUART | 0030-8803 | 2327-9753 | AHCI | &lt;0.1 | Q4 | 10.9 | 493/553 |
+| PACIFIC PHILOSOPHICAL QUARTERLY | PAC PHILOS QUART | 0279-0750 | 1468-0114 | AHCI | 1.0 | N/A | N/A | N/A |
+| PACIFIC REVIEW | PAC REV | 0951-2748 | 1470-1332 | SSCI | 2.4 | Q1 | 93.2 | 13/184 |
+| Pacific Rim International Journal of Nursing Research | PAC RIM INT J NURS R | 1906-8107 | 1906-8107 | ESCI | 0.7 | Q4 | 11.1 | 173/194 |
+| Pacific Rim Property Research Journal | PAC RIM PROP RES J | 1444-5921 | 2201-6716 | ESCI | 0.3 | Q4 | 5.1 | 307/323 |
+| PACIFIC SCIENCE | PAC SCI | 0030-8870 | 1534-6188 | SCIE | 0.6 | Q4 | 15.0 | 156/183 |
+| Pacific-Basin Finance Journal | PAC-BASIN FINANC J | 0927-538X | 1879-0585 | SSCI | 5.4 | Q1 | 89.9 | 25/243 |
+| PACKAGING TECHNOLOGY AND SCIENCE | PACKAG TECHNOL SCI | 0894-3214 | 1099-1522 | SCIE | 4.7 | Q2 | 69.8 | 57/187 |
+| Paddy and Water Environment | PADDY WATER ENVIRON | 1611-2490 | 1611-2504 | SCIE | 2.1 | Q2 | 61.3 | 52/133 |
+| PAEDAGOGICA HISTORICA | PAEDAGOG HIST | 0030-9230 | 1477-674X | SSCI | 0.5 | Q3 | 32.2 | 31/45 |
+| PAEDIATRIC AND PERINATAL EPIDEMIOLOGY | PAEDIATR PERINAT EP | 0269-5022 | 1365-3016 | SCIE | 2.7 | Q1 | 80.3 | 38/190 |
+| Paediatric Respiratory Reviews | PAEDIATR RESPIR REV | 1526-0542 | 1526-0550 | SCIE | 3.4 | Q1 | 88.2 | 23/190 |
+| Paediatrica Indonesiana | PAEDIATR INDONES | 0030-9311 | 2338-476X | ESCI | 0.3 | Q4 | 9.7 | 172/190 |
+| Paediatrics &amp; Child Health | PAED CHILD HEALT-CAN | 1205-7088 | 1918-1485 | SCIE | 2.5 | Q1 | 77.6 | 43/190 |
+| Paediatrics and International Child Health | PAEDIATR INT CHILD H | 2046-9047 | 2046-9055 | SCIE | 1.6 | Q3 | 47.1 | 101/190 |
+| PAEDIATRIE UND PAEDOLOGIE | PADIATR PADOL | 0030-9338 | 1613-7558 | ESCI | 0.1 | Q4 | 1.3 | 188/190 |
+| Paginas de Educacion | PAGINAS EDUC | 1688-5287 | 1688-7468 | ESCI | 0.5 | Q4 | 21.0 | 601/760 |
+| Paideusis-The Journal of the Canadian Philosophy of Education Society | PAIDEUSIS | N/A | 1916-0348 | ESCI | 0.5 | Q4 | 21.0 | 601/760 |
+| PAIN | PAIN | 0304-3959 | 1872-6623 | SCIE | 5.8 | Q1 | 91.0 | 7/72 |
+| Pain and Therapy | PAIN THER | 2193-8237 | 2193-651X | SCIE | 4.4 | Q1 | 81.9 | 54/296 |
+| Pain Management | PAIN MANAG | 1758-1869 | 1758-1877 | ESCI | 1.7 | Q3 | 26.2 | 219/296 |
+| Pain Management Nursing | PAIN MANAG NURS | 1524-9042 | 1532-8635 | SCIE, SSCI | 2.5 | Q2 | 75.0 | 49/194 |
+| PAIN MEDICINE | PAIN MED | 1526-2375 | 1526-4637 | SCIE | 4.0 | Q1 | 84.0 | 12/72 |
+| Pain Physician | PAIN PHYSICIAN | 1533-3159 | N/A | SCIE | 3.2 | Q2 | 71.5 | 21/72 |
+| Pain Practice | PAIN PRACT | 1530-7085 | 1533-2500 | SCIE | 2.7 | Q2 | 63.2 | 27/72 |
+| Pain Reports | PAIN REP | N/A | 2471-2531 | ESCI | 4.3 | Q1 | 86.8 | 10/72 |
+| Pain Research &amp; Management | PAIN RES MANAG | 1203-6765 | 1918-1523 | SCIE | 3.1 | Q2 | 57.3 | 127/296 |
+| Pakistan Heart Journal | PAK HEART J | 0048-2706 | 2227-9199 | ESCI | 0.5 | Q4 | 9.5 | 215/237 |
+| PAKISTAN JOURNAL OF AGRICULTURAL SCIENCES | PAK J AGR SCI | 0552-9034 | 2076-0906 | SCIE | 1.3 | Q3 | 47.9 | 50/95 |
+| Pakistan Journal of Analytical &amp; Environmental Chemistry | PAK J ANAL ENV CHEM | 1996-918X | 2221-5255 | ESCI | 0.4 | Q4 | 3.2 | 107/110 |
+| PAKISTAN JOURNAL OF BOTANY | PAK J BOT | 0556-3321 | 2070-3368 | SCIE | 1.1 | Q3 | 26.5 | 210/285 |
+| Pakistan Journal of Medical Sciences | PAK J MED SCI | 1682-024X | 1681-715X | SCIE | 1.6 | Q2 | 58.8 | 139/336 |
+| Pakistan Journal of Pharmaceutical Sciences | PAK J PHARM SCI | 1011-601X | 1011-601X | SCIE | 0.6 | Q4 | 4.1 | 342/356 |
+| Pakistan Journal of Statistics and Operation Research | PAK J STAT OPER RES | 1816-2711 | 2220-5810 | ESCI | 1.5 | Q2 | 59.7 | 69/170 |
+| PAKISTAN VETERINARY JOURNAL | PAK VET J | 0253-8318 | 2074-7764 | SCIE | 6.5 | Q1 | 97.4 | 5/170 |
+| Palabra | PALABRA | 0121-8530 | 2346-3864 | ESCI | 0.2 | N/A | N/A | N/A |
+| Palabra Clave | PALABRA CLAVE | 0122-8285 | 2027-534X | ESCI | 0.7 | Q3 | 29.7 | 160/227 |
+| Palaeobiodiversity and Palaeoenvironments | PALAEOBIO PALAEOENV | 1867-1594 | 1867-1608 | SCIE | 1.8 | Q2 | 69.8 | 18/58 |
+| Palaeobulgarica-Starobalgaristika | PALAEOBULGARICA | 0204-4021 | 2603-2899 | ESCI | 0.2 | N/A | N/A | N/A |
+| Palaeoentomology | PALAEOENTOMOLOGY | 2624-2826 | 2624-2834 | ESCI | 1.8 | Q2 | 69.8 | 18/58 |
+| PALAEOGEOGRAPHY PALAEOCLIMATOLOGY PALAEOECOLOGY | PALAEOGEOGR PALAEOCL | 0031-0182 | 1872-616X | SCIE | 2.9 | Q1 | 95.7 | 3/58 |
+| Palaeohispanica-Revista sobre Lenguas y Culturas de la Hispania Antigua | PALEOHISPANICA | 1578-5386 | 2603-7637 | ESCI | 0.4 | N/A | N/A | N/A |
+| PALAEONTOGRAPHICA ABTEILUNG A-PALAOZOOLOGIE-STRATIGRAPHIE | PALAEONTOGR ABT A | 0375-0442 | 0375-0442 | SCIE | 1.0 | Q4 | 23.3 | 45/58 |
+| Palaeontographica Abteilung B-Palaeophytologie Palaeobotany-Palaeophytology | PALAEONTOGR ABT B | 2194-900X | 2509-839X | SCIE | 0.3 | Q4 | 0.9 | 58/58 |
+| PALAEONTOLOGIA ELECTRONICA | PALAEONTOL ELECTRON | 1935-3952 | 1094-8074 | SCIE | 1.9 | Q2 | 75.0 | 15/58 |
+| PALAEONTOLOGY | PALAEONTOLOGY | 0031-0239 | 1475-4983 | SCIE | 3.2 | Q1 | 99.1 | 1/58 |
+| Palaeoworld | PALAEOWORLD | 1871-174X | 1875-5887 | SCIE | 1.5 | Q2 | 50.9 | 29/58 |
+| Palaestra | PALAESTRA | 8756-5811 | 2372-1391 | ESCI | 0.2 | Q4 | 9.9 | 685/760 |
+| PALAIOS | PALAIOS | 0883-1351 | 1938-5323 | SCIE | 2.0 | Q1 | 80.2 | 12/58 |
+| Palawan Scientist | PALAWAN SCI | 2467-5903 | 2467-5903 | ESCI | 0.3 | Q4 | 5.2 | 101/106 |
+| PaleoAmerica | PALEOAMERICA | 2055-5563 | 2055-5571 | ESCI | 1.3 | Q2 | 64.7 | 51/143 |
+| PALEOBIOLOGY | PALEOBIOLOGY | 0094-8373 | 1938-5331 | SCIE | 2.9 | Q1 | 95.7 | 3/58 |
+| Paleoceanography and Paleoclimatology | PALEOCEANOGR PALEOCL | 2572-4517 | 2572-4525 | SCIE | 3.0 | Q1 | 97.4 | 2/58 |
+| PALEONTOLOGICAL JOURNAL | PALEONTOL J+ | 0031-0301 | 1555-6174 | SCIE | 0.7 | Q4 | 12.9 | 51/58 |
+| PALEONTOLOGICAL RESEARCH | PALEONTOL RES | 1342-8144 | N/A | SCIE | 0.6 | Q4 | 6.0 | 55/58 |
+| Palestine Exploration Quarterly | PALEST EXPLOR Q | 0031-0328 | 1743-1301 | AHCI | 0.6 | Q1 | 84.0 | 89/553 |
+| Palimpsest-A Journal on Women Gender and the Black International | PALIMPSEST | 2165-1604 | 2165-1612 | ESCI | 0.1 | Q4 | 10.6 | 64/71 |
+| Palliative &amp; Supportive Care | PALLIAT SUPPORT CARE | 1478-9515 | 1478-9523 | SSCI | 2.4 | Q2 | 55.6 | 56/125 |
+| Palliative Care &amp; Social Practice | PALLIAT CARE SOC PR | 2632-3524 | 2632-3524 | ESCI | 2.7 | Q2 | 64.0 | 160/443 |
+| PALLIATIVE MEDICINE | PALLIATIVE MED | 0269-2163 | 1477-030X | SCIE | 6.4 | Q1 | 93.8 | 28/443 |
+| Palliative Medicine in Practice | PALLIAT MED PRACT | 2545-0425 | 2545-1359 | ESCI | 1.0 | Q4 | 9.0 | 177/194 |
+| Palliative Medicine Reports | PALLIAT MED REP | 2689-2820 | 2689-2820 | ESCI | 1.3 | Q4 | 16.8 | 162/194 |
+| PALYNOLOGY | PALYNOLOGY | 0191-6122 | 1558-9188 | SCIE | 1.7 | Q2 | 56.0 | 26/58 |
+| PalZ | PALZ | 0031-0220 | 1867-6812 | SCIE | 1.5 | Q2 | 50.9 | 29/58 |
+| Pamatky Archeologicke | PAMATKY ARCHEOL | 0031-0506 | N/A | AHCI | 0.8 | N/A | N/A | N/A |
+| Pamiec i Sprawiedliwosc | PAMIEC SPRAWIEDL | 1427-7476 | 1427-7476 | ESCI | 0.1 | Q3 | 30.1 | 387/553 |
+| PAMIETNIK LITERACKI | PAMIETNIK LITERACKI | 0031-0514 | 0031-0514 | AHCI | 0.1 | N/A | N/A | N/A |
+| Pampa | PAMPA | 1669-3299 | 2314-0208 | ESCI | 0.4 | Q3 | 30.2 | 129/184 |
+| Pamukkale Universitesi Egitim Fakultesi Dergisi-Pamukkale University Journal of Education | PAMUKKALE U EGIT FAK | 1301-0085 | 1309-0275 | ESCI | 0.3 | Q4 | 13.9 | 655/760 |
+| Pamukkale University Journal of Engineering Sciences-Pamukkale Universitesi Muhendislik Bilimleri Dergisi | PAMUKKALE U J ENG SC | 1300-7009 | 2147-5881 | ESCI | 0.5 | Q4 | 15.4 | 151/178 |
+| Pan African Medical Journal | PAN AFR MED J | N/A | 1937-8688 | ESCI | 0.9 | Q4 | 12.1 | 390/443 |
+| PAN-PACIFIC ENTOMOLOGIST | PAN-PAC ENTOMOL | 0031-0603 | 2162-0237 | SCIE | 0.5 | Q4 | 10.5 | 99/110 |
+| Panacea-Boletin de Medicina y Traduccion | PANACEA | 1537-1964 | 1537-1964 | ESCI | 0.3 | Q4 | 15.5 | 264/312 |
+| PANCREAS | PANCREAS | 0885-3177 | 1536-4828 | SCIE | 2.2 | Q3 | 37.6 | 96/153 |
+| Pancreatology | PANCREATOLOGY | 1424-3903 | 1424-3911 | SCIE | 3.9 | Q2 | 71.6 | 44/153 |
+| Panoeconomicus | PANOECONOMICUS | 1452-595X | 2217-2386 | SSCI | 0.8 | Q3 | 26.3 | 462/626 |
+| Panorama | PANORAMA | 1909-7433 | 2145-308X | ESCI | 1.1 | Q2 | 52.5 | 131/275 |
+| Panta Rei-Digital Journal of History and Didactics of History | PANTA REI | 1136-2464 | 2386-8864 | ESCI | 0.4 | Q2 | 70.8 | 162/553 |
+| Papeles | PAPELES-COLOMBIA | 0123-0670 | 2346-0911 | ESCI | 0.1 | Q4 | 6.8 | 709/760 |
+| Papeles de Europa | PAPELES EUR | 1989-5917 | 1989-5917 | ESCI | 0.1 | Q4 | 11.1 | 164/184 |
+| Papeles de Identidad-Contar la Investigacion de Frontera | PAPEL IDENTIDAD | 3045-5650 | 3045-5650 | ESCI | 0.5 | Q4 | 24.3 | 55/72 |
+| Papeles de Poblacion | PAPELES POBLAC | 1405-7425 | 1405-7425 | SSCI | 0.3 | Q4 | 10.8 | 46/51 |
+| Papeles de Trabajo | PAPEL TRAB | 1851-2577 | 1851-2577 | ESCI | 0.2 | Q4 | 12.9 | 240/275 |
+| Papeles del CEIC-International Journal on Collective Identity Research | PAPEL CEIC | 1695-6494 | 1695-6494 | ESCI | 0.4 | Q4 | 22.9 | 56/72 |
+| Papeles del Psicologo | PAPEL PSICOL | 0214-7823 | 1886-1415 | ESCI | 0.9 | Q3 | 27.7 | 161/222 |
+| Papers from the Institute of Archaeology | PAP INST ARCHAEOL | 0965-9315 | 2041-9015 | ESCI | 0.3 | N/A | N/A | N/A |
+| Papers in Palaeontology | PAP PALAEONTOL | 2056-2799 | 2056-2802 | SCIE | 2.4 | Q1 | 85.3 | 9/58 |
+| Papers in Physics | PAP PHYS-LA PLATA | 1852-4249 | 1852-4249 | ESCI | 0.9 | Q3 | 27.2 | 82/112 |
+| PAPERS IN REGIONAL SCIENCE | PAP REG SCI | 1056-8190 | 1435-5957 | SSCI | 4.0 | Q1 | 88.2 | 21/174 |
+| PAPERS OF THE BIBLIOGRAPHICAL SOCIETY OF AMERICA | PAP BIBLIOGR SOC AM | 0006-128X | 2377-6528 | AHCI | 0.5 | N/A | N/A | N/A |
+| Papers of the British School at Rome | PAP BRIT SCH ROME | 0068-2462 | 2045-239X | AHCI | 0.6 | N/A | N/A | N/A |
+| PAPERS ON LANGUAGE AND LITERATURE | PAP LANG LIT | 0031-1294 | N/A | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| Papers on Social Representations | PAP SOC REPRESENT | 1021-5573 | 1819-3978 | ESCI | 0.7 | Q4 | 4.5 | 74/77 |
+| Papers-Revista de Sociologia | PAPERS | 0210-2862 | 2013-9004 | ESCI | 0.7 | Q3 | 27.7 | 161/222 |
+| Papireto | PAPIRETO | N/A | 2974-668X | ESCI | &lt;0.1 | Q4 | 10.9 | 493/553 |
+| PARAGRAPH | PARAGRAPH | 0264-8334 | 1750-0176 | AHCI | 0.4 | N/A | N/A | N/A |
+| Parallax | PARALLAX | 1353-4645 | 1460-700X | AHCI, SSCI | 0.5 | Q3 | 46.2 | 36/66 |
+| PARALLEL COMPUTING | PARALLEL COMPUT | 0167-8191 | 1872-7336 | SCIE | 1.1 | Q3 | 32.5 | 99/146 |
+| Parallel Processing Letters | PARALLEL PROCESS LET | 0129-6264 | 1793-642X | ESCI | 0.7 | Q4 | 6.2 | 174/185 |
+| Parasite | PARASITE | 1252-607X | 1776-1042 | SCIE | 2.8 | Q2 | 71.3 | 14/47 |
+| Parasite Epidemiology and Control | PARASITE EPIDEM CONT | 2405-6731 | 2405-6731 | ESCI | 2.4 | Q2 | 60.6 | 19/47 |
+| PARASITE IMMUNOLOGY | PARASITE IMMUNOL | 0141-9838 | 1365-3024 | SCIE | 1.2 | Q4 | 11.7 | 42/47 |
+| Parasites &amp; Vectors | PARASITE VECTOR | 1756-3305 | 1756-3305 | SCIE | 3.7 | Q1 | 90.7 | 3/27 |
+| Parasites Hosts and Diseases | PARASITE HOST DIS | 2982-5164 | 2982-6799 | SCIE | 1.6 | Q3 | 35.1 | 31/47 |
+| Parasitologia | PARASITOLOGIA-BASEL | N/A | 2673-6772 | ESCI | 1.5 | Q3 | 30.9 | 33/47 |
+| Parasitologists United Journal | PARASITOL UNITED J | 1687-7942 | 2090-2646 | ESCI | 0.9 | Q4 | 3.2 | 46/47 |
+| PARASITOLOGY | PARASITOLOGY | 0031-1820 | 1469-8161 | SCIE | 2.5 | Q2 | 62.8 | 18/47 |
+| PARASITOLOGY INTERNATIONAL | PARASITOL INT | 1383-5769 | 1873-0329 | SCIE | 2.1 | Q2 | 52.1 | 23/47 |
+| PARASITOLOGY RESEARCH | PARASITOL RES | 0932-0113 | 1432-1955 | SCIE | 1.9 | Q3 | 43.6 | 27/47 |
+| Parenting-Science and Practice | PARENT-SCI PRACT | 1529-5192 | 1532-7922 | SSCI | 1.4 | Q2 | 50.8 | 33/66 |
+| PARERGON | PARERGON | 0313-6221 | 1832-8334 | AHCI | 0.3 | N/A | N/A | N/A |
+| PARIS REVIEW | PARIS REV | 0031-2037 | 0031-2037 | AHCI | 0.1 | N/A | N/A | N/A |
+| PARKINSONISM &amp; RELATED DISORDERS | PARKINSONISM RELAT D | 1353-8020 | 1873-5126 | SCIE | 4.3 | Q1 | 80.9 | 57/296 |
+| Parkinsons Disease | PARKINSONS DIS-US | 2090-8083 | 2042-0080 | SCIE | 2.2 | Q3 | 39.4 | 180/296 |
+| PARLIAMENTARY AFFAIRS | PARLIAMENT AFF | 0031-2290 | 1460-2482 | SSCI | 1.8 | Q2 | 61.0 | 130/332 |
+| Parliamentary History | PARLIAM HIST | 0264-2824 | 1750-0206 | AHCI | 0.2 | Q3 | 47.1 | 293/553 |
+| Partecipazione e Conflitto | PARTECIP CONFL | 1972-7623 | 2035-6609 | ESCI | 1.1 | Q3 | 39.9 | 200/332 |
+| Partial Answers-Journal of Literature and the History of Ideas | PARTIAL ANSW | 1565-3668 | 1936-9247 | AHCI | 0.1 | N/A | N/A | N/A |
+| Partial Differential Equations and Applications | PART DIFFER EQU APPL | 2662-2963 | 2662-2971 | ESCI | 2.6 | Q1 | 89.4 | 37/345 |
+| PARTICLE &amp; PARTICLE SYSTEMS CHARACTERIZATION | PART PART SYST CHAR | 0934-0866 | 1521-4117 | SCIE | 2.7 | Q3 | 35.5 | 305/472 |
+| Particle and Fibre Toxicology | PART FIBRE TOXICOL | 1743-8977 | 1743-8977 | SCIE | 10.6 | Q1 | 93.9 | 7/106 |
+| Particles | PARTICLES-BASEL | N/A | 2571-712X | ESCI | 2.3 | Q2 | 52.3 | 11/22 |
+| PARTICULATE SCIENCE AND TECHNOLOGY | PARTICUL SCI TECHNOL | 0272-6351 | 1548-0046 | SCIE | 2.0 | Q3 | 33.1 | 123/183 |
+| Particuology | PARTICUOLOGY | 1674-2001 | 2210-4291 | SCIE | 4.7 | Q2 | 66.4 | 62/183 |
+| Partner Abuse | PARTN ABUSE | 1946-6560 | 1946-6579 | ESCI | 0.8 | Q4 | 25.0 | 50/66 |
+| PARTY POLITICS | PARTY POLIT | 1354-0688 | 1460-3683 | SSCI | 2.4 | Q2 | 73.6 | 88/332 |
+| Pasado y Memoria-Revista de Historia Contemporanea | PASADO MEM | 1579-3311 | 2386-4745 | ESCI | 0.2 | Q3 | 47.1 | 293/553 |
+| Pasavento-Revista de Estudios Hispanicos | PASAVENTO | 2255-4505 | 2255-4505 | ESCI | 0.1 | N/A | N/A | N/A |
+| Pasos-Revista de Turismo y Patrimonio Cultural | PASOS | 1695-7121 | 1695-7121 | ESCI | 0.6 | Q4 | 14.5 | 121/141 |
+| Passagens-International Review of Political History and Legal Culture | PASSAGENS | 1984-2503 | 1984-2503 | ESCI | 0.1 | Q3 | 30.1 | 387/553 |
+| PAST &amp; PRESENT | PAST PRESENT | 0031-2746 | 1477-464X | AHCI, SSCI | 1.4 | Q1 | 98.6 | 8/553 |
+| Pastoral Care in Education | PASTOR CARE EDUC | 0264-3944 | 1468-0122 | ESCI | 1.3 | Q3 | 47.4 | 400/760 |
+| Pastoral Liturgy-Formation and Resources for Lectionary Worship | PASTOR LITURG | 1446-0661 | 1446-0661 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| Pastoral Psychology | PASTOR PSYCHOL | 0031-2789 | 1573-6679 | ESCI | 1.2 | Q3 | 35.8 | 143/222 |
+| Pastoralism-Research Policy and Practice | PASTORALISM | 2041-7136 | 2041-7136 | ESCI | 3.8 | Q2 | 61.6 | 78/202 |
+| PATHOBIOLOGY | PATHOBIOLOGY | 1015-2008 | 1423-0291 | SCIE | 1.7 | Q3 | 38.8 | 55/89 |
+| Pathogens | PATHOGENS | N/A | 2076-0817 | SCIE | 3.8 | Q2 | 54.8 | 76/167 |
+| Pathogens and Global Health | PATHOG GLOB HEALTH | 2047-7724 | 2047-7732 | SCIE | 3.4 | Q1 | 81.9 | 9/47 |
+| Pathologia | PATHOLOGIA | 2306-8027 | 2310-1237 | ESCI | 0.1 | Q4 | 0.6 | 89/89 |
+| PATHOLOGICA | PATHOLOGICA | 0031-2983 | 1591-951X | ESCI | 2.8 | Q2 | 64.6 | 32/89 |
+| Pathologie | PATHOLOGIE | 2731-7188 | 2731-7196 | SCIE | 0.7 | Q4 | 10.7 | 80/89 |
+| PATHOLOGY | PATHOLOGY | 0031-3025 | 1465-3931 | SCIE | 3.9 | Q1 | 82.6 | 16/89 |
+| PATHOLOGY &amp; ONCOLOGY RESEARCH | PATHOL ONCOL RES | 1219-4956 | 1532-2807 | SCIE | 2.7 | Q2 | 61.2 | 35/89 |
+| PATHOLOGY INTERNATIONAL | PATHOL INT | N/A | 1440-1827 | SCIE | 1.9 | Q3 | 41.0 | 53/89 |
+| PATHOLOGY RESEARCH AND PRACTICE | PATHOL RES PRACT | 0344-0338 | 1618-0631 | SCIE | 3.7 | Q1 | 78.1 | 20/89 |
+| PATHOPHYSIOLOGY | PATHOPHYSIOLOGY-BASE | 0928-4680 | 1873-149X | ESCI | 3.5 | Q1 | 75.8 | 22/89 |
+| PATIENT EDUCATION AND COUNSELING | PATIENT EDUC COUNS | 0738-3991 | 1873-5134 | SCIE; SSCI | 3.1 | Q1 | 90.0 | 28/275 |
+| Patient Preference and Adherence | PATIENT PREFER ADHER | 1177-889X | N/A | SCIE | 2.6 | Q2 | 73.4 | 90/336 |
+| Patient Safety in Surgery | PATIENT SAF SURG | 1754-9493 | 1754-9493 | ESCI | 3.3 | Q1 | 84.6 | 50/321 |
+| Patient-Patient Centered Outcomes Research | PATIENT | 1178-1653 | 1178-1661 | SCIE; SSCI | 4.4 | Q1 | 91.6 | 11/125 |
+| Patient-Related Outcome Measures | PATIENT-RELAT OUTCOM | 1179-271X | 1179-271X | ESCI | 2.4 | Q2 | 50.3 | 97/194 |
+| Patrimonio e Memoria | PATRIM MEM | 1808-1967 | 1808-1967 | ESCI | &lt;0.1 | Q4 | 10.9 | 493/553 |
+| PATTERN ANALYSIS AND APPLICATIONS | PATTERN ANAL APPL | 1433-7541 | 1433-755X | SCIE | 2.6 | Q3 | 38.3 | 130/210 |
+| PATTERN RECOGNITION | PATTERN RECOGN | 0031-3203 | 1873-5142 | SCIE | 9.1 | Q1 | 93.4 | 25/369 |
+| PATTERN RECOGNITION AND IMAGE ANALYSIS | PATTERN RECOGN IMAGE | 1054-6618 | 1555-6212 | ESCI | 0.4 | Q4 | 3.0 | 180/185 |
+| PATTERN RECOGNITION LETTERS | PATTERN RECOGN LETT | 0167-8655 | 1872-7344 | SCIE | 3.5 | Q2 | 51.7 | 102/210 |
+| Patterns | PATTERNS | 2666-3899 | 2666-3899 | ESCI | 10.8 | Q1 | 97.2 | 8/266 |
+| PATTERNS OF PREJUDICE | PATTERNS PREJUDICE | 0031-322X | 1461-7331 | SSCI; AHCI | 0.5 | Q4 | 16.3 | 34/40 |
+| PCI JOURNAL | PCI J | 0887-9672 | 0887-9672 | SCIE | 0.9 | Q4 | 17.8 | 86/104 |
+| Peace and Conflict-Journal of Peace Psychology | PEACE CONFL | 1078-1919 | 1532-7949 | ESCI | 1.4 | Q4 | 24.0 | 59/77 |
+| Peace Economics Peace Science and Public Policy | PEACE ECON PEACE SCI | 1079-2457 | 1554-8597 | ESCI | 1.9 | Q2 | 64.3 | 119/332 |
+| Peace Review-A Journal of Social Justice | PEACE REV | 1040-2659 | 1469-9982 | ESCI | 0.5 | Q4 | 17.6 | 143/173 |
+| Peacebuilding | PEACEBUILDING | 2164-7259 | 2164-7267 | SSCI | 1.4 | Q3 | 48.8 | 89/173 |
+| PEC Innovation | PEC INNOV | N/A | 2772-6282 | ESCI | 2.1 | Q3 | 48.0 | 231/443 |
+| Pedagogia Social Revista Interuniversitaria | PEDAGOG SOC REV INTE | 1989-9742 | 1989-9742 | ESCI | 0.6 | Q4 | 24.1 | 577/760 |
+| Pedagogical Linguistics | PEDAGOG LINGUIST | 2665-9581 | 2665-959X | ESCI | 0.4 | Q4 | 18.8 | 254/312 |
+| Pedagogies | PEDAGOGIES | 1554-480X | 1554-4818 | ESCI | 1.4 | Q2 | 50.1 | 380/760 |
+| Pedagogika-Pedagogy | PEDAGOGIKA | 0861-3982 | 1314-8540 | ESCI | 0.3 | Q4 | 13.9 | 655/760 |
+| Pedagogische Studien | PEDAGOG STUD | 0165-0645 | 2666-3996 | SSCI | 0.5 | Q4 | 21.0 | 601/760 |
+| Pedagogy Culture and Society | PEDAGOG CULT SOC | 1468-1366 | 1747-5104 | ESCI | 2.1 | Q2 | 69.1 | 235/760 |
+| Pedagogy in Health Promotion | PEDAGOGY HEAL PROMOT | 2373-3799 | 2373-3802 | ESCI | 1.3 | Q3 | 47.4 | 400/760 |
+| Pedagogy of Physical Culture and Sports | PEDAGOG PHYS CULT SP | N/A | 2664-9837 | ESCI | 0.9 | Q4 | 24.5 | 107/141 |
+| Pediatria i Medycyna Rodzinna-Paediatrics and Family Medicine | PEDIATR MED RODZ | 1734-1531 | 2451-0742 | ESCI | 0.2 | Q4 | 6.1 | 179/190 |
+| Pediatria-Asuncion | PEDIATRIA-ASUNCION | 1683-979X | 1683-9803 | ESCI | 0.1 | Q4 | 1.3 | 188/190 |
+| PEDIATRIC ALLERGY AND IMMUNOLOGY | PEDIAT ALLERG IMM-UK | 0905-6157 | 1399-3038 | SCIE | 4.5 | Q1 | 96.1 | 8/190 |
+| Pediatric Allergy Immunology and Pulmonology | PEDIAT ALLER IMM PUL | 2151-321X | 2151-3228 | SCIE | 1.3 | Q3 | 38.2 | 118/190 |
+| PEDIATRIC AND DEVELOPMENTAL PATHOLOGY | PEDIATR DEVEL PATHOL | 1093-5266 | 1615-5742 | SCIE | 1.1 | Q3 | 31.3 | 131/190 |
+| PEDIATRIC ANESTHESIA | PEDIATR ANESTH | 1155-5645 | 1460-9592 | SCIE | 1.6 | Q3 | 47.1 | 101/190 |
+| Pediatric Anesthesia and Critical Care Journal | PEDIATR ANESTH CRIT | 2281-8421 | 2281-8421 | ESCI | &lt;0.1 | Q4 | 0.7 | 72/72 |
+| PEDIATRIC ANNALS | PEDIATR ANN | 0090-4481 | 1938-2359 | SCIE | 0.9 | Q3 | 26.6 | 140/190 |
+| PEDIATRIC BLOOD &amp; CANCER | PEDIATR BLOOD CANCER | 1545-5009 | 1545-5017 | SCIE | 2.4 | Q2 | 73.9 | 50/190 |
+| PEDIATRIC CARDIOLOGY | PEDIATR CARDIOL | 0172-0643 | 1432-1971 | SCIE | 1.3 | Q3 | 38.2 | 118/190 |
+| PEDIATRIC CLINICS OF NORTH AMERICA | PEDIATR CLIN N AM | 0031-3955 | 1557-8240 | SCIE | 2.2 | Q2 | 65.5 | 66/190 |
+| Pediatric Critical Care Medicine | PEDIATR CRIT CARE ME | 1529-7535 | 1947-3893 | SCIE | 4.9 | Q1 | 97.1 | 6/190 |
+| Pediatric Dental Journal | PEDIATR DENT J | 0917-2394 | 1880-3997 | ESCI | 1.0 | Q4 | 22.1 | 129/165 |
+| PEDIATRIC DENTISTRY | PEDIATR DENT | 0164-1263 | 1942-5473 | SCIE | 2.1 | Q2 | 61.8 | 73/190 |
+| PEDIATRIC DERMATOLOGY | PEDIATR DERMATOL | 0736-8046 | 1525-1470 | SCIE | 1.2 | Q3 | 32.9 | 128/190 |
+| PEDIATRIC DIABETES | PEDIATR DIABETES | 1399-543X | 1399-5448 | SCIE | 1.9 | Q2 | 55.5 | 85/190 |
+| PEDIATRIC DRUGS | PEDIATR DRUGS | 1174-5878 | 1179-2019 | SCIE | 3.7 | Q1 | 91.8 | 16/190 |
+| PEDIATRIC EMERGENCY CARE | PEDIATR EMERG CARE | 0749-5161 | 1535-1815 | SCIE | 1.1 | Q3 | 35.5 | 36/55 |
+| PEDIATRIC EXERCISE SCIENCE | PEDIATR EXERC SCI | 0899-8493 | 1543-2920 | SCIE | 1.3 | Q3 | 38.2 | 118/190 |
+| Pediatric Gastroenterology Hepatology &amp; Nutrition | PEDIATR GASTROENTERO | 2234-8646 | 2234-8840 | ESCI | 1.3 | Q3 | 38.2 | 118/190 |
+| Pediatric Health Medicine and Therapeutics | PEDIATR HEALTH MED T | N/A | 1179-9927 | ESCI | 1.8 | Q2 | 52.9 | 90/190 |
+| PEDIATRIC HEMATOLOGY AND ONCOLOGY | PEDIATR HEMAT ONCOL | 0888-0018 | 1521-0669 | SCIE | 1.4 | Q3 | 41.3 | 112/190 |
+| PEDIATRIC INFECTIOUS DISEASE JOURNAL | PEDIATR INFECT DIS J | 0891-3668 | 1532-0987 | SCIE | 2.3 | Q2 | 71.3 | 55/190 |
+| Pediatric Investigation | PEDIATR INVEST | 2096-3726 | 2574-2272 | ESCI | 2.0 | Q2 | 59.2 | 78/190 |
+| Pediatric Medicine | PEDIATR MED | N/A | 2617-5428 | ESCI | 0.8 | Q4 | 23.4 | 146/190 |
+| PEDIATRIC NEPHROLOGY | PEDIATR NEPHROL | 0931-041X | 1432-198X | SCIE | 2.5 | Q1 | 77.6 | 43/190 |
+| PEDIATRIC NEUROLOGY | PEDIATR NEUROL | 0887-8994 | 1873-5150 | SCIE | 2.0 | Q2 | 59.2 | 78/190 |
+| PEDIATRIC NEUROSURGERY | PEDIATR NEUROSURG | 1016-2291 | 1423-0305 | SCIE | 1.3 | Q3 | 38.2 | 118/190 |
+| Pediatric Obesity | PEDIATR OBES | 2047-6302 | 2047-6310 | SCIE | 2.5 | Q1 | 77.6 | 43/190 |
+| Pediatric Physical Therapy | PEDIATR PHYS THER | 0898-5669 | 1538-005X | SCIE | 1.9 | Q2 | 56.9 | 76/175 |
+| PEDIATRIC PULMONOLOGY | PEDIATR PULM | 8755-6863 | 1099-0496 | SCIE | 2.4 | Q2 | 73.9 | 50/190 |
+| Pediatric Quality &amp; Safety | PEDIATR QUAL SAF | N/A | 2472-0054 | ESCI | 1.2 | Q3 | 32.9 | 128/190 |
+| PEDIATRIC RADIOLOGY | PEDIATR RADIOL | 0301-0449 | 1432-1998 | SCIE | 2.5 | Q1 | 77.6 | 43/190 |
+| Pediatric Reports | PEDIATRIC REP | 2036-7503 | 2036-7503 | ESCI | 1.9 | Q2 | 55.5 | 85/190 |
+| PEDIATRIC RESEARCH | PEDIATR RES | 0031-3998 | 1530-0447 | SCIE | 3.3 | Q1 | 86.1 | 27/190 |
+| Pediatric Rheumatology | PEDIATR RHEUMATOL | N/A | 1546-0096 | SCIE | 2.3 | Q2 | 71.3 | 55/190 |
+| PEDIATRIC SURGERY INTERNATIONAL | PEDIATR SURG INT | 0179-0358 | 1437-9813 | SCIE | 1.8 | Q2 | 52.9 | 90/190 |
+| PEDIATRIC TRANSPLANTATION | PEDIATR TRANSPLANT | 1397-3142 | 1399-3046 | SCIE | 1.4 | Q3 | 41.3 | 112/190 |
+| PEDIATRICS | PEDIATRICS | 0031-4005 | 1098-4275 | SCIE | 6.1 | Q1 | 97.6 | 5/190 |
+| Pediatrics and Neonatology | PEDIATR NEONATOL | 1875-9572 | 2212-1692 | SCIE | 2.3 | Q2 | 71.3 | 55/190 |
+| PEDIATRICS IN REVIEW | PEDIATR REV | 0191-9601 | 1526-3347 | ESCI | 1.5 | Q3 | 43.9 | 107/190 |
+| PEDIATRICS INTERNATIONAL | PEDIATR INT | 1328-8067 | 1442-200X | SCIE | 0.9 | Q3 | 26.6 | 140/190 |
+| PEDOBIOLOGIA | PEDOBIOLOGIA | 0031-4056 | 1873-1511 | SCIE | 2.6 | Q2 | 53.4 | 96/205 |
+| PEDOSPHERE | PEDOSPHERE | 1002-0160 | 2210-5107 | SCIE | 7.0 | Q1 | 88.5 | 6/48 |
+| Peer Community Journal | PEER COMMUNITY J | N/A | 2804-3871 | ESCI | 2.2 | Q2 | 57.5 | 60/140 |
+| Peer-to-Peer Networking and Applications | PEER PEER NETW APPL | 1936-6442 | 1936-6450 | SCIE | 3.2 | Q2 | 51.3 | 130/266 |
+| PeerJ | PEERJ | 2167-8359 | 2167-8359 | SCIE | 2.9 | Q2 | 68.9 | 44/140 |
+| PeerJ Computer Science | PEERJ COMPUT SCI | N/A | 2376-5992 | SCIE | 2.9 | Q2 | 66.1 | 50/146 |
+| Pennsylvania History-A Journal of Mid-Atlantic Studies | PA HIST | 0031-4528 | 2153-2109 | ESCI | 0.1 | Q3 | 30.1 | 387/553 |
+| PENNSYLVANIA MAGAZINE OF HISTORY AND BIOGRAPHY | PENN MAG HIST BIOG | 0031-4587 | 2169-8546 | AHCI | 0.1 | Q3 | 30.1 | 387/553 |
+| PENSAMIENTO | PENSAMIENTO | 0031-4749 | 2386-5822 | AHCI | 0.2 | N/A | N/A | N/A |
+| Pensamiento al Margen | PENSAM MARGEN | 2386-6098 | 2386-6098 | ESCI | 0.1 | Q4 | 6.8 | 310/332 |
+| Pensando Psicologia | PENSANDO PSICOL | 1900-3099 | 2382-3984 | ESCI | &lt;0.1 | Q4 | 1.6 | 219/222 |
+| Pensando-Revista de Filosofia | PENSANDO | 2178-843X | 2178-843X | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| Pensar en Movimiento-Revista de Ciencias del Ejercicio y la Salud | PENSAR MOV | 1409-0724 | 1659-4436 | ESCI | 0.2 | Q4 | 3.3 | 132/136 |
+| PentecoStudies-An Interdisciplinary Journal for Research on the Pentecostal and Charismatic Movements | PENTECOSTUDIES | 2041-3599 | 1871-7691 | ESCI | 0.1 | N/A | N/A | N/A |
+| People and Nature | PEOPLE NAT | N/A | 2575-8314 | SCIE | 5.8 | Q1 | 94.2 | 5/77 |
+| Peptide Science | PEPTIDE SCI | 2475-8817 | 2475-8817 | SCIE | 1.9 | Q4 | 25.3 | 61/81 |
+| PEPTIDES | PEPTIDES | 0196-9781 | 1873-5169 | SCIE | 3.5 | Q2 | 62.5 | 134/356 |
+| Per Linguam-A Journal of Language Learning | PER LINGUAM | 0259-2312 | 2224-0012 | ESCI | 0.5 | Q4 | 21.0 | 601/760 |
+| Percees-Explorations En Arts Vivants | PERCEES | N/A | 2563-660X | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| PERCEPTION | PERCEPTION | 0301-0066 | 1468-4233 | SCIE; SSCI | 1.5 | Q3 | 32.1 | 67/98 |
+| PERCEPTUAL AND MOTOR SKILLS | PERCEPT MOTOR SKILL | 0031-5125 | 1558-688X | SSCI | 2.4 | Q2 | 58.2 | 44/104 |
+| Perfiles Latinoamericanos | PERFILES LATINOAM | 0188-7653 | 2309-4982 | SSCI | 0.6 | Q3 | 34.7 | 180/275 |
+| Performance Enhancement &amp; Health | PERFORM ENHANC HLTH | 2211-2669 | 2211-2669 | ESCI | 4.1 | Q1 | 89.3 | 15/136 |
+| PERFORMANCE EVALUATION | PERFORM EVALUATION | 0166-5316 | 1872-745X | SCIE | 1.5 | Q3 | 41.4 | 86/146 |
+| Performance Measurement and Metrics | PERFORM MEAS METR | 1467-8047 | 1758-6925 | ESCI | 1.3 | Q3 | 46.8 | 92/172 |
+| PERFORMANCE RESEARCH | PERFORM RES | 1352-8165 | 1469-9990 | AHCI | 0.1 | N/A | N/A | N/A |
+| PERFUSION-UK | PERFUSION-UK | 0267-6591 | 1477-111X | SCIE | 1.3 | Q4 | 24.5 | 76/100 |
+| Perichoresis | PERICHORESIS | 1224-984X | 2284-7308 | ESCI | 0.1 | N/A | N/A | N/A |
+| Periferia | PERIFERIA-BRAZIL | N/A | 1984-9540 | ESCI | &lt;0.1 | Q4 | 2.0 | 745/760 |
+| Perifrasis-Revista de Literatura Teoria y Critica | PERIFRASIS | 2145-8987 | 2145-9045 | ESCI | 0.1 | N/A | N/A | N/A |
+| Perinola-Revista de Investigacion Quevediana | PERINOLA | 1138-6363 | 1138-6363 | AHCI | 0.4 | N/A | N/A | N/A |
+| Periodica Mathematica Hungarica | PERIOD MATH HUNG | 0031-5303 | 1588-2829 | SCIE | 0.5 | Q3 | 26.5 | 362/492 |
+| PERIODICA POLYTECHNICA-CHEMICAL ENGINEERING | PERIOD POLYTECH-CHEM | 0324-5853 | 1587-3765 | SCIE | 2.1 | Q3 | 34.2 | 121/183 |
+| Periodica Polytechnica-Civil Engineering | PERIOD POLYTECH-CIV | 0553-6626 | 1587-3773 | SCIE | 1.7 | Q3 | 32.9 | 130/193 |
+| PERIODICA POLYTECHNICA-MECHANICAL ENGINEERING | PERIOD POLYTECH-MECH | 0324-6051 | 1587-379X | ESCI | 1.3 | Q4 | 22.6 | 143/184 |
+| Periodico di Mineralogia | PERIOD MINERAL | 0369-8963 | 2239-1002 | SCIE | 1.4 | Q3 | 38.3 | 19/30 |
+| Periodico Tche Quimica | PERIOD TCHE QUIM | 1806-0374 | 2179-0302 | ESCI | 0.2 | Q4 | 1.8 | 246/250 |
+| PERIODICUM BIOLOGORUM | PERIOD BIOL | 0031-5362 | N/A | SCIE | 0.4 | Q4 | 9.9 | 96/106 |
+| PERIODONTOLOGY 2000 | PERIODONTOL 2000 | 0906-6713 | 1600-0757 | SCIE | 17.8 | Q1 | 99.7 | 1/165 |
+| Perioperative Care and Operating Room Management | PERIOPER CARE OPER R | N/A | 2405-6030 | ESCI | 1.0 | Q3 | 28.5 | 52/72 |
+| Perioperative Medicine | PERIOPER MED-LONDON | N/A | 2047-0525 | SCIE | 2.5 | Q2 | 73.7 | 85/321 |
+| PERIPLO SUSTENTABLE | PERIPLO SUSTENTABLE | 1870-9036 | 1870-9036 | ESCI | 0.3 | Q4 | 8.9 | 129/141 |
+| PERITONEAL DIALYSIS INTERNATIONAL | PERITON DIALYSIS INT | 0896-8608 | 1718-4304 | SCIE | 1.8 | Q3 | 38.4 | 83/134 |
+| PERMAFROST AND PERIGLACIAL PROCESSES | PERMAFROST PERIGLAC | 1045-6740 | 1099-1530 | SCIE | 4.2 | Q1 | 95.9 | 3/61 |
+| Persian Journal of Acarology | PERSIAN J ACAROL | N/A | 2251-8169 | ESCI | 0.9 | Q3 | 30.5 | 77/110 |
+| Person and the Challenges-The Journal of Theology Education Canon Law and Social Studies Inspired by Pope John Paul II | PERS CHALL | 2083-8018 | 2083-8018 | ESCI | 0.2 | N/A | N/A | N/A |
+| Person-Centered and Experiential Psychotherapies | PERS-CENTERED EXP PS | 1477-9757 | 1752-9182 | ESCI | 1.3 | Q3 | 29.1 | 131/184 |
+| Persona y Derecho | PERS DERECHO | 0211-4526 | 2254-6243 | ESCI | 0.1 | Q4 | 13.9 | 382/443 |
+| PERSONAL RELATIONSHIPS | PERS RELATIONSHIP | 1350-4126 | 1475-6811 | SSCI | 2.0 | Q2 | 68.9 | 21/66 |
+| PERSONALITY AND INDIVIDUAL DIFFERENCES | PERS INDIV DIFFER | 0191-8869 | 1873-3549 | SSCI | 2.8 | Q2 | 66.9 | 26/77 |
+| Personality and Mental Health | PERSONAL MENT HEALTH | 1932-8621 | 1932-863X | SSCI | 2.8 | Q2 | 66.9 | 26/77 |
+| PERSONALITY AND SOCIAL PSYCHOLOGY BULLETIN | PERS SOC PSYCHOL B | 0146-1672 | 1552-7433 | SSCI | 3.3 | Q1 | 78.6 | 17/77 |
+| PERSONALITY AND SOCIAL PSYCHOLOGY REVIEW | PERS SOC PSYCHOL REV | 1088-8683 | 1532-7957 | SSCI | 14.6 | Q1 | 99.4 | 1/77 |
+| Personality Disorders-Theory Research and Treatment | PERSONAL DISORD | 1949-2715 | 1949-2723 | SSCI | 3.6 | Q1 | 84.0 | 30/184 |
+| Personalized Medicine | PERS MED | 1741-0541 | 1744-828X | SCIE | 1.2 | Q4 | 13.9 | 307/356 |
+| Personalized Medicine in Psychiatry | PERS MED PSYCHIAT | 2468-1717 | 2468-1725 | ESCI | 2.1 | Q3 | 42.2 | 170/293 |
+| PERSONNEL PSYCHOLOGY | PERS PSYCHOL | 0031-5826 | 1744-6570 | SSCI | 10.8 | Q1 | 98.7 | 2/115 |
+| PERSONNEL REVIEW | PERS REV | 0048-3486 | 1758-6933 | SSCI | 5.1 | Q1 | 93.5 | 4/54 |
+| PERSOONIA | PERSOONIA | 0031-5850 | N/A | SCIE | 9.5 | Q1 | 89.4 | 4/33 |
+| Perspectiva Educacional | PERSPECT EDUCAC | 0718-9729 | 0718-9729 | ESCI | 0.6 | Q4 | 24.1 | 577/760 |
+| Perspectiva Geografica | PERSPECT GEOGR | 0123-3769 | 2500-8684 | ESCI | 0.2 | Q4 | 12.9 | 152/174 |
+| Perspectiva Teologica | PERSPECT TEOL | 0102-4469 | 2176-8757 | ESCI | 0.2 | N/A | N/A | N/A |
+| Perspectivas de la Comunicacion | PERSPECT COMUN | 0718-4867 | 0718-4867 | ESCI | 0.2 | Q4 | 9.5 | 206/227 |
+| Perspectivas em Ciencia da Informacao | PERSPECT CIENC INF | 1413-9936 | 1981-5344 | ESCI | 0.4 | Q4 | 21.2 | 136/172 |
+| Perspectivas em Dialogo-Revista de Educacao e Sociedade | PERSPECT DIALOGO | 2358-1840 | 2358-1840 | ESCI | 0.1 | Q4 | 6.8 | 709/760 |
+| Perspective-Actualite en Histoire de L Art | PERSPECT-ACTUAL HIST | 1777-7852 | 1777-7852 | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| PERSPECTIVES IN BIOLOGY AND MEDICINE | PERSPECT BIOL MED | 0031-5982 | 1529-8795 | SCIE | 0.7 | Q2 | 58.1 | 47/111 |
+| Perspectives in Ecology and Conservation | PERSPECT ECOL CONSER | 2530-0644 | 2530-0644 | SCIE | 5.0 | Q1 | 85.1 | 12/77 |
+| PERSPECTIVES IN PLANT ECOLOGY EVOLUTION AND SYSTEMATICS | PERSPECT PLANT ECOL | 1433-8319 | 1433-8319 | SCIE | 2.5 | Q2 | 59.1 | 117/285 |
+| PERSPECTIVES IN PSYCHIATRIC CARE | PERSPECT PSYCHIATR C | 0031-5990 | 1744-6163 | SCIE, SSCI | 2.1 | Q2 | 60.1 | 78/194 |
+| Perspectives in Public Health | PERSPECT PUBLIC HEAL | 1757-9139 | 1757-9147 | SSCI | 2.3 | Q2 | 52.9 | 209/443 |
+| Perspectives Medievales-Revue d'epistemologie des Langues et Litteratures du Moyen Age | PERSPECT MEDIEV | 2103-6527 | 2262-5534 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| Perspectives on Behavior Science | PERSPECT BEHAV SCI | 2520-8969 | 2520-8977 | SSCI | 2.0 | Q2 | 51.9 | 89/184 |
+| Perspectives on Global Development and Technology | PERSPECT GLOB DEV TE | 1569-1500 | 1569-1497 | ESCI | 0.6 | Q4 | 8.3 | 61/66 |
+| Perspectives on Medical Education | PERSPECT MED EDUC | 2212-2761 | 2212-277X | SCIE | 3.5 | Q1 | 81.5 | 17/89 |
+| Perspectives on Politics | PERSPECT POLIT | 1537-5927 | 1541-0986 | SSCI | 3.5 | Q1 | 86.6 | 45/332 |
+| Perspectives on Psychological Science | PERSPECT PSYCHOL SCI | 1745-6916 | 1745-6924 | SSCI | 9.5 | Q1 | 97.1 | 7/222 |
+| Perspectives on Public Management and Governance | PERSPECT PUBLIC MAN | 2398-4910 | 2398-4929 | ESCI | 3.3 | Q1 | 76.8 | 23/97 |
+| Perspectives on Science and Christian Faith | PERSPECT SCI CHRIST | 0892-2675 | 0892-2675 | ESCI | 1.4 | N/A | N/A | N/A |
+| PERSPECTIVES ON SEXUAL AND REPRODUCTIVE HEALTH | PERSPECT SEX REPRO H | 1538-6341 | 1931-2393 | SSCI | 3.1 | Q1 | 91.7 | 6/66 |
+| Perspectives-Studies in Translation Theory and Practice | PERSPECT STUD TRANSL | 0907-676X | 1747-6623 | AHCI; SSCI | 1.2 | Q2 | 55.3 | 140/312 |
+| Pertanika Journal of Science and Technology | PERTANIKA J SCI TECH | 0128-7680 | 0128-7680 | ESCI | 1.1 | Q3 | 38.9 | 86/140 |
+| Pertanika Journal of Social Science and Humanities | PERTANIKA J SOC SCI | 0128-7702 | 2231-8534 | ESCI | 0.6 | Q3 | 34.7 | 180/275 |
+| PERTANIKA JOURNAL OF TROPICAL AGRICULTURAL SCIENCE | PERTANIKA J TROP AGR | 1511-3701 | 2231-8542 | ESCI | 0.6 | Q3 | 27.9 | 69/95 |
+| Pervasive and Mobile Computing | PERVASIVE MOB COMPUT | 1574-1192 | 1873-1589 | SCIE | 3.9 | Q2 | 60.0 | 107/266 |
+| PESQUISA AGROPECUARIA BRASILEIRA | PESQUI AGROPECU BRAS | 0100-204X | 1678-3921 | SCIE | 0.6 | Q3 | 27.9 | 69/95 |
+| Pesquisa Agropecuaria Tropical | PESQUI AGROPECU TROP | 1517-6398 | 1983-4063 | ESCI | 1.3 | Q3 | 47.9 | 50/95 |
+| Pesquisa Brasileira em Odontopediatria e Clinica Integrada | PESQUI BRAS ODONTOPE | 1519-0501 | 1983-4632 | ESCI | 0.5 | Q4 | 11.8 | 146/165 |
+| PESQUISA VETERINARIA BRASILEIRA | PESQUI VET BRASIL | 0100-736X | 1678-5150 | SCIE | 0.8 | Q3 | 26.2 | 126/170 |
+| PEST MANAGEMENT SCIENCE | PEST MANAG SCI | 1526-498X | 1526-4998 | SCIE | 4.2 | Q1 | 93.2 | 8/110 |
+| Pesticide Biochemistry and Physiology | PESTIC BIOCHEM PHYS | 0048-3575 | 1095-9939 | SCIE | 4.8 | Q1 | 97.7 | 3/110 |
+| PET Clinics | PET CLIN | 1556-8598 | 1559-7814 | ESCI | 3.1 | Q2 | 68.0 | 70/217 |
+| Petroleum | PETROLEUM-PRC | 2405-6561 | 2405-5816 | ESCI | 5.5 | Q1 | 88.6 | 3/22 |
+| PETROLEUM CHEMISTRY | PETROL CHEM+ | 0965-5441 | 1555-6239 | SCIE | 1.1 | Q3 | 43.2 | 13/22 |
+| Petroleum Exploration and Development | PETROL EXPLOR DEV+ | 2096-4803 | 1876-3804 | SCIE | 10.7 | Q1 | 97.7 | 1/22 |
+| PETROLEUM GEOSCIENCE | PETROL GEOSCI | 1354-0793 | 2041-496X | SCIE | 1.6 | Q3 | 32.2 | 176/259 |
+| Petroleum Research | PETROL RES-PRC | 2096-2495 | 2524-1729 | ESCI | 3.8 | Q2 | 65.9 | 8/22 |
+| Petroleum Science | PETROL SCI | 1672-5107 | 1995-8226 | SCIE | 6.4 | Q1 | 93.2 | 2/22 |
+| PETROLEUM SCIENCE AND TECHNOLOGY | PETROL SCI TECHNOL | 1091-6466 | 1532-2459 | SCIE | 1.3 | Q3 | 47.7 | 12/22 |
+| PETROLOGY | PETROLOGY+ | 0869-5911 | 1556-2085 | SCIE | 1.0 | Q4 | 20.9 | 82/103 |
+| Petrophysics | PETROPHYSICS | 1529-9074 | 1529-9074 | SCIE | 1.1 | Q3 | 43.2 | 13/22 |
+| PFERDEHEILKUNDE | PFERDEHEILKUNDE | 0177-7726 | N/A | SCIE | 0.2 | Q4 | 3.2 | 165/170 |
+| PFG-Journal of Photogrammetry Remote Sensing and Geoinformation Science | PFG-J PHOTOGRAMM REM | 2512-2789 | 2512-2819 | SCIE | 3.1 | Q3 | 47.7 | 35/66 |
+| Pflege | PFLEGE | 1012-5302 | 1664-283X | SCIE, SSCI | 0.6 | Q4 | 10.1 | 175/194 |
+| PFLUGERS ARCHIV-EUROPEAN JOURNAL OF PHYSIOLOGY | PFLUG ARCH EUR J PHY | 0031-6768 | 1432-2013 | SCIE | 3.2 | Q2 | 70.2 | 27/89 |
+| PHAGE-Therapy Applications and Research | PHAGE-THER APPL RES | N/A | 2641-6549 | ESCI | 2.5 | Q3 | 44.3 | 25/44 |
+| Phainomena | PHAINOMENA | 1318-3362 | 2232-6650 | ESCI | 0.3 | N/A | N/A | N/A |
+| Phares-Revue Philosophique Etudiante de l Universite Laval | PHARES | 1496-8533 | 1496-8533 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| PHARMACEUTICAL BIOLOGY | PHARM BIOL | 1388-0209 | 1744-5116 | SCIE | 6.0 | Q1 | 88.9 | 32/285 |
+| Pharmaceutical Care Espana | PHARM CARE ESP | 1139-6202 | 1139-6202 | ESCI | 0.4 | Q4 | 2.4 | 348/356 |
+| PHARMACEUTICAL CHEMISTRY JOURNAL | PHARM CHEM J+ | 0091-150X | 1573-9031 | SCIE | 0.8 | Q4 | 7.7 | 329/356 |
+| PHARMACEUTICAL DEVELOPMENT AND TECHNOLOGY | PHARM DEV TECHNOL | 1083-7450 | 1097-9867 | SCIE | 2.9 | Q2 | 51.5 | 173/356 |
+| Pharmaceutical Medicine | PHARM MED | 1178-2595 | 1179-1993 | ESCI | 4.7 | Q1 | 78.2 | 78/356 |
+| PHARMACEUTICAL RESEARCH | PHARM RES-DORDR | 0724-8741 | 1573-904X | SCIE | 4.1 | Q2 | 70.4 | 106/356 |
+| Pharmaceutical Sciences | PHARM SCI-IRAN | 1735-403X | 2383-2886 | ESCI | 1.8 | Q3 | 27.7 | 258/356 |
+| PHARMACEUTICAL STATISTICS | PHARM STAT | 1539-1604 | 1539-1612 | SCIE | 1.5 | Q2 | 59.7 | 69/170 |
+| Pharmaceuticals | PHARMACEUTICALS-BASE | N/A | 1424-8247 | SCIE | 5.7 | Q1 | 85.5 | 52/356 |
+| Pharmaceutics | PHARMACEUTICS | N/A | 1999-4923 | SCIE | 6.9 | Q1 | 90.6 | 34/356 |
+| PHARMACIA | PHARMACIA | 0428-0296 | 2603-557X | ESCI | 1.5 | Q4 | 19.8 | 286/356 |
+| PHARMACOECONOMICS | PHARMACOECONOMICS | 1170-7690 | 1179-2027 | SSCI; SCIE | 4.7 | Q1 | 93.2 | 9/125 |
+| Pharmacoeconomics-Open | PHARMACOECON-OPEN | 2509-4262 | 2509-4254 | ESCI | 2.4 | Q2 | 68.8 | 196/626 |
+| Pharmacoepidemiology | PHARMACOEPIDEM-BASEL | N/A | 2813-0618 | ESCI | 1.6 | Q4 | 22.6 | 276/356 |
+| PHARMACOEPIDEMIOLOGY AND DRUG SAFETY | PHARMACOEPIDEM DR S | 1053-8569 | 1099-1557 | SCIE | 2.6 | Q2 | 61.1 | 173/443 |
+| Pharmacogenetics and Genomics | PHARMACOGENET GENOM | 1744-6872 | 1744-6880 | SCIE | 1.6 | Q4 | 22.6 | 276/356 |
+| PHARMACOGENOMICS | PHARMACOGENOMICS | 1462-2416 | 1744-8042 | SCIE | 1.6 | Q4 | 22.6 | 276/356 |
+| Pharmacogenomics &amp; Personalized Medicine | PHARMACOGEN PERS MED | N/A | 1178-7066 | SCIE | 2.4 | Q3 | 39.7 | 215/356 |
+| PHARMACOGENOMICS JOURNAL | PHARMACOGENOMICS J | 1470-269X | 1473-1150 | SCIE | 2.8 | Q2 | 55.5 | 86/192 |
+| Pharmacognosy Magazine | PHARMACOGN MAG | 0973-1296 | 0976-4062 | SCIE | 1.0 | Q4 | 3.5 | 70/72 |
+| Pharmacognosy Research | PHARMACOGN RES | 0974-8490 | 0976-4836 | ESCI | 0.9 | Q4 | 10.0 | 321/356 |
+| Pharmacological Reports | PHARMACOL REP | 1734-1140 | 2299-5684 | SCIE | 4.5 | Q2 | 74.9 | 90/356 |
+| PHARMACOLOGICAL RESEARCH | PHARMACOL RES | 1043-6618 | 1096-1186 | SCIE | 12.2 | Q1 | 96.5 | 13/356 |
+| PHARMACOLOGICAL REVIEWS | PHARMACOL REV | 0031-6997 | 1521-0081 | SCIE | 20.3 | Q1 | 98.7 | 5/356 |
+| PHARMACOLOGY | PHARMACOLOGY | 0031-7012 | 1423-0313 | SCIE | 2.8 | Q3 | 49.3 | 181/356 |
+| PHARMACOLOGY &amp; THERAPEUTICS | PHARMACOL THERAPEUT | 0163-7258 | 1879-016X | SCIE | 13.5 | Q1 | 97.3 | 10/356 |
+| PHARMACOLOGY BIOCHEMISTRY AND BEHAVIOR | PHARMACOL BIOCHEM BE | 0091-3057 | 1873-5177 | SCIE | 2.4 | Q2 | 58.8 | 24/57 |
+| Pharmacology Research &amp; Perspectives | PHARMACOL RES PERSPE | 2052-1707 | 2052-1707 | SCIE | 2.6 | Q3 | 45.4 | 195/356 |
+| PHARMACOPSYCHIATRY | PHARMACOPSYCHIATRY | 0176-3679 | 1439-0795 | SCIE | 2.3 | Q3 | 45.9 | 159/293 |
+| PHARMACOTHERAPY | PHARMACOTHERAPY | 0277-0008 | 1875-9114 | SCIE | 4.0 | Q2 | 69.5 | 109/356 |
+| Pharmacy | PHARMACY-BASEL | N/A | 2226-4787 | ESCI | 2.2 | Q3 | 35.3 | 231/356 |
+| Pharmacy &amp; Pharmacology-Farmatsiya i Farmakologiya | PHARM PHARMACOL-RUSS | 2307-9266 | 2413-2241 | ESCI | 0.3 | Q4 | 1.5 | 351/356 |
+| PHARMACY EDUCATION | PHARM EDUC | 1560-2214 | 1477-2701 | ESCI | 0.5 | Q4 | 15.2 | 76/89 |
+| Pharmacy Practice-Granada | PHARM PRACT-GRANADA | 1885-642X | 1886-3655 | ESCI | 0.7 | Q4 | 6.6 | 333/356 |
+| PharmaNutrition | PHARMANUTRITION | 2213-4344 | 2213-4344 | ESCI | 2.9 | Q2 | 51.5 | 173/356 |
+| PHARMAZIE | PHARMAZIE | 0031-7144 | 0031-7144 | SCIE | 0.7 | Q4 | 13.0 | 218/250 |
+| PHASE TRANSITIONS | PHASE TRANSIT | 0141-1594 | 1029-0338 | SCIE | 1.3 | Q3 | 37.1 | 20/31 |
+| Phenomenology &amp; Practice | PHENOMENOL PRACT | 1913-4711 | 1913-4711 | ESCI | 0.3 | N/A | N/A | N/A |
+| Phenomenology and the Cognitive Sciences | PHENOMENOL COGN SCI | 1568-7759 | 1572-8676 | AHCI | 1.8 | N/A | N/A | N/A |
+| Phenomics | PHENOMICS | 2730-583X | 2730-5848 | ESCI | 5.5 | Q1 | 83.1 | 33/192 |
+| PHI DELTA KAPPAN | PHI DELTA KAPPAN | 0031-7217 | 1940-6487 | SSCI | 0.7 | Q3 | 26.9 | 556/760 |
+| PHILIPPINE AGRICULTURAL SCIENTIST | PHILIPP AGRIC SCI | 1655-9711 | 3082-5547 | SCIE | 0.5 | Q4 | 20.5 | 76/95 |
+| Philippine Journal of Crop Science | PHILIPP J CROP SCI | 0115-463X | N/A | SCIE | 0.2 | Q4 | 1.9 | 131/133 |
+| Philippine Political Science Journal | PHILIPP POLIT SCI J | 0115-4451 | 2165-025X | ESCI | 0.4 | Q3 | 30.2 | 129/184 |
+| Philippine Studies-Historical and Ethnographic Viewpoints | PHILIP ST HIS ETH VI | 2244-1093 | 2244-1638 | ESCI | 0.5 | Q1 | 78.4 | 120/553 |
+| Philippiniana Sacra | PHILIPPINIANA SACRA | 0115-9577 | 2651-7418 | ESCI | 0.2 | N/A | N/A | N/A |
+| Philobiblon-Transylvanian Journal of Multidisciplinary Research in Humanities | PHILOBIBLON | 1224-7448 | 2247-8442 | ESCI | 0.1 | N/A | N/A | N/A |
+| Philologia Classica | PHILOL CLASSICA | 0202-2532 | 2618-6969 | ESCI | 0.1 | N/A | N/A | N/A |
+| Philologia Hispalensis | PHILOL HISPALENSIS | 1132-0265 | 2253-8321 | ESCI | 0.5 | Q3 | 26.1 | 231/312 |
+| Philologica Canariensia | PHILOL CANARIENSIA | 1136-3169 | 2386-8635 | ESCI | 0.2 | N/A | N/A | N/A |
+| Philologica Jassyensia | PHILOL JASSYENSIA | 1841-5377 | 2247-8353 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| Philological Class | PHILOL CL | 2071-2405 | 2071-2405 | ESCI | &lt;0.1 | Q4 | 2.0 | 745/760 |
+| Philological Encounters | PHILOLOG ENCOUNTERS | 2451-9189 | 2451-9197 | ESCI | 0.3 | N/A | N/A | N/A |
+| PHILOLOGICAL QUARTERLY | PHILOLOGICAL QUART | 0031-7977 | N/A | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| Philologus | PHILOLOGUS | 0031-7985 | 2196-7008 | AHCI | 0.1 | N/A | N/A | N/A |
+| Philomusica | PHILOMUSICA | 1826-9001 | 1826-9001 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| Philosophers Imprint | PHILOS IMPRINT | 1533-628X | N/A | AHCI | 2.1 | N/A | N/A | N/A |
+| PHILOSOPHIA | PHILOSOPHIA | 0048-3893 | 1574-9274 | AHCI | 0.4 | N/A | N/A | N/A |
+| Philosophia Africana | PHILOS AFR | 1539-8250 | 1944-7914 | AHCI | 0.1 | N/A | N/A | N/A |
+| Philosophia Mathematica | PHILOS MATH | 0031-8019 | 1744-6406 | SCIE; AHCI | 0.9 | Q2 | 72.5 | 31/111 |
+| PhiloSOPHIA-A Journal of Continental Feminism | PHILOSOPHIA-J CONT F | 2155-0891 | 2155-0905 | ESCI | 0.1 | N/A | N/A | N/A |
+| Philosophia-International Journal of Philosophy | PHILOS-INT J PHILOS | 2244-1875 | 2244-1883 | AHCI | 0.4 | N/A | N/A | N/A |
+| Philosophical Explorations | PHILOS EXPLOR | 1386-9795 | 1741-5918 | AHCI | 1.2 | N/A | N/A | N/A |
+| PHILOSOPHICAL FORUM | PHILOS FORUM | 0031-806X | 1467-9191 | AHCI | 0.5 | N/A | N/A | N/A |
+| Philosophical Inquiries | PHILOS INQ | 2281-8618 | 2282-0248 | ESCI | 0.1 | N/A | N/A | N/A |
+| PHILOSOPHICAL INVESTIGATIONS | PHILOS INVEST | 0190-0536 | 1467-9205 | AHCI | 0.5 | N/A | N/A | N/A |
+| Philosophical Issues | PHILOS ISSUES | 1533-6077 | 1758-2237 | AHCI | 0.7 | N/A | N/A | N/A |
+| PHILOSOPHICAL MAGAZINE | PHILOS MAG | 1478-6435 | 1478-6443 | SCIE | 1.3 | Q3 | 32.5 | 66/97 |
+| PHILOSOPHICAL MAGAZINE LETTERS | PHIL MAG LETT | 0950-0839 | 1362-3036 | SCIE | 1.9 | Q3 | 47.9 | 51/97 |
+| Philosophical Papers | PHILOS PAP | 0556-8641 | 1996-8523 | AHCI | 3.6 | N/A | N/A | N/A |
+| Philosophical Perspectives | PHILOS PERSPECT | 1520-8583 | 1758-2245 | AHCI | 3.9 | N/A | N/A | N/A |
+| PHILOSOPHICAL PSYCHOLOGY | PHILOS PSYCHOL | 0951-5089 | 1465-394X | SSCI | 1.7 | Q2 | 58.3 | 33/78 |
+| PHILOSOPHICAL QUARTERLY | PHILOS QUART | 0031-8094 | 1467-9213 | AHCI | 1.3 | N/A | N/A | N/A |
+| PHILOSOPHICAL REVIEW | PHILOS REV | 0031-8108 | 1558-1470 | AHCI | 3.9 | N/A | N/A | N/A |
+| PHILOSOPHICAL STUDIES | PHILOS STUD | 0031-8116 | 1573-0883 | AHCI | 1.4 | N/A | N/A | N/A |
+| PHILOSOPHICAL TRANSACTIONS OF THE ROYAL SOCIETY A-MATHEMATICAL PHYSICAL AND ENGINEERING SCIENCES | PHILOS T R SOC A | 1364-503X | 1471-2962 | SCIE | 3.7 | Q1 | 77.5 | 32/140 |
+| PHILOSOPHICAL TRANSACTIONS OF THE ROYAL SOCIETY B-BIOLOGICAL SCIENCES | PHILOS T R SOC B | 0962-8436 | 1471-2970 | SCIE | 5.3 | Q1 | 87.3 | 14/106 |
+| Philosophies | PHILOSOPHIES | N/A | 2409-9287 | ESCI | 0.7 | Q2 | 58.1 | 47/111 |
+| Philosophiques | PHILOSOPHIQUES | 0316-2923 | 1492-1391 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| PHILOSOPHISCHE RUNDSCHAU | PHILOS RUNDSCH | 0031-8159 | 1868-7261 | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| PHILOSOPHISCHES JAHRBUCH | PHILOS JAHRB | 0031-8183 | 0031-8183 | AHCI | 0.3 | N/A | N/A | N/A |
+| PHILOSOPHY | PHILOSOPHY | 0031-8191 | 1469-817X | AHCI | 1.1 | N/A | N/A | N/A |
+| PHILOSOPHY &amp; PUBLIC AFFAIRS | PHILOS PUBLIC AFF | 0048-3915 | 1088-4963 | SSCI | 2.2 | Q2 | 70.6 | 98/332 |
+| PHILOSOPHY &amp; SOCIAL CRITICISM | PHILOS SOC CRIT | 0191-4537 | 1461-734X | AHCI | 0.7 | N/A | N/A | N/A |
+| Philosophy and Cosmology-Filosofiya i Kosmologiya | PHILOS COSMOL | 2307-3705 | 2518-1866 | ESCI | 0.4 | N/A | N/A | N/A |
+| PHILOSOPHY AND LITERATURE | PHILOS LITERATURE | 0190-0013 | 1086-329X | AHCI | 0.1 | N/A | N/A | N/A |
+| PHILOSOPHY AND PHENOMENOLOGICAL RESEARCH | PHILOS PHENOMEN RES | 0031-8205 | 1933-1592 | AHCI | 1.6 | N/A | N/A | N/A |
+| PHILOSOPHY AND RHETORIC | PHILOS RHETORIC | 0031-8213 | 1527-2079 | AHCI | 0.3 | N/A | N/A | N/A |
+| Philosophy and Society-Filozofija i Drustvo | PHILOS SOC-FILOZOFIJ | 0353-5738 | 2334-8577 | ESCI | 0.2 | N/A | N/A | N/A |
+| Philosophy Compass | PHILOS COMPASS | N/A | 1747-9991 | AHCI | 2.1 | N/A | N/A | N/A |
+| PHILOSOPHY EAST &amp; WEST | PHILOS EAST WEST | 0031-8221 | 1529-1898 | AHCI | 0.5 | N/A | N/A | N/A |
+| Philosophy Ethics and Humanities in Medicine | PHILOS ETHICS HUM ME | 1747-5341 | 1747-5341 | SSCI; AHCI, SCIE, SSCI; SCIE; AHCI | 2.4 | Q1 | 89.6 | 12/111 |
+| Philosophy of Management | PHILOS MANAG | 1740-3812 | 2052-9597 | ESCI | 1.3 | Q4 | 21.7 | 334/426 |
+| Philosophy of Music Education Review | PHILOS MUSIC EDUC RE | 1063-5734 | 1543-3412 | ESCI | 0.9 | N/A | N/A | N/A |
+| Philosophy of Photography | PHILOS PHOTOGR | 2040-3682 | 2040-3690 | ESCI | 0.2 | N/A | N/A | N/A |
+| PHILOSOPHY OF SCIENCE | PHILOS SCI | 0031-8248 | 1539-767X | AHCI, SCIE, SSCI | 1.7 | Q1 | 85.1 | 17/111 |
+| PHILOSOPHY OF THE SOCIAL SCIENCES | PHILOS SOC SCI | 0048-3931 | 1552-7441 | SSCI; AHCI | 1.1 | Q3 | 36.5 | 50/78 |
+| Philosophy Psychiatry &amp; Psychology | PHILOS PSYCHIATR PSY | 1071-6076 | 1086-3303 | ESCI | 1.6 | N/A | N/A | N/A |
+| PHILOSOPHY TODAY | PHILOS TODAY | 0031-8256 | 2329-8596 | AHCI | 0.2 | N/A | N/A | N/A |
+| PHLEBOLOGIE | PHLEBOLOGIE | 0939-978X | 2567-5826 | ESCI | 0.3 | Q4 | 5.5 | 95/100 |
+| PHLEBOLOGY | PHLEBOLOGY | 0268-3555 | 1758-1125 | SCIE | 1.2 | Q4 | 20.5 | 80/100 |
+| Phlebolymphology | PHLEBOLYMPHOLOGY | 1286-0107 | 1286-0107 | ESCI | 0.1 | Q4 | 1.5 | 99/100 |
+| PHOENIX-THE JOURNAL OF THE CLASSICAL ASSOCIATION OF CANADA | PHOENIX-J CLASS ASSN | 0031-8299 | 1929-4883 | AHCI | 0.1 | N/A | N/A | N/A |
+| PHONETICA | PHONETICA | 0031-8388 | 1423-0321 | SCIE; AHCI; SSCI | 0.9 | Q3 | 42.8 | 179/312 |
+| Phonology | PHONOLOGY | 0952-6757 | 1469-8188 | AHCI; SSCI | 0.6 | Q3 | 29.6 | 220/312 |
+| PHOSPHORUS SULFUR AND SILICON AND THE RELATED ELEMENTS | PHOSPHORUS SULFUR | 1042-6507 | 1563-5325 | SCIE | 1.3 | Q3 | 30.2 | 41/58 |
+| Photoacoustics | PHOTOACOUSTICS | 2213-5979 | 2213-5979 | SCIE | 6.9 | Q1 | 93.2 | 6/81 |
+| Photobiomodulation Photomedicine and Laser Surgery | PHOTOBIOMOD PHOTOMED | N/A | 2578-5478 | SCIE | 1.4 | Q3 | 37.2 | 202/321 |
+| Photochem | PHOTOCHEM-BASEL | N/A | 2673-7256 | ESCI | 2.8 | Q3 | 33.2 | 128/191 |
+| PHOTOCHEMICAL &amp; PHOTOBIOLOGICAL SCIENCES | PHOTOCH PHOTOBIO SCI | 1474-905X | 1474-9092 | SCIE | 3.5 | Q2 | 71.0 | 24/81 |
+| PHOTOCHEMISTRY AND PHOTOBIOLOGY | PHOTOCHEM PHOTOBIOL | 0031-8655 | 1751-1097 | SCIE | 2.6 | Q3 | 46.3 | 44/81 |
+| PHOTODERMATOLOGY PHOTOIMMUNOLOGY &amp; PHOTOMEDICINE | PHOTODERMATOL PHOTO | 0905-4383 | 1600-0781 | SCIE | 2.7 | Q2 | 61.1 | 39/99 |
+| Photodiagnosis and Photodynamic Therapy | PHOTODIAGN PHOTODYN | 1572-1000 | 1873-1597 | SCIE | 2.7 | Q3 | 44.6 | 185/333 |
+| PHOTOGRAMMETRIC ENGINEERING AND REMOTE SENSING | PHOTOGRAMM ENG REM S | 0099-1112 | 2374-8079 | SCIE | 3.0 | Q2 | 63.5 | 95/259 |
+| PHOTOGRAMMETRIC RECORD | PHOTOGRAMM REC | 0031-868X | 1477-9730 | SCIE | 3.5 | Q2 | 72.5 | 20/71 |
+| Photography and Culture | PHOTOGR CULT | 1751-4517 | 1751-4525 | AHCI | 0.1 | N/A | N/A | N/A |
+| PHOTONIC NETWORK COMMUNICATIONS | PHOTONIC NETW COMMUN | 1387-974X | 1572-8188 | SCIE | 1.5 | Q3 | 28.3 | 93/129 |
+| Photonic Sensors | PHOTONIC SENS | 1674-9251 | 2190-7439 | SCIE | 4.6 | Q1 | 78.4 | 18/81 |
+| Photonics | PHOTONICS-BASEL | N/A | 2304-6732 | SCIE | 2.1 | Q3 | 46.1 | 70/129 |
+| Photonics and Nanostructures-Fundamentals and Applications | PHOTONIC NANOSTRUCT | 1569-4410 | 1569-4429 | SCIE | 3.5 | Q2 | 66.3 | 44/129 |
+| Photonics Letters of Poland | PHOTONICS LETT POL | 2080-2242 | 2080-2242 | ESCI | 0.8 | Q4 | 10.5 | 116/129 |
+| Photonics Research | PHOTONICS RES | 2327-9125 | 2327-9125 | SCIE | 7.1 | Q1 | 88.0 | 16/129 |
+| PhotoniX | PHOTONIX | N/A | 2662-1991 | SCIE | 18.0 | Q1 | 94.2 | 8/129 |
+| PHOTOSYNTHESIS RESEARCH | PHOTOSYNTH RES | 0166-8595 | 1573-5079 | SCIE | 3.8 | Q2 | 74.9 | 72/285 |
+| PHOTOSYNTHETICA | PHOTOSYNTHETICA | 0300-3604 | 1573-9058 | SCIE | 2.0 | Q2 | 50.7 | 141/285 |
+| PHRONESIS-A JOURNAL FOR ANCIENT PHILOSOPHY | PHRONESIS | 0031-8868 | 1568-5284 | AHCI | 0.5 | N/A | N/A | N/A |
+| Phronimon | PHRONIMON | 1561-4018 | 2413-3086 | ESCI | 0.8 | N/A | N/A | N/A |
+| PHYCOLOGIA | PHYCOLOGIA | 0031-8884 | 2330-2968 | SCIE | 1.9 | Q2 | 54.4 | 57/124 |
+| PHYCOLOGICAL RESEARCH | PHYCOL RES | 1322-0829 | 1440-1835 | SCIE | 1.5 | Q3 | 44.0 | 70/124 |
+| Phycology | PHYCOLOGY-BASEL | N/A | 2673-9410 | ESCI | 3.5 | Q1 | 85.1 | 19/124 |
+| PHYLLOMEDUSA | PHYLLOMEDUSA | 1519-1397 | 2316-9079 | SCIE | 0.7 | Q4 | 19.4 | 148/183 |
+| Physchem | PHYSCHEM-BASEL | N/A | 2673-7167 | ESCI | 2.3 | Q4 | 23.3 | 147/191 |
+| PHYSICA A-STATISTICAL MECHANICS AND ITS APPLICATIONS | PHYSICA A | 0378-4371 | 1873-2119 | SCIE | 3.3 | Q2 | 74.6 | 29/112 |
+| PHYSICA B-CONDENSED MATTER | PHYSICA B | 0921-4526 | 1873-2135 | SCIE | 3.2 | Q2 | 56.2 | 36/81 |
+| PHYSICA C-SUPERCONDUCTIVITY AND ITS APPLICATIONS | PHYSICA C | 0921-4534 | 1873-2143 | SCIE | 1.5 | Q4 | 24.1 | 62/81 |
+| PHYSICA D-NONLINEAR PHENOMENA | PHYSICA D | 0167-2789 | 1872-8022 | SCIE | 2.9 | Q1 | 92.3 | 27/345 |
+| PHYSICA E-LOW-DIMENSIONAL SYSTEMS &amp; NANOSTRUCTURES | PHYSICA E | 1386-9477 | 1873-1759 | SCIE | 2.5 | Q3 | 45.1 | 45/81 |
+| Physica Medica-European Journal of Medical Physics | PHYS MEDICA | 1120-1797 | 1724-191X | SCIE | 2.7 | Q2 | 59.7 | 88/217 |
+| PHYSICA SCRIPTA | PHYS SCRIPTA | 0031-8949 | 1402-4896 | SCIE | 2.6 | Q2 | 63.8 | 41/112 |
+| PHYSICA STATUS SOLIDI A-APPLICATIONS AND MATERIALS SCIENCE | PHYS STATUS SOLIDI A | 1862-6300 | 1862-6319 | SCIE | 2.0 | Q3 | 34.0 | 54/81 |
+| PHYSICA STATUS SOLIDI B-BASIC SOLID STATE PHYSICS | PHYS STATUS SOLIDI B | 0370-1972 | 1521-3951 | SCIE | 1.7 | Q3 | 26.5 | 60/81 |
+| Physica Status Solidi-Rapid Research Letters | PHYS STATUS SOLIDI-R | 1862-6254 | 1862-6270 | SCIE | 2.0 | Q3 | 34.0 | 54/81 |
+| PHYSICAL &amp; OCCUPATIONAL THERAPY IN GERIATRICS | PHYS OCCUP THER GERI | 0270-3181 | 1541-3152 | ESCI | 0.5 | Q4 | 6.6 | 164/175 |
+| PHYSICAL &amp; OCCUPATIONAL THERAPY IN PEDIATRICS | PHYS OCCUP THER PEDI | 0194-2638 | 1541-3144 | SCIE; SCIE, SSCI | 1.4 | Q3 | 41.3 | 112/190 |
+| Physical Activity Review | PHYS ACT REV | 2300-5076 | 2300-5076 | ESCI | 2.6 | Q2 | 65.1 | 48/136 |
+| Physical and Chemical Aspects of the Study of Clusters Nanostructures and Nanomaterials | PHYS CHEM ASPECTS ST | 2226-4442 | 2658-4360 | ESCI | 0.4 | Q4 | 6.6 | 36/38 |
+| Physical and Engineering Sciences in Medicine | PHYS ENG SCI MED | 2662-4729 | 2662-4737 | SCIE | 2.4 | Q2 | 53.7 | 101/217 |
+| PHYSICAL BIOLOGY | PHYS BIOL | 1478-3967 | 1478-3975 | SCIE | 1.5 | Q4 | 17.9 | 67/81 |
+| PHYSICAL CHEMISTRY CHEMICAL PHYSICS | PHYS CHEM CHEM PHYS | 1463-9076 | 1463-9084 | SCIE | 3.0 | Q2 | 72.4 | 11/38 |
+| Physical Communication | PHYS COMMUN-AMST | 1874-4907 | 1874-4907 | SCIE | 1.9 | Q3 | 31.0 | 255/369 |
+| Physical Culture and Sport Studies and Research | PHYS CULT SPORT STUD | 2081-2221 | 1899-4849 | ESCI | 1.2 | Q3 | 28.0 | 102/141 |
+| Physical Education and Sport Pedagogy | PHYS EDUC SPORT PEDA | 1740-8989 | 1742-5786 | SSCI | 3.0 | Q1 | 83.5 | 126/760 |
+| Physical Education of Students | PHYS EDUC STUD | 2075-5279 | 2308-7250 | ESCI | 1.0 | Q3 | 37.4 | 476/760 |
+| Physical Educator-US | PHYS EDUC-US | 0031-8981 | 2160-1682 | ESCI | 0.6 | Q4 | 24.1 | 577/760 |
+| PHYSICAL GEOGRAPHY | PHYS GEOGR | 0272-3646 | 1930-0557 | SCIE | 1.8 | Q3 | 36.9 | 164/259 |
+| Physical Medicine and Rehabilitation Clinics of North America | PHYS MED REH CLIN N | 1047-9651 | 1558-1381 | SCIE | 2.3 | Q2 | 74.0 | 46/175 |
+| Physical Mesomechanics | PHYS MESOMECH | 1029-9599 | 1990-5424 | SCIE | 2.2 | Q2 | 52.7 | 18/37 |
+| Physical Oceanography | PHYS OCEANOGR | 0928-5105 | 1573-160X | ESCI | 0.6 | Q4 | 6.7 | 63/67 |
+| PHYSICAL REVIEW A | PHYS REV A | 2469-9926 | 2469-9934 | SCIE | 3.0 | Q2 | 72.4 | 11/38 |
+| Physical Review Accelerators and Beams | PHYS REV ACCEL BEAMS | N/A | 2469-9888 | SCIE | 2.0 | Q3 | 47.7 | 12/22 |
+| Physical Review Applied | PHYS REV APPL | 2331-7019 | 2331-7019 | SCIE | 4.4 | Q2 | 69.4 | 59/191 |
+| PHYSICAL REVIEW B | PHYS REV B | 2469-9950 | 2469-9969 | SCIE | 3.9 | Q2 | 65.2 | 67/191 |
+| PHYSICAL REVIEW C | PHYS REV C | 2469-9985 | 2469-9993 | SCIE | 3.3 | Q2 | 75.0 | 6/22 |
+| PHYSICAL REVIEW D | PHYS REV D | 2470-0010 | 2470-0029 | SCIE | 5.3 | Q1 | 85.5 | 5/31 |
+| PHYSICAL REVIEW E | PHYS REV E | 2470-0045 | 2470-0053 | SCIE | 2.5 | Q1 | 81.1 | 12/61 |
+| Physical Review Fluids | PHYS REV FLUIDS | 2469-990X | 2469-990X | SCIE | 3.0 | Q2 | 68.6 | 14/43 |
+| PHYSICAL REVIEW LETTERS | PHYS REV LETT | 0031-9007 | 1079-7114 | SCIE | 9.4 | Q1 | 92.4 | 9/112 |
+| Physical Review Materials | PHYS REV MATER | 2475-9953 | 2475-9953 | SCIE | 3.6 | Q3 | 49.0 | 241/472 |
+| Physical Review Physics Education Research | PHYS REV PHYS EDUC R | 2469-9896 | 2469-9896 | SSCI; SCIE | 3.5 | Q1 | 87.3 | 97/760 |
+| Physical Review Research | PHYS REV RES | N/A | 2643-1564 | ESCI | 4.0 | Q1 | 78.1 | 25/112 |
+| Physical Review X | PHYS REV X | 2160-3308 | 2160-3308 | SCIE | 16.8 | Q1 | 96.0 | 5/112 |
+| Physical Therapy | PHYS THER | 0031-9023 | 1538-6724 | SCIE | 3.3 | Q1 | 90.6 | 17/175 |
+| Physical Therapy in Sport | PHYS THER SPORT | 1466-853X | N/A | SCIE | 2.3 | Q2 | 74.0 | 46/175 |
+| Physical Therapy Reviews | PHYS THER REV | 1083-3196 | 1743-288X | ESCI | 1.6 | Q3 | 46.0 | 95/175 |
+| PHYSICIAN AND SPORTSMEDICINE | PHYSICIAN SPORTSMED | 0091-3847 | 2326-3660 | SCIE | 1.6 | Q3 | 39.8 | 89/147 |
+| Physician Assistant Clinics | PHYS ASSIST CLIN | 2405-7991 | 2405-7991 | ESCI | 0.2 | Q4 | 13.2 | 292/336 |
+| Physicochemical Problems of Mineral Processing | PHYSICOCHEM PROBL MI | 1643-1049 | 2084-4735 | SCIE | 1.5 | Q3 | 41.4 | 21/35 |
+| Physics | PHYSICS-BASEL | N/A | 2624-8174 | ESCI | 1.4 | Q3 | 42.4 | 65/112 |
+| Physics &amp; Imaging in Radiation Oncology | PHYS IMAG RADIAT ONC | N/A | 2405-6316 | ESCI | 3.2 | Q2 | 70.7 | 64/217 |
+| Physics and Chemistry of Glasses-European Journal of Glass Science and Technology Part B | PHYS CHEM GLASSES-B | 1753-3562 | N/A | SCIE | 0.7 | Q4 | 16.2 | 29/34 |
+| PHYSICS AND CHEMISTRY OF LIQUIDS | PHYS CHEM LIQ | 0031-9104 | 1029-0451 | SCIE | 1.2 | Q4 | 16.7 | 68/81 |
+| PHYSICS AND CHEMISTRY OF MINERALS | PHYS CHEM MINER | 0342-1791 | 1432-2021 | SCIE | 1.5 | Q3 | 45.0 | 17/30 |
+| Physics and Chemistry of Solid State | PHYS CHEM SOLID STAT | 1729-4428 | 2309-8589 | ESCI | 0.8 | Q4 | 8.0 | 75/81 |
+| PHYSICS AND CHEMISTRY OF THE EARTH | PHYS CHEM EARTH | 1474-7065 | 1873-5193 | SCIE | 4.6 | Q1 | 80.1 | 52/259 |
+| PHYSICS ESSAYS | PHYS ESSAYS | 0836-1398 | 2371-2236 | ESCI | 0.5 | Q4 | 16.5 | 94/112 |
+| PHYSICS IN MEDICINE AND BIOLOGY | PHYS MED BIOL | 0031-9155 | 1361-6560 | SCIE | 3.1 | Q2 | 68.0 | 70/217 |
+| PHYSICS IN PERSPECTIVE | PHYS PERSPECT | 1422-6944 | 1422-6960 | SCIE, SSCI | 0.5 | Q3 | 45.5 | 61/111 |
+| PHYSICS LETTERS A | PHYS LETT A | 0375-9601 | 1873-2429 | SCIE | 2.7 | Q2 | 65.6 | 39/112 |
+| PHYSICS LETTERS B | PHYS LETT B | 0370-2693 | 1873-2445 | SCIE | 5.0 | Q1 | 88.6 | 3/22 |
+| PHYSICS OF ATOMIC NUCLEI | PHYS ATOM NUCL+ | 1063-7788 | 1562-692X | SCIE | 0.5 | Q4 | 11.4 | 20/22 |
+| PHYSICS OF FLUIDS | PHYS FLUIDS | 1070-6631 | 1089-7666 | SCIE | 3.8 | Q1 | 89.5 | 5/43 |
+| Physics of Life Reviews | PHYS LIFE REV | 1571-0645 | 1873-1457 | SCIE | 11.8 | Q1 | 99.5 | 1/106 |
+| PHYSICS OF METALS AND METALLOGRAPHY | PHYS MET METALLOGR+ | 0031-918X | 1555-6190 | SCIE | 0.9 | Q4 | 22.2 | 76/97 |
+| PHYSICS OF PARTICLES AND NUCLEI | PHYS PART NUCLEI+ | 1063-7796 | 1531-8559 | SCIE | 0.5 | Q4 | 8.1 | 29/31 |
+| Physics of Particles and Nuclei Letters | PHYS PART NUCLEI LET | 1547-4771 | 1531-8567 | ESCI | 0.5 | Q4 | 8.1 | 29/31 |
+| PHYSICS OF PLASMAS | PHYS PLASMAS | 1070-664X | 1089-7674 | SCIE | 2.5 | Q2 | 52.3 | 21/43 |
+| Physics of the Dark Universe | PHYS DARK UNIVERSE | N/A | 2212-6864 | SCIE | 7.4 | Q1 | 87.8 | 11/86 |
+| PHYSICS OF THE EARTH AND PLANETARY INTERIORS | PHYS EARTH PLANET IN | 0031-9201 | 1872-7395 | SCIE | 2.1 | Q2 | 51.0 | 51/103 |
+| PHYSICS OF THE SOLID STATE | PHYS SOLID STATE+ | 1063-7834 | 1090-6460 | SCIE | 2.4 | Q3 | 42.6 | 47/81 |
+| Physics of Wave Phenomena | PHYS WAVE PHENOM | 1541-308X | 1934-807X | SCIE | 1.1 | Q3 | 37.1 | 71/112 |
+| Physics Open | PHYS OPEN | 2666-0326 | 2666-0326 | ESCI | 2.1 | Q2 | 54.9 | 51/112 |
+| PHYSICS REPORTS-REVIEW SECTION OF PHYSICS LETTERS | PHYS REP | 0370-1573 | 1873-6270 | SCIE | 27.5 | Q1 | 97.8 | 3/112 |
+| PHYSICS TEACHER | PHYS TEACH | 0031-921X | 1943-4928 | SCIE | 0.8 | Q3 | 26.4 | 66/89 |
+| PHYSICS TODAY | PHYS TODAY | 0031-9228 | 1945-0699 | SCIE | 2.5 | Q2 | 62.9 | 42/112 |
+| PHYSICS-USPEKHI | PHYS-USP+ | 1063-7869 | 1468-4780 | SCIE | 2.0 | Q2 | 52.2 | 54/112 |
+| PHYSIKALISCHE MEDIZIN REHABILITATIONSMEDIZIN KURORTMEDIZIN | PHYS MED REHAB KUROR | 0940-6689 | 1439-085X | SCIE | 0.7 | Q4 | 12.9 | 153/175 |
+| Physio-Geo | PHYSIO-GEO | 1958-573X | 1958-573X | ESCI | 0.4 | Q4 | 6.0 | 244/259 |
+| Physiologia | PHYSIOLOGIA-BASEL | N/A | 2673-9488 | ESCI | 2.1 | Q3 | 30.9 | 62/89 |
+| PHYSIOLOGIA PLANTARUM | PHYSIOL PLANTARUM | 0031-9317 | 1399-3054 | SCIE | 4.0 | Q1 | 77.4 | 65/285 |
+| PHYSIOLOGICAL AND BIOCHEMICAL ZOOLOGY | PHYSIOL BIOCHEM ZOOL | 1522-2152 | 1537-5293 | SCIE | 1.4 | Q2 | 59.8 | 74/183 |
+| PHYSIOLOGICAL AND MOLECULAR PLANT PATHOLOGY | PHYSIOL MOL PLANT P | 0885-5765 | 0885-5765 | SCIE | 3.6 | Q2 | 73.5 | 76/285 |
+| PHYSIOLOGICAL ENTOMOLOGY | PHYSIOL ENTOMOL | 0307-6962 | 1365-3032 | SCIE | 1.8 | Q2 | 67.7 | 36/110 |
+| Physiological Genomics | PHYSIOL GENOMICS | 1094-8341 | 1531-2267 | SCIE | 2.5 | Q3 | 46.6 | 103/192 |
+| PHYSIOLOGICAL MEASUREMENT | PHYSIOL MEAS | 0967-3334 | 1361-6579 | SCIE | 2.5 | Q3 | 46.6 | 48/89 |
+| Physiological Reports | PHYSIOL REP | 2051-817X | 2051-817X | ESCI | 2.1 | Q3 | 30.9 | 62/89 |
+| PHYSIOLOGICAL RESEARCH | PHYSIOL RES | 0862-8408 | 1802-9973 | SCIE | 2.8 | Q2 | 55.6 | 40/89 |
+| Physiological Reviews | PHYSIOL REV | 0031-9333 | 1522-1210 | SCIE | 35.7 | Q1 | 99.4 | 1/89 |
+| PHYSIOLOGY | PHYSIOLOGY | 1548-9213 | 1548-9221 | SCIE | 14.6 | Q1 | 97.2 | 3/89 |
+| PHYSIOLOGY &amp; BEHAVIOR | PHYSIOL BEHAV | 0031-9384 | 1873-507X | SCIE; SSCI | 2.7 | Q2 | 67.5 | 19/57 |
+| PHYSIOLOGY AND MOLECULAR BIOLOGY OF PLANTS | PHYSIOL MOL BIOL PLA | 0971-5894 | 0974-0430 | SCIE | 3.6 | Q2 | 73.5 | 76/285 |
+| Physiology and Pharmacology | PHYSIOL PHARMACOL | 2476-5236 | 2476-5244 | ESCI | 0.5 | Q4 | 3.9 | 86/89 |
+| Physiology International | PHYSIOL INT | 2498-602X | 2498-602X | SCIE | 1.9 | Q4 | 23.0 | 69/89 |
+| Physioscience | PHYSOSCIENCE | 1860-3092 | 1860-3351 | ESCI | 0.5 | Q4 | 6.6 | 164/175 |
+| Physiotherapy | PHYSIOTHERAPY | 0031-9406 | 1873-1465 | SCIE | 3.1 | Q1 | 89.4 | 19/175 |
+| Physiotherapy Canada | PHYSIOTHER CAN | 0300-0508 | 1708-8313 | SCIE | 1.0 | Q4 | 22.0 | 137/175 |
+| Physiotherapy Practice and Research | PHYSIOTHER PRACT RES | 2213-0683 | 2213-0691 | ESCI | 0.7 | Q4 | 12.9 | 153/175 |
+| Physiotherapy Research International | PHYSIOTHER RES INT | 1358-2267 | 1471-2865 | ESCI | 1.7 | Q2 | 50.6 | 87/175 |
+| PHYSIOTHERAPY THEORY AND PRACTICE | PHYSIOTHER THEOR PR | 0959-3985 | 1532-5040 | SCIE | 1.6 | Q3 | 46.0 | 95/175 |
+| Phytobiomes Journal | PHYTOBIOMES J | N/A | 2471-2906 | SCIE | 2.8 | Q2 | 64.0 | 103/285 |
+| PHYTOCHEMICAL ANALYSIS | PHYTOCHEM ANALYSIS | 0958-0344 | 1099-1565 | SCIE | 2.9 | Q2 | 65.1 | 100/285 |
+| PHYTOCHEMISTRY | PHYTOCHEMISTRY | 0031-9422 | 1873-3700 | SCIE | 3.4 | Q2 | 70.7 | 84/285 |
+| Phytochemistry Letters | PHYTOCHEM LETT | 1874-3900 | 1876-7486 | SCIE | 1.7 | Q3 | 43.0 | 163/285 |
+| PHYTOCHEMISTRY REVIEWS | PHYTOCHEM REV | 1568-7767 | 1572-980X | SCIE | 6.3 | Q1 | 90.7 | 27/285 |
+| PHYTOCOENOLOGIA | PHYTOCOENOLOGIA | 0340-269X | 2363-7153 | SCIE | 0.9 | Q4 | 18.8 | 232/285 |
+| PhytoFrontiers | PHYTOFRONTIERS | N/A | 2690-5442 | ESCI | 1.3 | Q3 | 32.1 | 194/285 |
+| PhytoKeys | PHYTOKEYS | 1314-2011 | 1314-2003 | SCIE | 1.6 | Q3 | 38.1 | 177/285 |
+| PHYTOMEDICINE | PHYTOMEDICINE | 0944-7113 | 1618-095X | SCIE | 11.3 | Q1 | 99.0 | 1/48 |
+| PHYTON-INTERNATIONAL JOURNAL OF EXPERIMENTAL BOTANY | PHYTON-INT J EXP BOT | 0031-9457 | 1851-5657 | SCIE | 2.0 | Q2 | 50.7 | 141/285 |
+| PHYTOPARASITICA | PHYTOPARASITICA | 0334-2123 | 1876-7184 | SCIE | 1.6 | Q2 | 56.8 | 48/110 |
+| PHYTOPATHOLOGIA MEDITERRANEA | PHYTOPATHOL MEDITERR | 0031-9465 | 1593-2095 | SCIE | 1.6 | Q3 | 45.5 | 73/133 |
+| PHYTOPATHOLOGY | PHYTOPATHOLOGY | 0031-949X | 1943-7684 | SCIE | 3.4 | Q2 | 70.7 | 84/285 |
+| Phytopathology Research | PHYTOPATHOL RES | 2096-5362 | 2524-4167 | SCIE | 4.3 | Q1 | 81.2 | 54/285 |
+| PHYTOPROTECTION | PHYTOPROTECTION | 0031-9511 | 1710-1603 | SCIE | 0.7 | Q4 | 13.5 | 247/285 |
+| Phytotaxa | PHYTOTAXA | 1179-3155 | 1179-3163 | SCIE | 1.2 | Q3 | 29.6 | 201/285 |
+| PHYTOTHERAPY RESEARCH | PHYTOTHER RES | 0951-418X | 1099-1573 | SCIE | 8.1 | Q1 | 94.0 | 22/356 |
+| Pielegniarstwo Chirurgiczne i Angiologiczne-Surgical and Vascular Nursing | PIELEGNIARSTWO CHIR | 1897-3116 | 2084-9850 | ESCI | 0.2 | Q4 | 3.4 | 188/194 |
+| Pielegniarstwo XXI Wieku-Nursing in the 21 Century | PIELEGNIAR XXI WIEKU | 1730-1912 | 2450-646X | ESCI | 0.5 | Q4 | 8.0 | 179/194 |
+| Pigment &amp; Resin Technology | PIGM RESIN TECHNOL | 0369-9420 | 1758-6941 | SCIE | 1.5 | Q4 | 25.3 | 58/77 |
+| Pigment Cell &amp; Melanoma Research | PIGM CELL MELANOMA R | 1755-1471 | 1755-148X | SCIE | 3.5 | Q1 | 78.3 | 22/99 |
+| Pilot and Feasibility Studies | PILOT FEASIBILITY ST | N/A | 2055-5784 | ESCI | 2.1 | Q3 | 36.9 | 121/191 |
+| Pituitary | PITUITARY | 1386-341X | 1573-7403 | SCIE | 3.8 | Q2 | 61.4 | 77/198 |
+| Pixel-Bit- Revista de Medios y Educacion | PIXEL-BIT | 1133-8482 | 2171-7966 | ESCI | 2.2 | Q2 | 71.8 | 215/760 |
+| Place Branding and Public Diplomacy | PLACE BRANDING PUBLI | 1751-8040 | 1751-8059 | ESCI | 1.9 | Q3 | 42.2 | 82/141 |
+| PLACENTA | PLACENTA | 0143-4004 | 1532-3102 | SCIE | 3.1 | Q1 | 77.3 | 33/143 |
+| Plainsong &amp; Medieval Music | PLAINSONG MEDIEV MUS | 0961-1371 | 1474-0087 | AHCI | 0.2 | N/A | N/A | N/A |
+| PLANETARY AND SPACE SCIENCE | PLANET SPACE SCI | 0032-0633 | 1873-5088 | SCIE | 1.9 | Q3 | 40.1 | 52/86 |
+| Planetary Science Journal | PLANET SCI J | N/A | 2632-3338 | ESCI | 3.9 | Q2 | 71.5 | 25/86 |
+| Plankton &amp; Benthos Research | PLANKTON BENTHOS RES | 1880-8247 | 1882-627X | SCIE | 0.7 | Q4 | 14.1 | 107/124 |
+| Planlama-Planning | PLANLAMA | 1300-7319 | 1300-7319 | ESCI | 0.3 | Q4 | 0.9 | 58/58 |
+| Planning Perspectives | PLAN PERSPECT | 0266-5433 | 1466-4518 | AHCI; SSCI | 1.2 | Q1 | 96.7 | 19/553 |
+| Planning Practice and Research | PLAN PRACT RES | 0269-7459 | 1360-0583 | ESCI | 1.6 | Q4 | 19.8 | 47/58 |
+| Planning Theory | PLAN THEOR | 1473-0952 | 1741-3052 | SSCI | 3.3 | Q2 | 64.7 | 21/58 |
+| Planning Theory &amp; Practice | PLAN THEORY PRACT | 1464-9357 | 1470-000X | SSCI | 4.3 | Q1 | 86.6 | 12/86 |
+| PLANT AND CELL PHYSIOLOGY | PLANT CELL PHYSIOL | 0032-0781 | 1471-9053 | SCIE | 4.7 | Q1 | 84.0 | 46/285 |
+| Plant and Fungal Systematics | PLANT FUNGAL SYST | 2544-7459 | 2657-5000 | ESCI | 1.1 | Q3 | 26.5 | 210/285 |
+| PLANT AND SOIL | PLANT SOIL | 0032-079X | 1573-5036 | SCIE | 4.8 | Q1 | 89.1 | 15/133 |
+| PLANT BIOLOGY | PLANT BIOLOGY | 1435-8603 | 1438-8677 | SCIE | 3.4 | Q2 | 70.7 | 84/285 |
+| PLANT BIOSYSTEMS | PLANT BIOSYST | 1126-3504 | 1724-5575 | SCIE | 1.8 | Q3 | 46.8 | 152/285 |
+| Plant Biotechnology | PLANT BIOTECHNOL-NAR | 1342-4580 | N/A | SCIE | 1.4 | Q3 | 34.2 | 188/285 |
+| PLANT BIOTECHNOLOGY JOURNAL | PLANT BIOTECHNOL J | 1467-7644 | 1467-7652 | SCIE | 12.8 | Q1 | 97.4 | 8/285 |
+| Plant Biotechnology Reports | PLANT BIOTECHNOL REP | 1863-5466 | 1863-5474 | SCIE | 1.8 | Q3 | 46.8 | 152/285 |
+| PLANT BREEDING | PLANT BREEDING | 0179-9541 | 1439-0523 | SCIE | 1.7 | Q2 | 50.8 | 66/133 |
+| PLANT CELL | PLANT CELL | 1040-4651 | 1532-298X | SCIE | 13.5 | Q1 | 98.1 | 6/285 |
+| PLANT CELL AND ENVIRONMENT | PLANT CELL ENVIRON | 0140-7791 | 1365-3040 | SCIE | 6.9 | Q1 | 92.1 | 23/285 |
+| PLANT CELL REPORTS | PLANT CELL REP | 0721-7714 | 1432-203X | SCIE | 5.3 | Q1 | 87.2 | 37/285 |
+| PLANT CELL TISSUE AND ORGAN CULTURE | PLANT CELL TISS ORG | 0167-6857 | 1573-5044 | SCIE | 2.8 | Q2 | 64.0 | 103/285 |
+| Plant Communications | PLANT COMMUN | 2590-3462 | 2590-3462 | SCIE | 13.7 | Q1 | 98.4 | 5/285 |
+| Plant Direct | PLANT DIRECT | N/A | 2475-4455 | SCIE | 2.8 | Q2 | 64.0 | 103/285 |
+| PLANT DISEASE | PLANT DIS | 0191-2917 | 1943-7692 | SCIE | 2.8 | Q2 | 64.0 | 103/285 |
+| Plant Diversity | PLANT DIVERSITY | 2096-2703 | 2468-2659 | SCIE | 5.9 | Q1 | 88.6 | 33/285 |
+| PLANT ECOLOGY | PLANT ECOL | 1385-0237 | 1573-5052 | SCIE | 1.8 | Q2 | 51.6 | 45/92 |
+| Plant Ecology &amp; Diversity | PLANT ECOL DIVERS | 1755-0874 | 1755-1668 | SCIE | 1.8 | Q3 | 46.8 | 152/285 |
+| Plant Ecology and Evolution | PLANT ECOL EVOL | 2032-3913 | 2032-3921 | SCIE | 1.5 | Q3 | 36.0 | 183/285 |
+| PLANT FOODS FOR HUMAN NUTRITION | PLANT FOOD HUM NUTR | 0921-9668 | 1573-9104 | SCIE | 3.6 | Q2 | 73.5 | 76/285 |
+| Plant Gene | PLANT GENE | 2352-4073 | 2352-4073 | ESCI | 2.3 | Q2 | 57.4 | 122/285 |
+| Plant Genetic Resources-Characterization and Utilization | PLANT GENET RESOUR-C | 1479-2621 | 1479-263X | SCIE | 1.0 | Q4 | 23.0 | 220/285 |
+| Plant Genome | PLANT GENOME-US | N/A | 1940-3372 | SCIE | 4.3 | Q1 | 81.2 | 54/285 |
+| PLANT GROWTH REGULATION | PLANT GROWTH REGUL | 0167-6903 | 1573-5087 | SCIE | 4.0 | Q1 | 77.4 | 65/285 |
+| Plant Health Progress | PLANT HLTH PROG | 1535-1025 | 1535-1025 | ESCI | 1.2 | Q3 | 29.6 | 201/285 |
+| PLANT JOURNAL | PLANT J | 0960-7412 | 1365-313X | SCIE | 6.2 | Q1 | 89.6 | 30/285 |
+| Plant Methods | PLANT METHODS | N/A | 1746-4811 | SCIE | 5.2 | Q1 | 86.5 | 12/85 |
+| PLANT MOLECULAR BIOLOGY | PLANT MOL BIOL | 0167-4412 | 1573-5028 | SCIE | 3.7 | Q2 | 74.6 | 73/285 |
+| PLANT MOLECULAR BIOLOGY REPORTER | PLANT MOL BIOL REP | 0735-9640 | 1572-9818 | SCIE | 2.0 | Q2 | 50.7 | 141/285 |
+| Plant Nano Biology | PLANT NANO BIOL | N/A | 2773-1111 | ESCI | 9.1 | Q1 | 95.6 | 13/285 |
+| PLANT PATHOLOGY | PLANT PATHOL | 0032-0862 | 1365-3059 | SCIE | 2.8 | Q2 | 74.1 | 35/133 |
+| Plant Pathology Journal | PLANT PATHOLOGY J | 1598-2254 | 2093-9280 | SCIE | 2.6 | Q2 | 60.2 | 114/285 |
+| Plant Phenome Journal | PLANT PHENOME J | N/A | 2578-2703 | ESCI | 4.3 | Q1 | 81.2 | 54/285 |
+| Plant Phenomics | PLANT PHENOMICS | 2643-6515 | 2643-6515 | SCIE | 8.2 | Q1 | 98.9 | 2/133 |
+| PLANT PHYSIOLOGY | PLANT PHYSIOL | 0032-0889 | 1532-2548 | SCIE | 8.2 | Q1 | 94.6 | 16/285 |
+| PLANT PHYSIOLOGY AND BIOCHEMISTRY | PLANT PHYSIOL BIOCH | 0981-9428 | 1873-2690 | SCIE | 6.2 | Q1 | 89.6 | 30/285 |
+| Plant Physiology Reports | PLANT PHYSIOL REP | 2662-253X | 2662-2548 | ESCI | 2.6 | Q2 | 60.2 | 114/285 |
+| PLANT PRODUCTION SCIENCE | PLANT PROD SCI | 1343-943X | 1349-1008 | SCIE | 2.1 | Q2 | 61.3 | 52/133 |
+| PLANT PROTECTION SCIENCE | PLANT PROTECT SCI | 1212-2580 | 1805-9341 | SCIE | 1.0 | Q3 | 31.2 | 92/133 |
+| Plant Reproduction | PLANT REPROD | 2194-7953 | 2194-7961 | SCIE | 2.6 | Q2 | 60.2 | 114/285 |
+| Plant Root | PLANT ROOT | 1881-6754 | 1881-6754 | ESCI | 0.5 | Q4 | 6.8 | 266/285 |
+| PLANT SCIENCE | PLANT SCI | 0168-9452 | 1873-2259 | SCIE | 4.6 | Q1 | 83.3 | 48/285 |
+| Plant Science Today | PLANT SCI TODAY | 2348-1900 | 2348-1900 | ESCI | 0.8 | Q4 | 16.3 | 239/285 |
+| Plant Signaling &amp; Behavior | PLANT SIGNAL BEHAV | 1559-2316 | 1559-2324 | SCIE | 4.1 | Q1 | 78.8 | 61/285 |
+| PLANT SOIL AND ENVIRONMENT | PLANT SOIL ENVIRON | 1214-1178 | 1805-9368 | SCIE | 2.5 | Q2 | 68.0 | 43/133 |
+| PLANT SPECIES BIOLOGY | PLANT SPEC BIOL | 0913-557X | 1442-1984 | SCIE | 1.2 | Q3 | 29.6 | 201/285 |
+| Plant Stress | PLANT STRESS | 2667-064X | 2667-064X | ESCI | 8.1 | Q1 | 93.9 | 18/285 |
+| PLANT SYSTEMATICS AND EVOLUTION | PLANT SYST EVOL | 0378-2697 | 1615-6110 | SCIE | 1.7 | Q3 | 43.0 | 163/285 |
+| PLANTA | PLANTA | 0032-0935 | 1432-2048 | SCIE | 4.4 | Q1 | 82.3 | 51/285 |
+| PLANTA MEDICA | PLANTA MED | 0032-0943 | 1439-0221 | SCIE | 2.1 | Q2 | 54.2 | 131/285 |
+| Plants People Planet | PLANTS PEOPLE PLANET | N/A | 2572-2611 | SCIE | 4.0 | Q1 | 81.2 | 15/77 |
+| Plants-Basel | PLANTS-BASEL | 2223-7747 | 2223-7747 | SCIE | 4.7 | Q1 | 84.0 | 46/285 |
+| PlantEnvironment Interactions | PLANT-ENVIRON INTER | 2575-6265 | 2575-6265 | ESCI | 1.9 | Q3 | 49.3 | 145/285 |
+| Plaridel | PLARIDEL | 1656-2534 | 1656-2534 | ESCI | 0.4 | Q4 | 18.3 | 186/227 |
+| Plasma | PLASMA-BASEL | 2571-6182 | 2571-6182 | ESCI | 3.1 | Q2 | 70.9 | 13/43 |
+| Plasma and Fusion Research | PLASMA FUSION RES | 1880-6821 | 1880-6821 | ESCI | 0.5 | Q4 | 1.2 | 43/43 |
+| PLASMA CHEMISTRY AND PLASMA PROCESSING | PLASMA CHEM PLASMA P | 0272-4324 | 1572-8986 | SCIE | 3.5 | Q1 | 84.9 | 7/43 |
+| PLASMA PHYSICS AND CONTROLLED FUSION | PLASMA PHYS CONTR F | 0741-3335 | 1361-6587 | SCIE | 2.8 | Q2 | 61.6 | 17/43 |
+| PLASMA PHYSICS REPORTS | PLASMA PHYS REP+ | 1063-780X | 1562-6938 | SCIE | 1.0 | Q4 | 17.4 | 36/43 |
+| Plasma Processes and Polymers | PLASMA PROCESS POLYM | 1612-8850 | 1612-8869 | SCIE | 3.2 | Q2 | 75.6 | 11/43 |
+| PLASMA SCIENCE &amp; TECHNOLOGY | PLASMA SCI TECHNOL | 1009-0630 | 2058-6272 | SCIE | 1.7 | Q3 | 33.7 | 29/43 |
+| PLASMA SOURCES SCIENCE &amp; TECHNOLOGY | PLASMA SOURCES SCI T | 0963-0252 | 1361-6595 | SCIE | 3.5 | Q1 | 84.9 | 7/43 |
+| Plasmatology | PLASMATOLOGY | 2634-8535 | 2634-8535 | ESCI | 0.6 | Q4 | 8.3 | 95/103 |
+| PLASMID | PLASMID | 0147-619X | 1095-9890 | SCIE | 2.3 | Q3 | 40.9 | 114/192 |
+| Plasmonics | PLASMONICS | 1557-1955 | 1557-1963 | SCIE | 5.6 | Q2 | 66.6 | 158/472 |
+| Plastic and Aesthetic Research | PLAST AESTHET RES | 2347-9264 | 2349-6150 | ESCI | 2.3 | Q2 | 67.4 | 105/321 |
+| PLASTIC AND RECONSTRUCTIVE SURGERY | PLAST RECONSTR SURG | 0032-1052 | 1529-4242 | SCIE | 3.6 | Q1 | 86.8 | 43/321 |
+| Plastic and Reconstructive Surgery-Global Open | PRS-GLOB OPEN | 2169-7574 | 2169-7574 | ESCI | 1.9 | Q2 | 55.0 | 145/321 |
+| Plastic Surgery | PLAST SURG-CHIR PLAS | 2292-5503 | 2292-5511 | SCIE | 1.2 | Q3 | 31.9 | 219/321 |
+| PLASTICS RUBBER AND COMPOSITES | PLAST RUBBER COMPOS | 1465-8011 | 1743-2898 | SCIE | 1.4 | Q4 | 15.7 | 30/35 |
+| PLATELETS | PLATELETS | 0953-7104 | 1369-1635 | SCIE | 3.1 | Q2 | 64.6 | 37/103 |
+| Plato Journal | PLATO J | 2079-7567 | 2183-4105 | ESCI | 0.1 | N/A | N/A | N/A |
+| Pleura and Peritoneum | PLEURA PERITONEUM | 2364-7671 | 2364-768X | ESCI | 2.0 | Q2 | 57.5 | 137/321 |
+| PLOS BIOLOGY | PLOS BIOL | 1544-9173 | 1545-7885 | SCIE | 6.9 | Q1 | 94.8 | 6/106 |
+| PLOS Climate | PLOS CLIM | N/A | 2767-3200 | ESCI | 5.6 | Q1 | 80.9 | 39/202 |
+| PLoS Computational Biology | PLOS COMPUT BIOL | 1553-734X | 1553-7358 | SCIE | 3.7 | Q1 | 82.8 | 12/67 |
+| PLOS Digital Health | PLOS DIGIT HEALTH | N/A | 2767-3170 | ESCI | 7.7 | Q1 | 95.6 | 9/194 |
+| PLoS Genetics | PLOS GENET | 1553-7404 | 1553-7404 | SCIE | 3.9 | Q2 | 70.6 | 57/192 |
+| PLOS Global Public Health | PLOS GLOB PUBL HLTH | N/A | 2767-3375 | ESCI | 2.8 | Q2 | 66.5 | 149/443 |
+| PLOS MEDICINE | PLOS MED | 1549-1277 | 1549-1676 | SCIE | 9.9 | Q1 | 95.4 | 16/336 |
+| PLoS Neglected Tropical Diseases | PLOS NEGLECT TROP D | 1935-2735 | 1935-2735 | SCIE | 3.6 | Q1 | 86.2 | 7/47 |
+| PLoS One | PLOS ONE | N/A | 1932-6203 | SCIE | 2.8 | Q2 | 66.1 | 48/140 |
+| PLoS Pathogens | PLOS PATHOG | 1553-7366 | 1553-7374 | SCIE | 4.9 | Q1 | 92.6 | 4/47 |
+| PLOS Sustainability and Transformation | PLOS SUSTAIN TRANSF | N/A | 2767-3197 | ESCI | 4.2 | Q2 | 67.1 | 67/202 |
+| PLOS Water | PLOS WATER | N/A | 2767-3219 | ESCI | 2.8 | Q2 | 52.7 | 63/132 |
+| PLOUGHSHARES | PLOUGHSHARES | 0048-4474 | 2162-0903 | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| Plura-Revista de Estudos de Religiao | PLURA | 2179-0019 | 2179-0019 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| Pluralist | PLURALIST | 1930-7365 | N/A | AHCI | 0.2 | N/A | N/A | N/A |
+| PM&amp;R | PM&amp;R | 1934-1482 | 1934-1563 | SCIE | 2.0 | Q2 | 60.9 | 69/175 |
+| PMLA-PUBLICATIONS OF THE MODERN LANGUAGE ASSOCIATION OF AMERICA | PMLA | 0030-8129 | 1938-1530 | AHCI | 0.7 | N/A | N/A | N/A |
+| PNA-Revista de Investigacion en Didactica de la Matematica | PNA | 1886-1350 | 1887-3987 | ESCI | 0.4 | Q4 | 10.7 | 80/89 |
+| PNAS Nexus | PNAS NEXUS | N/A | 2752-6542 | ESCI | 4.8 | Q1 | 96.9 | 9/275 |
+| Pneuma | PNEUMA | 0272-0965 | 1570-0747 | ESCI | 0.2 | N/A | N/A | N/A |
+| PNEUMOLOGIE | PNEUMOLOGIE | 0934-8387 | 1438-8790 | ESCI | 1.0 | Q4 | 18.2 | 88/107 |
+| Pneumon | PNEUMON | 1105-848X | 1791-4914 | ESCI | 0.6 | Q4 | 9.8 | 97/107 |
+| Pneumonia | PNEUMONIA | 2200-6133 | 2200-6133 | ESCI | 3.8 | Q2 | 74.3 | 28/107 |
+| Poblacion y Salud en Mesoamerica | POBLAC SALUD MESOAM | 1659-0201 | 1659-0201 | ESCI | 0.4 | Q4 | 14.7 | 44/51 |
+| Podium-Sport Leisure and Tourism Review | PODIUM | 2316-932X | 2316-932X | ESCI | 0.5 | Q4 | 12.4 | 124/141 |
+| Poe Studies-History Theory Interpretation | POE STUD | 1947-4644 | 1754-6095 | AHCI | 0.3 | N/A | N/A | N/A |
+| POETICA-ZEITSCHRIFT FUR SPRACH-UND LITERATURWISSENSCHAFT | POETICA | 0303-4178 | 2589-0530 | AHCI | 0.1 | N/A | N/A | N/A |
+| POETICS | POETICS | 0304-422X | 1872-7514 | AHCI; SSCI | 2.6 | Q1 | 79.1 | 47/222 |
+| POETICS TODAY | POETICS TODAY | 0333-5372 | N/A | AHCI | 0.5 | N/A | N/A | N/A |
+| POETRY REVIEW | POETRY REV | 0032-2156 | 0032-2156 | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| POETRY WALES | POETRY WALES | 0032-2202 | N/A | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| POLAR BIOLOGY | POLAR BIOL | 0722-4060 | 1432-2056 | SCIE | 1.4 | Q3 | 31.8 | 53/77 |
+| Polar Geography | POLAR GEOGR | 1088-937X | 1939-0513 | ESCI | 1.7 | Q3 | 28.9 | 51/71 |
+| Polar Journal | POLAR J-UK | 2154-896X | 2154-8978 | ESCI | 1.8 | Q1 | 86.1 | 26/184 |
+| POLAR RECORD | POLAR REC | 0032-2474 | 1475-3057 | SCIE | 1.6 | Q3 | 30.0 | 144/205 |
+| POLAR RESEARCH | POLAR RES-SWEDEN | 0800-0395 | 1751-8369 | SCIE | 1.2 | Q4 | 23.4 | 199/259 |
+| Polar Science | POLAR SCI | 1873-9652 | 1876-4428 | SCIE | 1.7 | Q3 | 34.2 | 171/259 |
+| Polar-Political and Legal Anthropology Review | POLAR-POLIT LEG ANTH | 1081-6976 | 1555-2934 | SSCI | 1.9 | Q1 | 81.5 | 27/143 |
+| Police Practice and Research | POLICE PRACT RES | 1561-4263 | 1477-271X | ESCI | 2.0 | Q1 | 76.5 | 27/113 |
+| Police Quarterly | POLICE Q | 1098-6111 | 1552-745X | SSCI | 2.7 | Q1 | 90.7 | 11/113 |
+| Policija i Sigurnost-Police and Security | POLIC SIGUR | 1330-0229 | 1848-428X | ESCI | 0.2 | Q4 | 4.9 | 108/113 |
+| Policing &amp; Society | POLIC SOC | 1043-9463 | 1477-2728 | SSCI | 2.1 | Q1 | 79.2 | 24/113 |
+| Policing-A Journal of Policy and Practice | POLIC-J POLICY PRACT | 1752-4512 | 1752-4520 | SSCI | 1.8 | Q2 | 63.3 | 42/113 |
+| POLICING-AN INTERNATIONAL JOURNAL OF POLICE STRATEGIES &amp; MANAGEMENT | POLICING | 1363-951X | 1758-695X | SSCI | 1.6 | Q2 | 56.2 | 50/113 |
+| Policy &amp; Practice-A Development Education Review | POLICY PRACT | 1748-135X | 2053-4272 | ESCI | 0.4 | Q4 | 16.8 | 633/760 |
+| Policy and Internet | POLICY INTERNET | 1944-2866 | 1944-2866 | SSCI | 3.6 | Q1 | 88.3 | 27/227 |
+| POLICY AND POLITICS | POLICY POLIT | 0305-5736 | 1470-8442 | SSCI | 3.5 | Q1 | 86.6 | 45/332 |
+| Policy and Society | POLICY SOC | 1449-4035 | 1839-3373 | SSCI | 6.2 | Q1 | 98.9 | 4/332 |
+| Policy Design and Practice | POLICY DES PRACT | N/A | 2574-1292 | ESCI | 4.3 | Q1 | 86.1 | 14/97 |
+| Policy Futures in Education | POLICY FUTURES EDUC | 1478-2103 | 1478-2103 | ESCI | 2.1 | Q2 | 69.1 | 235/760 |
+| Policy Insights from the Behavioral and Brain Sciences | POL INS BEH BRAIN SC | 2372-7322 | 2372-7330 | ESCI | 3.6 | Q1 | 87.7 | 94/760 |
+| Policy Politics &amp; Nursing Practice | POL POLIT NURS PRACT | 1527-1544 | 1552-7468 | ESCI | 3.0 | Q1 | 84.3 | 31/194 |
+| Policy Reviews in Higher Education | POLICY REV HIGH EDUC | 2332-2969 | 2332-2950 | ESCI | 1.9 | Q2 | 64.8 | 268/760 |
+| POLICY SCIENCES | POLICY SCI | 0032-2687 | 1573-0891 | SSCI | 4.5 | Q1 | 95.5 | 13/275 |
+| Policy Studies | POLICY STUD-UK | 0144-2872 | 1470-1006 | SSCI | 3.1 | Q1 | 81.5 | 62/332 |
+| POLICY STUDIES JOURNAL | POLICY STUD J | 0190-292X | 1541-0072 | SSCI | 4.2 | Q1 | 92.0 | 27/332 |
+| Polimeros-Ciencia e Tecnologia | POLIMEROS | 0104-1428 | 1678-5169 | SCIE | 1.6 | Q4 | 18.2 | 79/96 |
+| POLIMERY | POLIMERY-W | 0032-2725 | 2957-0263 | SCIE | 1.1 | Q4 | 8.9 | 88/96 |
+| POLIS | POLIS-J SOC GREEK PO | 0142-257X | 2051-2996 | AHCI | 0.2 | N/A | N/A | N/A |
+| Polis-Politicheskiye Issledovaniya | POLIS | 1026-9487 | 1684-0070 | ESCI | 0.5 | Q4 | 20.9 | 263/332 |
+| Polish Archaeology in the Mediterranean | POL ARCHAEOL MEDITER | 1234-5415 | 2083-537X | ESCI | 0.4 | N/A | N/A | N/A |
+| Polish Archives of Internal Medicine-Polskie Archiwum Medycyny Wewnetrznej | POL ARCH INTERN MED | 0032-3772 | 1897-9483 | SCIE | 4.8 | Q1 | 86.5 | 46/336 |
+| Polish Heart Journal-Kardiologia Polska | POLISH HEART J | 0022-9032 | 1897-4279 | SCIE | 7.4 | Q1 | 87.6 | 30/237 |
+| Polish Hyperbaric Research | POL HYPERB RES | 1734-7009 | 2084-0535 | ESCI | 0.2 | Q4 | 1.9 | 435/443 |
+| Polish Journal of Chemical Technology | POL J CHEM TECHNOL | 1509-8117 | 1899-4741 | SCIE | 1.4 | Q4 | 21.6 | 144/183 |
+| POLISH JOURNAL OF ECOLOGY | POL J ECOL | 1505-2249 | N/A | SCIE | 0.3 | Q4 | 3.2 | 199/205 |
+| POLISH JOURNAL OF ENVIRONMENTAL STUDIES | POL J ENVIRON STUD | 1230-1485 | 2083-5906 | SCIE | 1.6 | Q4 | 13.8 | 341/395 |
+| POLISH JOURNAL OF FOOD AND NUTRITION SCIENCES | POL J FOOD NUTR SCI | 1230-0322 | 2083-6007 | SCIE | 2.4 | Q3 | 36.6 | 119/187 |
+| Polish Journal of Management Studies | POL J MANAG STUD | 2081-7452 | 2081-7452 | ESCI | 1.1 | Q4 | 16.8 | 355/426 |
+| Polish Journal of Medical Physics and Engineering | POL J MED PHYS ENG | 1898-0309 | 1898-0309 | ESCI | 0.8 | Q4 | 10.8 | 194/217 |
+| Polish Journal of Microbiology | POL J MICROBIOL | 1733-1331 | 2544-4646 | SCIE | 1.7 | Q4 | 13.5 | 145/167 |
+| Polish Journal of Otolaryngology | POL J OTOLARYNGOL | 0030-6657 | 2300-8423 | ESCI | 0.8 | Q4 | 21.6 | 53/67 |
+| POLISH JOURNAL OF PATHOLOGY | POL J PATHOL | 1233-9687 | 1233-9687 | SCIE | 0.8 | Q4 | 12.9 | 78/89 |
+| Polish Journal of Radiology | POL J RADIOL | 0137-7183 | 1899-0967 | ESCI | 1.6 | Q3 | 32.5 | 147/217 |
+| Polish Journal of Surgery | POL J SURG | 0032-373X | 2299-2847 | ESCI | 1.0 | Q3 | 27.6 | 233/321 |
+| POLISH JOURNAL OF VETERINARY SCIENCES | POL J VET SCI | 1505-1773 | 2300-2557 | SCIE | 1.4 | Q3 | 46.8 | 91/170 |
+| Polish Maritime Research | POL MARIT RES | 1233-2585 | 2083-7429 | SCIE | 2.4 | Q2 | 63.5 | 10/26 |
+| POLISH POLAR RESEARCH | POL POLAR RES | 0138-0338 | 2081-8262 | SCIE | 0.9 | Q4 | 16.8 | 216/259 |
+| POLISH REVIEW | POL REV | 0032-2970 | 2330-0841 | ESCI | 0.1 | Q4 | 8.3 | 61/66 |
+| Polish Sociological Review | POL SOCIOL REV | 1231-1413 | 1231-1413 | SSCI | 0.4 | Q4 | 16.0 | 187/222 |
+| Polish Yearbook of International Law | POL YEARB INT LAW | 0554-498X | 0554-498X | ESCI | 0.1 | Q4 | 13.9 | 382/443 |
+| Politeia-Journal of Political Theory Political Philosophy and Sociology of Politics | POLITEIA-RUSSIA | 2078-5089 | 2587-5914 | ESCI | 0.3 | Q4 | 15.2 | 282/332 |
+| Politica &amp; Societa | POLITI SOC | 2240-7901 | 2240-7901 | ESCI | 0.1 | Q4 | 6.8 | 310/332 |
+| Politica Economica | POLITI ECON | 1120-9496 | 1973-8218 | ESCI | &lt;0.1 | Q4 | 0.9 | 621/626 |
+| POLITICA Y GOBIERNO | POLIT GOB | 1665-2037 | N/A | SSCI | 0.2 | Q4 | 11.3 | 295/332 |
+| Politica y Sociedad | POLITICA SOC | 1130-8001 | 1988-3129 | ESCI | 0.3 | Q4 | 15.2 | 282/332 |
+| POLITICAL ANALYSIS | POLIT ANAL | 1047-1987 | 1476-4989 | SSCI | 7.7 | Q1 | 99.5 | 2/332 |
+| POLITICAL BEHAVIOR | POLIT BEHAV | 0190-9320 | 1573-6687 | SSCI | 3.5 | Q1 | 86.6 | 45/332 |
+| POLITICAL COMMUNICATION | POLIT COMMUN | 1058-4609 | 1091-7675 | SSCI | 5.9 | Q1 | 98.6 | 5/332 |
+| POLITICAL GEOGRAPHY | POLIT GEOGR | 0962-6298 | 1873-5096 | SSCI | 4.6 | Q1 | 94.1 | 20/332 |
+| POLITICAL PSYCHOLOGY | POLIT PSYCHOL | 0162-895X | 1467-9221 | SSCI | 3.2 | Q1 | 83.0 | 57/332 |
+| POLITICAL QUARTERLY | POLIT QUART | 0032-3179 | 1467-923X | SSCI | 1.6 | Q2 | 54.4 | 152/332 |
+| Political Research Exchange | POLIT RES EXCHANGE | N/A | 2474-736X | ESCI | 2.2 | Q2 | 70.6 | 98/332 |
+| POLITICAL RESEARCH QUARTERLY | POLIT RES QUART | 1065-9129 | 1938-274X | SSCI | 1.9 | Q2 | 64.3 | 119/332 |
+| POLITICAL SCIENCE | POLIT SCI | 0032-3187 | 2041-0611 | SSCI | 1.8 | Q2 | 61.0 | 130/332 |
+| POLITICAL SCIENCE QUARTERLY | POLIT SCI QUART | 0032-3195 | 1538-165X | SSCI | 1.1 | Q3 | 39.9 | 200/332 |
+| Political Science Research and Methods | POLIT SCI RES METH | 2049-8470 | 2049-8489 | SSCI | 2.5 | Q1 | 77.0 | 77/332 |
+| POLITICAL STUDIES | POLIT STUD-LONDON | 0032-3217 | 1467-9248 | SSCI | 2.8 | Q1 | 80.6 | 34/173 |
+| Political Studies Review | POLIT STUD REV | 1478-9299 | 1478-9302 | SSCI | 2.2 | Q2 | 70.6 | 98/332 |
+| Political Theology | POLITICAL THEOL | 1462-317X | 1743-1719 | ESCI | 0.3 | N/A | N/A | N/A |
+| POLITICAL THEORY | POLIT THEORY | 0090-5917 | 1552-7476 | SSCI | 1.7 | Q2 | 57.4 | 142/332 |
+| POLITICKA EKONOMIE | POLIT EKON | 0032-3233 | 2336-8225 | SSCI | 1.4 | Q3 | 48.6 | 171/332 |
+| Politicka Misao-Croatian Political Science Review | POLIT MISAO | 0032-3241 | 1846-8721 | ESCI | 0.3 | Q4 | 15.2 | 282/332 |
+| Politicke Vedy | POLITICKE VEDY | 1335-2741 | 1338-5623 | ESCI | 0.2 | Q4 | 11.3 | 295/332 |
+| Politics | POLITICS-OXFORD | 0263-3957 | 1467-9256 | SSCI | 3.0 | Q1 | 83.5 | 29/173 |
+| Politics &amp; Gender | POLIT GENDER | 1743-923X | 1743-9248 | SSCI | 4.3 | Q1 | 99.3 | 1/71 |
+| Politics &amp; Policy | POLITICS POLICY | 1555-5623 | 1747-1346 | ESCI | 2.2 | Q2 | 70.6 | 98/332 |
+| POLITICS &amp; SOCIETY | POLIT SOC | 0032-3292 | 1552-7514 | SSCI | 3.2 | Q1 | 90.8 | 21/222 |
+| Politics and Governance | POLITICS GOV | 2183-2463 | 2183-2463 | SSCI | 2.5 | Q1 | 77.0 | 77/332 |
+| Politics and Religion | POLIT RELIG | 1755-0483 | 1755-0491 | SSCI; AHCI | 1.5 | Q2 | 51.1 | 163/332 |
+| Politics and Religion Journal | POLIT RELIG J | 1820-6581 | 1820-659X | ESCI | 0.5 | N/A | N/A | N/A |
+| Politics Groups and Identities | POLIT GROUPS IDENTIT | 2156-5503 | 2156-5511 | SSCI | 1.3 | Q3 | 45.9 | 180/332 |
+| Politics Philosophy &amp; Economics | POLIT PHILOS ECON | 1470-594X | 1741-3060 | SSCI | 1.9 | Q2 | 64.3 | 119/332 |
+| Politics Religion &amp; Ideology | POLIT RELIG IDEOL | 2156-7689 | 2156-7697 | AHCI, SSCI; SSCI; AHCI | 0.7 | Q1 | 87.4 | 70/553 |
+| Politikon | POLITIKON-UK | 0258-9346 | 1470-1014 | SSCI | 1.1 | Q3 | 39.9 | 200/332 |
+| Politique Europeenne | POLIT EUROPEENE | 1623-6297 | 2105-2875 | ESCI | 0.2 | Q4 | 11.3 | 295/332 |
+| POLITISCHE VIERTELJAHRESSCHRIFT | POLIT VIERTELJAHR | 0032-3470 | 1862-2860 | SSCI | 2.5 | Q1 | 77.0 | 77/332 |
+| Politix | POLITIX | 0295-2319 | 1953-8286 | SSCI | 0.2 | Q4 | 11.3 | 295/332 |
+| Politologicky Casopis-Czech Journal of Political Science | POLITOLOGICKY CAS | 1211-3247 | 1805-9503 | ESCI | 0.6 | Q3 | 25.8 | 247/332 |
+| Politologija | POLITOLOGIJA | 1392-1681 | 2424-6034 | ESCI | 0.1 | Q4 | 6.8 | 310/332 |
+| POLITY | POLITY | 0032-3497 | 1744-1684 | SSCI | 1.0 | Q3 | 37.2 | 209/332 |
+| Polityka Energetyczna-Energy Policy Journal | POLITYKA ENERG | 1429-6675 | 2720-569X | ESCI | 1.3 | Q4 | 10.2 | 172/191 |
+| Poljoprivreda | POLJOPRIVREDA | 1330-7142 | 1848-8080 | ESCI | 1.2 | Q3 | 27.8 | 33/45 |
+| Pollutants | POLLUTANTS-BASEL | N/A | 2673-4672 | ESCI | 3.7 | Q2 | 51.8 | 191/395 |
+| Pollution | POLLUTION | 2383-451X | 2383-4501 | ESCI | 1.1 | Q4 | 8.5 | 362/395 |
+| POLYCYCLIC AROMATIC COMPOUNDS | POLYCYCL AROMAT COMP | 1040-6638 | 1563-5333 | SCIE | 2.8 | Q2 | 71.6 | 17/58 |
+| POLYHEDRON | POLYHEDRON | 0277-5387 | 1873-3719 | SCIE | 2.8 | Q2 | 69.4 | 10/31 |
+| POLYMER | POLYMER | 0032-3861 | 1873-2291 | SCIE | 5.1 | Q1 | 75.5 | 24/96 |
+| POLYMER BULLETIN | POLYM BULL | 0170-0839 | 1436-2449 | SCIE | 4.2 | Q2 | 68.2 | 31/96 |
+| Polymer Chemistry | POLYM CHEM-UK | 1759-9954 | 1759-9962 | SCIE | 3.9 | Q2 | 60.9 | 38/96 |
+| POLYMER COMPOSITES | POLYM COMPOSITE | 0272-8397 | 1548-0569 | SCIE | 4.9 | Q2 | 73.4 | 26/96 |
+| POLYMER DEGRADATION AND STABILITY | POLYM DEGRAD STABIL | 0141-3910 | 1873-2321 | SCIE | 8.1 | Q1 | 93.2 | 7/96 |
+| POLYMER ENGINEERING AND SCIENCE | POLYM ENG SCI | 0032-3888 | 1548-2634 | SCIE | 3.6 | Q2 | 55.7 | 43/96 |
+| POLYMER INTERNATIONAL | POLYM INT | 0959-8103 | 1097-0126 | SCIE | 3.0 | Q3 | 44.3 | 54/96 |
+| POLYMER JOURNAL | POLYM J | 0032-3896 | 1349-0540 | SCIE | 3.1 | Q3 | 47.4 | 51/96 |
+| Polymer Reviews | POLYM REV | 1558-3724 | 1558-3716 | SCIE | 10.5 | Q1 | 96.4 | 4/96 |
+| POLYMER SCIENCE SERIES A | POLYM SCI SER A+ | 0965-545X | 1555-6107 | SCIE | 1.2 | Q4 | 12.0 | 85/96 |
+| POLYMER SCIENCE SERIES B | POLYM SCI SER B+ | 1560-0904 | 1555-6123 | SCIE | 0.9 | Q4 | 4.7 | 92/96 |
+| POLYMER SCIENCE SERIES C | POLYM SCI SER C+ | 1811-2382 | 1555-614X | SCIE | 1.1 | Q4 | 8.9 | 88/96 |
+| POLYMER TESTING | POLYM TEST | 0142-9418 | 1873-2348 | SCIE | 6.4 | Q1 | 95.9 | 2/37 |
+| POLYMER-KOREA | POLYM-KOREA | 0379-153X | 2234-8077 | SCIE | 1.0 | Q4 | 6.8 | 90/96 |
+| Polymer-Plastics Technology and Materials | POLYM-PLAST TECH MAT | 2574-0881 | 2574-089X | SCIE | 3.5 | Q2 | 54.7 | 44/96 |
+| Polymers | POLYMERS-BASEL | N/A | 2073-4360 | SCIE | 5.8 | Q1 | 81.8 | 18/96 |
+| POLYMERS &amp; POLYMER COMPOSITES | POLYM POLYM COMPOS | 0967-3911 | 1478-2391 | SCIE | 2.3 | Q2 | 55.4 | 17/37 |
+| POLYMERS FOR ADVANCED TECHNOLOGIES | POLYM ADVAN TECHNOL | 1042-7147 | 1099-1581 | SCIE | 3.8 | Q2 | 58.9 | 40/96 |
+| Polyoxometalates | POLYOXOMETALATES-PRC | 2957-9821 | 2957-9503 | ESCI | 10.4 | Q1 | 94.4 | 3/45 |
+| Polysaccharides | POLYSACCHARIDES-BASE | N/A | 2673-4176 | ESCI | 4.1 | Q2 | 64.1 | 35/96 |
+| Pomorstvo-Scientific Journal of Maritime Research | POMORSTVO | 1332-0718 | 1846-8438 | ESCI | 1.1 | Q4 | 25.0 | 20/26 |
+| PONTE | PONTE | 0032-423X | N/A | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| Popular Communication | POP COMMUN | 1540-5702 | 1540-5710 | ESCI | 0.7 | Q3 | 29.7 | 160/227 |
+| Popular Music | POP MUSIC | 0261-1430 | 1474-0095 | AHCI | 0.3 | N/A | N/A | N/A |
+| POPULAR MUSIC AND SOCIETY | POP MUSIC SOC | 0300-7766 | 1740-1712 | AHCI | 0.8 | N/A | N/A | N/A |
+| POPULATION | POPULATION-PARIS | 0032-4663 | 1957-7966 | SSCI | 1.3 | Q3 | 40.2 | 31/51 |
+| POPULATION AND DEVELOPMENT REVIEW | POPUL DEV REV | 0098-7921 | 1728-4457 | SSCI | 4.0 | Q1 | 99.0 | 1/51 |
+| POPULATION AND ENVIRONMENT | POPUL ENVIRON | 0199-0039 | 1573-7810 | SSCI | 2.4 | Q2 | 69.6 | 16/51 |
+| POPULATION ECOLOGY | POPUL ECOL | 1438-3896 | 1438-390X | SCIE | 1.6 | Q3 | 30.0 | 144/205 |
+| Population Health Management | POPUL HEALTH MANAG | 1942-7891 | 1942-7905 | SCIE | 2.1 | Q3 | 39.9 | 117/194 |
+| Population Health Metrics | POPUL HEALTH METR | 1478-7954 | 1478-7954 | SSCI | 3.3 | Q2 | 74.6 | 113/443 |
+| POPULATION RESEARCH AND POLICY REVIEW | POPUL RES POLICY REV | 0167-5923 | 1573-7829 | SSCI | 2.1 | Q2 | 57.8 | 22/51 |
+| Population Review | POPUL REV | 1549-0955 | 1549-0955 | ESCI | 0.2 | Q4 | 4.9 | 49/51 |
+| Population Space and Place | POPUL SPACE PLACE | 1544-8444 | 1544-8452 | SSCI | 2.4 | Q2 | 70.4 | 52/174 |
+| POPULATION STUDIES-A JOURNAL OF DEMOGRAPHY | POP STUD-J DEMOG | 0032-4728 | 1477-4747 | SSCI | 2.4 | Q2 | 69.6 | 16/51 |
+| Populism | POPULISM-US | 2588-8064 | 2588-8072 | ESCI | 1.5 | Q2 | 51.1 | 163/332 |
+| Porcine Health Management | PORCINE HEALTH MANAG | N/A | 2055-5660 | SCIE | 3.2 | Q1 | 91.5 | 15/170 |
+| Porta Linguarum | PORTA LINGUARUM | 1697-7467 | N/A | SSCI; AHCI | 2.2 | Q1 | 78.7 | 67/312 |
+| Portal Hypertension &amp; Cirrhosis | PORT HYPERTENS CIRRH | 2770-5838 | 2770-5846 | ESCI | 1.3 | Q4 | 24.5 | 76/100 |
+| Portal-Godisnjak Hrvatskog Restauratorskog Zavoda | PORTAL-CROATIA | 1847-9464 | 1848-6681 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+| PORTAL-LIBRARIES AND THE ACADEMY | PORTAL-LIBR ACAD | 1531-2542 | 1530-7131 | SSCI | 1.2 | Q3 | 42.7 | 99/172 |
+| Portes-Revista Mexicana de Estudios sobre la Cuenca del Pacifico | PORTES | 1870-6800 | 1870-6800 | ESCI | &lt;0.1 | Q4 | 0.9 | 621/626 |
+| Portugaliae Electrochimica Acta | PORT ELECTROCHIM ACT | 0872-1904 | 0872-1904 | ESCI | 1.1 | Q4 | 10.2 | 40/44 |
+| Portugaliae Mathematica | PORT MATH | 0032-5155 | 1662-2758 | SCIE | 0.7 | Q3 | 47.5 | 259/492 |
+| Portuguese Economic Journal | PORT ECON J | 1617-982X | 1617-9838 | SSCI | 1.1 | Q3 | 36.5 | 398/626 |
+| Portuguese Journal of Public Health | PORT J PUBLIC HEALTH | 2504-3137 | 2504-3145 | ESCI | 0.9 | Q4 | 12.1 | 390/443 |
+| PORTUGUESE STUDIES | PORTUGUESE STUD | 0267-5315 | 2222-4270 | AHCI | 0.1 | N/A | N/A | N/A |
+| POSITIF | POSITIF | 0048-4911 | N/A | AHCI | 3.0 | N/A | N/A | N/A |
+| Positions-Asia Critique | POSITIONS-ASIA CRIT | 1067-9847 | 1527-8271 | AHCI | 0.7 | N/A | N/A | N/A |
+| POSITIVITY | POSITIVITY | 1385-1292 | 1572-9281 | SCIE | 1.1 | Q2 | 73.7 | 130/492 |
+| POST-COMMUNIST ECONOMIES | POST-COMMUNIST ECON | 1463-1377 | 1465-3958 | SSCI | 1.3 | Q3 | 44.0 | 351/626 |
+| Post-Medieval Archaeology | POST-MEDIEV ARCHAEOL | 0079-4236 | 1745-8137 | AHCI | 0.5 | N/A | N/A | N/A |
+| POST-SOVIET AFFAIRS | POST-SOV AFF | 1060-586X | 1938-2855 | SSCI | 3.9 | Q1 | 98.6 | 3/184 |
+| Postcolonial Studies | POSTCOLONIAL STUD-UK | 1368-8790 | 1466-1888 | AHCI, SSCI | 0.8 | Q1 | 90.9 | 51/553 |
+| POSTEPY BIOLOGII KOMORKI | POSTEPY BIOL KOMORKI | 0324-833X | 2080-2218 | SCIE | &lt;0.1 | Q4 | 0.2 | 207/207 |
+| Postepy Dermatologii i Alergologii | POSTEP DERM ALERGOL | 1642-395X | 2299-0046 | SCIE | 1.8 | Q3 | 38.9 | 61/99 |
+| Postepy Higieny I Medycyny Doswiadczalnej | POSTEP HIG MED DOSW | 0032-5449 | 1732-2693 | SCIE | 0.4 | Q4 | 6.0 | 180/191 |
+| Postepy Psychiatrii i Neurologii | POSTEP PSYCHIATR NEU | 1230-2813 | 1230-2813 | ESCI | 1.5 | Q3 | 25.4 | 219/293 |
+| Postepy w Chirurgii Glowy i Szyi-Advances in Head and Neck Surgery | POSTEP CHIR GLOWY SZ | 1643-9279 | 2084-9842 | ESCI | &lt;0.1 | Q4 | 0.8 | 319/321 |
+| Postepy w Kardiologii Interwencyjnej | POSTEP KARDIOL INTER | 1734-9338 | 1897-4295 | SCIE | 2.0 | Q3 | 39.9 | 143/237 |
+| POSTGRADUATE MEDICAL JOURNAL | POSTGRAD MED J | 0032-5473 | 1469-0756 | SCIE | 3.6 | Q1 | 81.1 | 64/336 |
+| POSTGRADUATE MEDICINE | POSTGRAD MED | 0032-5481 | 1941-9260 | SCIE | 2.7 | Q2 | 74.9 | 85/336 |
+| POSTHARVEST BIOLOGY AND TECHNOLOGY | POSTHARVEST BIOL TEC | 0925-5214 | 1873-2356 | SCIE | 7.3 | Q1 | 95.1 | 7/133 |
+| Postmedieval-A Journal of Medieval Cultural Studies | POSTMEDIEVAL | 2040-5960 | 2040-5979 | AHCI, SSCI; AHCI | 0.5 | Q3 | 46.2 | 36/66 |
+| POSTMODERN CULTURE | POSTMOD CULT | 1053-1920 | N/A | AHCI | 0.2 | N/A | N/A | N/A |
+| POTATO RESEARCH | POTATO RES | 0014-3065 | 1871-4528 | SCIE | 3.4 | Q1 | 83.1 | 23/133 |
+| POTENTIAL ANALYSIS | POTENTIAL ANAL | 0926-2601 | 1572-929X | SCIE | 1.3 | Q1 | 80.8 | 95/492 |
+| Potestas | POTESTAS | 1888-9867 | 2340-499X | ESCI | 0.1 | Q3 | 30.1 | 387/553 |
+| Poultry | POULTRY-BASEL | N/A | 2674-1164 | ESCI | 2.5 | Q2 | 73.0 | 24/87 |
+| POULTRY SCIENCE | POULTRY SCI | 0032-5791 | 1525-3171 | SCIE | 4.5 | Q1 | 92.5 | 7/87 |
+| Poultry Science Journal | POULTRY SCI J | 2345-6604 | 2345-6566 | ESCI | 1.0 | Q3 | 27.0 | 64/87 |
+| Poverty &amp; Public Policy | POVERTY PUBLIC POLIC | 1944-2858 | 1944-2858 | ESCI | 1.1 | Q3 | 41.9 | 58/99 |
+| POWDER DIFFRACTION | POWDER DIFFR | 0885-7156 | 1945-7413 | SCIE | 2.5 | Q2 | 60.8 | 15/37 |
+| POWDER METALLURGY | POWDER METALL | 0032-5899 | 1743-2901 | SCIE | 1.6 | Q3 | 36.6 | 62/97 |
+| POWDER METALLURGY AND METAL CERAMICS | POWDER METALL MET C+ | 1068-1302 | 1573-9066 | SCIE | 0.8 | Q4 | 19.1 | 28/34 |
+| POWDER TECHNOLOGY | POWDER TECHNOL | 0032-5910 | 1873-328X | SCIE | 5.5 | Q2 | 71.9 | 52/183 |
+| Power and Education | POWER EDUC | N/A | 1757-7438 | ESCI | 1.4 | Q2 | 50.1 | 380/760 |
+| Power Electronic Devices and Components | POW ELEC DEVIC COMPO | N/A | 2772-3704 | ESCI | 1.9 | Q3 | 31.0 | 255/369 |
+| Power Electronics and Drives | POWER ELECT DRIVES | 2451-0262 | 2543-4292 | ESCI | 1.7 | Q3 | 25.6 | 275/369 |
+| Poznan Studies in Contemporary Linguistics | POZ STUD CONTEMP LIN | 0137-2459 | 1897-7499 | AHCI; SSCI | 0.4 | Q4 | 18.8 | 254/312 |
+| PPAR Research | PPAR RES | 1687-4757 | 1687-4765 | SCIE | 3.3 | Q2 | 55.2 | 86/191 |
+| Prace Filologiczne-Literaturoznawstwo | PRACE FILOL LITERAT | 2084-6045 | 2658-2503 | ESCI | 0.1 | N/A | N/A | N/A |
+| Prace Komisji Geografii Przemyslu Polskiego Towarzystwa Geograficznego-Studies of the Industrial Geography Commission of the Polish Geographical Society | PRACE KOMISJI GEOGRA | 2080-1653 | 2449-903X | ESCI | 0.5 | Q4 | 22.7 | 135/174 |
+| Practical Diabetes | PRACT DIABETES | 2047-2897 | 2047-2900 | ESCI | 0.7 | Q4 | 8.3 | 182/198 |
+| PRACTICAL GASTROENTEROLOGY | PRACT GASTROENTEROL | 0277-4208 | 0277-4208 | ESCI | 0.1 | Q4 | 1.0 | 152/153 |
+| Practical Laboratory Medicine | PRACT LAB MED | N/A | 2352-5517 | ESCI | 1.8 | Q3 | 40.9 | 20/33 |
+| PRACTICAL NEUROLOGY | PRACT NEUROL | 1474-7758 | 1474-7766 | ESCI | 2.5 | Q3 | 45.8 | 161/296 |
+| Practical Radiation Oncology | PRACT RADIAT ONCOL | 1879-8500 | 1879-8500 | SCIE | 3.9 | Q1 | 79.0 | 46/217 |
+| Practical Theology | PRACT THEOL | 1756-073X | 1756-0748 | ESCI | 0.4 | N/A | N/A | N/A |
+| Practice Periodical on Structural Design and Construction | PRACT PERIOD STRUCT | 1084-0680 | 1943-5576 | ESCI | 2.0 | Q3 | 40.2 | 116/193 |
+| Praehistorische Zeitschrift | PRAEHIST Z | 0079-4848 | 1613-0804 | SSCI; AHCI | 0.4 | Q4 | 22.0 | 112/143 |
+| Pragmatic and Observational Research | PRAGMAT OBS RES | 1179-7266 | 1179-7266 | ESCI | 2.9 | Q1 | 77.8 | 75/336 |
+| Pragmatics | PRAGMATICS | 1018-2101 | 2406-4238 | AHCI; SSCI | 0.5 | Q3 | 26.1 | 231/312 |
+| Pragmatics &amp; Cognition | PRAGMAT COGN | 0929-0907 | 1569-9943 | AHCI; SSCI | 1.0 | Q3 | 46.0 | 169/312 |
+| Pragmatics and Society | PRAGMAT SOC | 1878-9714 | 1878-9722 | AHCI; SSCI | 0.5 | Q3 | 26.1 | 231/312 |
+| Prague Economic Papers | PRAGUE ECON PAP | 1210-0455 | 2336-730X | SSCI | 0.8 | Q3 | 26.3 | 462/626 |
+| Praktische Metallographie-Practical Metallography | PRAKT METALLOGR-PR M | 0032-678X | 2195-8599 | SCIE | 0.9 | Q4 | 22.2 | 76/97 |
+| PRAMANA-JOURNAL OF PHYSICS | PRAMANA-J PHYS | 0304-4289 | 0973-7111 | SCIE | 2.3 | Q2 | 60.3 | 45/112 |
+| Pratiques Psychologiques | PRAT PSYCHOL | 1269-1763 | N/A | SCIE; SSCI | 0.5 | Q4 | 16.0 | 187/222 |
+| Pravention und Gesundheitsforderung | PRAVENT GESUNDHEIT | 1861-6755 | 1861-6763 | ESCI | 0.4 | Q4 | 4.2 | 425/443 |
+| Pravni Vjesnik | PRAV VJESN | 0352-5317 | 1849-0840 | ESCI | 0.1 | Q4 | 13.9 | 382/443 |
+| Pravni zapisi | PRAV ZAP | 2217-2815 | 2406-1387 | ESCI | 0.3 | Q3 | 29.0 | 315/443 |
+| Pravo-Zhurnal Vysshei Shkoly Ekonomiki | PRAVO | 2072-8166 | 2072-8166 | ESCI | 0.1 | Q4 | 13.9 | 382/443 |
+| Pravoprimenenie-Law Enforcement Review | PRAVOPRIMENENIE-LAW | 2542-1514 | 2658-4050 | ESCI | 0.2 | Q4 | 22.7 | 343/443 |
+| Prawne Problemy Gornictwa i Ochrony Srodowiska | PRAWNE PROBLEMY GORN | 2451-3431 | 2451-3431 | ESCI | 0.2 | Q4 | 22.7 | 343/443 |
+| Praxis &amp; Saber | PRAX SABER | 2216-0159 | 2462-8603 | ESCI | 0.3 | Q4 | 13.9 | 655/760 |
+| PRAXIS DER KINDERPSYCHOLOGIE UND KINDERPSYCHIATRIE | PRAX KINDERPSYCHOL K | 0032-7034 | 2196-8225 | SSCI | 0.3 | Q4 | 4.3 | 281/293 |
+| Praxis-Colombia | PRAX-COLOMB | 1657-4915 | 2389-7856 | ESCI | 0.4 | Q4 | 16.8 | 633/760 |
+| PRECAMBRIAN RESEARCH | PRECAMBRIAN RES | 0301-9268 | 1872-7433 | SCIE | 2.7 | Q2 | 57.3 | 111/259 |
+| Precedente | PRECEDENTE | 1657-6535 | 1657-6535 | ESCI | 0.1 | Q4 | 13.9 | 382/443 |
+| PRECISION AGRICULTURE | PRECIS AGRIC | 1385-2256 | 1573-1618 | SCIE | 7.6 | Q1 | 91.1 | 9/95 |
+| Precision and Future Medicine | PRECIS FUTURE MED | 2508-7940 | 2508-7959 | ESCI | 0.5 | Q3 | 28.4 | 241/336 |
+| Precision Chemistry | PRECIS CHEM | N/A | 2771-9316 | ESCI | 7.7 | Q1 | 78.6 | 54/250 |
+| Precision Clinical Medicine | PRECIS CLIN MED | 2096-5303 | 2516-1571 | ESCI | 6.4 | Q1 | 79.8 | 39/191 |
+| PRECISION ENGINEERING-JOURNAL OF THE INTERNATIONAL SOCIETIES FOR PRECISION ENGINEERING AND NANOTECHNOLOGY | PRECIS ENG | 0141-6359 | 1873-2372 | SCIE | 4.5 | Q1 | 82.3 | 32/178 |
+| Precision Medical Sciences | PRECIS MED SCI | 2642-2514 | 2642-2514 | ESCI | 0.6 | Q4 | 9.2 | 174/191 |
+| Precision Radiation Oncology | PRECIS RADIAT ONCOL | 2398-7324 | 2398-7324 | ESCI | 3.6 | Q1 | 76.7 | 51/217 |
+| Pregnancy Hypertension-An International Journal of Womens Cardiovascular Health | PREGNANCY HYPERTENS | 2210-7789 | 2210-7789 | SCIE | 2.0 | Q3 | 45.8 | 78/143 |
+| Prehospital and Disaster Medicine | PREHOSP DISASTER MED | 1049-023X | 1945-1938 | SCIE | 4.1 | Q1 | 86.4 | 8/55 |
+| Prehospital Emergency Care | PREHOSP EMERG CARE | 1090-3127 | 1545-0066 | SCIE | 2.0 | Q2 | 59.1 | 23/55 |
+| PRENATAL DIAGNOSIS | PRENATAL DIAG | 0197-3851 | 1097-0223 | SCIE | 3.1 | Q1 | 77.3 | 33/143 |
+| PREPARATIVE BIOCHEMISTRY &amp; BIOTECHNOLOGY | PREP BIOCHEM BIOTECH | 1082-6068 | 1532-2297 | SCIE | 2.2 | Q3 | 34.7 | 56/85 |
+| PRESENCE-Virtual and Augmented Reality | PRESENCE-VIRTUAL AUG | 1054-7460 | 1531-3263 | SCIE | 1.5 | Q3 | 25.4 | 96/128 |
+| Present Environment and Sustainable Development | PRESENT ENV SUST DEV | 1843-5971 | 2284-7820 | ESCI | 0.7 | Q3 | 30.7 | 121/174 |
+| Presente y Pasado-Revista de Historia | PRESENTE PASADO | 1316-1369 | 2343-5682 | ESCI | &lt;0.1 | Q4 | 10.9 | 493/553 |
+| PRESERVATION | PRESERVATION | 1090-9931 | N/A | AHCI | &lt;0.1 | Q4 | 10.9 | 493/553 |
+| Presidential Studies Quarterly | PRES STUD Q | 0360-4918 | 1741-5705 | SSCI | 1.3 | Q3 | 45.9 | 180/332 |
+| PRESLIA | PRESLIA | 0032-7786 | 2570-950X | SCIE | 3.3 | Q2 | 68.9 | 89/285 |
+| Presse Medicale | PRESSE MED | 0755-4982 | 2213-0276 | SCIE | 5.0 | Q1 | 87.1 | 44/336 |
+| Preternature-Critical and Historical Studies on the Preternatural | PRETERNATURE | 2161-2196 | 2161-2188 | ESCI | 0.1 | N/A | N/A | N/A |
+| Preventing Chronic Disease | PREV CHRONIC DIS | 1545-1151 | 1545-1151 | SCIE, SSCI | 5.6 | Q1 | 91.1 | 40/443 |
+| Preventing School Failure | PREV SCH FAIL | 1045-988X | 1940-4387 | ESCI | 1.0 | Q3 | 37.4 | 476/760 |
+| PREVENTION SCIENCE | PREV SCI | 1389-4986 | 1573-6695 | SSCI | 2.5 | Q2 | 58.1 | 186/443 |
+| Preventive Medicine | PREV MED | 0091-7435 | 1096-0260 | SCIE | 3.2 | Q1 | 79.9 | 68/336 |
+| Preventive Medicine Reports | PREV MED REP | N/A | 2211-3355 | SCIE | 2.8 | Q2 | 66.5 | 149/443 |
+| Preventive Nutrition and Food Science | PREV NUTR FOOD SCI | 2287-1098 | 2287-8602 | ESCI | 2.8 | Q3 | 44.3 | 64/114 |
+| PREVENTIVE VETERINARY MEDICINE | PREV VET MED | 0167-5877 | 1873-1716 | SCIE | 2.8 | Q1 | 86.2 | 24/170 |
+| Prikladnaya Diskretnaya Matematika | PRIKL DISKRETN MAT | 2071-0410 | 2311-2263 | ESCI | 0.1 | Q4 | 0.7 | 343/345 |
+| Prilozi Instituta za Arheologiju u Zagrebu | PRIL INST ARHEOL ZAG | 1330-0644 | 1848-6371 | ESCI | 0.1 | N/A | N/A | N/A |
+| PRIMARY CARE | PRIMARY CARE | 0095-4543 | 1558-299X | SCIE | 4.1 | Q1 | 84.5 | 5/29 |
+| Primary Care Diabetes | PRIM CARE DIABETES | 1751-9918 | 1878-0210 | SCIE | 2.3 | Q2 | 60.3 | 12/29 |
+| Primary Health Care Research &amp; Development | PRIM HEALTH CARE RES | 1463-4236 | 1477-1128 | SCIE | 2.0 | Q2 | 53.4 | 14/29 |
+| PRIMATES | PRIMATES | 0032-8332 | 1610-7365 | SCIE | 1.5 | Q2 | 64.8 | 65/183 |
+| Primenjena Psihologija | PRIMENJ PSIHOL | 1821-0147 | 2334-7287 | ESCI | 0.6 | Q4 | 20.0 | 178/222 |
+| Primerjalna Knjizevnost | PRIM KNJIZEV | 0351-1189 | 0351-1189 | AHCI | 0.2 | N/A | N/A | N/A |
+| PRINT QUARTERLY | PRINT Q | 0265-8305 | N/A | AHCI | 0.3 | N/A | N/A | N/A |
+| Prion | PRION | 1933-6896 | 1933-690X | SCIE | 1.7 | Q4 | 13.0 | 286/328 |
+| Prism-Theory and Modern Chinese Literature | PRISM-THEOR MOD CHIN | 2578-3491 | 2578-3505 | ESCI | 0.2 | N/A | N/A | N/A |
+| Prisma Social | PRISM SOC | 1989-3469 | 1989-3469 | ESCI | 0.7 | Q3 | 38.4 | 170/275 |
+| PRISON JOURNAL | PRISON J | 0032-8855 | 1552-7522 | SSCI | 1.0 | Q3 | 26.1 | 84/113 |
+| PROBABILISTIC ENGINEERING MECHANICS | PROBABILIST ENG MECH | 0266-8920 | 1878-4275 | SCIE | 4.1 | Q1 | 95.6 | 8/170 |
+| Probability and Mathematical Statistics-Poland | PROBAB MATH STAT-POL | 0208-4147 | N/A | SCIE | 0.1 | Q4 | 0.9 | 169/170 |
+| PROBABILITY IN THE ENGINEERING AND INFORMATIONAL SCIENCES | PROBAB ENG INFORM SC | 0269-9648 | 1469-8951 | SCIE | 1.1 | Q3 | 41.5 | 100/170 |
+| Probability Surveys | PROBAB SURV | 1549-5787 | 1549-5787 | ESCI | 1.8 | Q2 | 71.5 | 49/170 |
+| PROBABILITY THEORY AND RELATED FIELDS | PROBAB THEORY REL | 0178-8051 | 1432-2064 | SCIE | 1.9 | Q1 | 75.6 | 42/170 |
+| Probability Uncertainty and Quantitative Risk | PROBAB UNCERTAIN QUA | 2095-9672 | 2367-0126 | ESCI | 0.8 | Q3 | 25.6 | 127/170 |
+| PROBATION JOURNAL | PROBAT J | 0264-5505 | 1741-3079 | ESCI | 2.0 | Q1 | 76.5 | 27/113 |
+| Probiotics and Antimicrobial Proteins | PROBIOTICS ANTIMICRO | 1867-1306 | 1867-1314 | SCIE | 5.3 | Q1 | 76.9 | 42/180 |
+| PROBLEMAS DEL DESARROLLO | PROBL DESARROLLO | 2007-8951 | 2007-8951 | ESCI | 0.3 | Q4 | 7.3 | 581/626 |
+| Problemele Energeticii Regionale | PROBL ENERG REG | 1857-0070 | 1857-0070 | ESCI | 0.2 | Q4 | 0.8 | 190/191 |
+| Problemos | PROBLEMOS | 1392-1126 | 2424-6158 | AHCI | 0.3 | N/A | N/A | N/A |
+| Problems of Atomic Science and Technology | PROBL ATOM SCI TECH | 1562-6016 | 1562-6016 | ESCI | 0.5 | Q4 | 11.4 | 20/22 |
+| Problems of Education in the 21st Century | PROBL EDUC 21ST CENT | 1822-7864 | 2538-7111 | ESCI | 0.6 | Q4 | 24.1 | 577/760 |
+| Problems of Information Transmission | PROBL INFORM TRANSM+ | 0032-9460 | 1608-3253 | SCIE | 0.9 | Q3 | 34.9 | 225/345 |
+| PROBLEMS OF POST-COMMUNISM | PROBL POST-COMMUNISM | 1075-8216 | 1557-783X | SSCI | 2.5 | Q1 | 77.0 | 77/332 |
+| Problemy Analiza-Issues of Analysis | PROBL ANAL | 2306-3424 | 2306-3432 | ESCI | 1.3 | Q1 | 80.8 | 95/492 |
+| Problemy Ekorozwoju | PROBL EKOROZW | 1895-6912 | 2080-1971 | SSCI | 1.4 | Q4 | 17.6 | 167/202 |
+| Problemy Istoricheskoi Poetiki | PROBL ISTOR POET | 1026-9479 | 2411-4642 | ESCI | 0.3 | N/A | N/A | N/A |
+| Problemy Muzykalnoi Nauki-Music Scholarship | PROBL MUZYKALNOI NAU | 2782-358X | 2782-3598 | ESCI | 0.1 | N/A | N/A | N/A |
+| PROBUS | PROBUS | 0921-4771 | 1613-4079 | AHCI; SSCI | 1.0 | Q3 | 46.0 | 169/312 |
+| Proceedings of Singapore Healthcare | PROC SINGAP HEALTHC | 2010-1058 | 2059-2329 | ESCI | 0.5 | Q3 | 28.4 | 241/336 |
+| Proceedings of the ACM on Computer Graphics and Interactive Techniques | P ACM COMPUT GRAPH | N/A | 2577-6193 | ESCI | 3.1 | Q2 | 59.8 | 52/128 |
+| Proceedings of the ACM on Human Computer Interaction | P ACM HUM COMPUT INT | N/A | 2573-0142 | ESCI | 4.9 | Q1 | 77.9 | 8/34 |
+| Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies-IMWUT | PROC ACM INTERACT MO | N/A | 2474-9567 | ESCI | 6.2 | Q1 | 85.2 | 55/369 |
+| Proceedings of the ACM on Measurement and Analysis of Computing Systems | P ACM MEAS ANAL COMP | N/A | 2476-1249 | ESCI | 3.4 | Q2 | 55.8 | 27/60 |
+| Proceedings of the ACM on Programming Languages-PACMPL | P ACM PROGRAM LANG | N/A | 2475-1421 | ESCI | 3.3 | Q2 | 63.7 | 47/128 |
+| PROCEEDINGS OF THE AMERICAN MATHEMATICAL SOCIETY | P AM MATH SOC | 0002-9939 | 1088-6826 | SCIE | 0.9 | Q2 | 63.7 | 179/492 |
+| Proceedings of the American Mathematical Society Series B | P AM MATH SOC SER B | N/A | 2330-1511 | ESCI | 1.1 | Q2 | 73.7 | 130/492 |
+| PROCEEDINGS OF THE AMERICAN PHILOSOPHICAL SOCIETY | P AM PHILOS SOC | 0003-049X | 2326-9243 | AHCI | 0.3 | N/A | N/A | N/A |
+| PROCEEDINGS OF THE COMBUSTION INSTITUTE | P COMBUST INST | 1540-7489 | 1873-2704 | SCIE | 4.6 | Q1 | 80.2 | 37/184 |
+| PROCEEDINGS OF THE EDINBURGH MATHEMATICAL SOCIETY | P EDINBURGH MATH SOC | 0013-0915 | 1464-3839 | SCIE | 0.8 | Q2 | 56.4 | 215/492 |
+| PROCEEDINGS OF THE ENTOMOLOGICAL SOCIETY OF WASHINGTON | P ENTOMOL SOC WASH | 0013-8797 | 0013-8797 | SCIE | 0.5 | Q4 | 10.5 | 99/110 |
+| Proceedings of the Estonian Academy of Sciences | P EST ACAD SCI | 1736-6046 | 1736-7530 | SCIE | 0.8 | Q3 | 28.2 | 101/140 |
+| PROCEEDINGS OF THE GEOLOGISTS ASSOCIATION | P GEOLOGIST ASSOC | 0016-7878 | N/A | SCIE | 1.2 | Q2 | 54.9 | 28/61 |
+| PROCEEDINGS OF THE IEEE | P IEEE | 0018-9219 | 1558-2256 | SCIE | 30.9 | Q1 | 99.3 | 3/369 |
+| PROCEEDINGS OF THE INDIAN ACADEMY OF SCIENCES-MATHEMATICAL SCIENCES | P INDIAN AS-MATH SCI | 0253-4142 | 0973-7685 | SCIE | 0.7 | Q3 | 47.5 | 259/492 |
+| Proceedings of the Indian National Science Academy | P INDIAN NATL SCI AC | 0370-0046 | 2454-9983 | ESCI | 1.3 | Q3 | 43.9 | 79/140 |
+| Proceedings of the Institute of Mathematics and Mechanics | PROC INST MATH MECH | 2409-4986 | 2409-4994 | ESCI | 0.4 | Q4 | 17.4 | 407/492 |
+| Proceedings of the Institution of Civil Engineers-Bridge Engineering | PROC INST CIV ENG-BR | 1478-4637 | 1751-7664 | ESCI | 1.0 | Q4 | 21.5 | 152/193 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-CIVIL ENGINEERING | P I CIVIL ENG-CIV EN | 0965-089X | 1751-7672 | SCIE | 0.6 | Q4 | 11.7 | 171/193 |
+| Proceedings of the Institution of Civil Engineers-Construction Materials | PROC INST CIV ENG-CO | 1747-650X | 1747-6518 | ESCI | 2.5 | Q2 | 51.4 | 51/104 |
+| Proceedings of the Institution of Civil Engineers-Energy | P I CIVIL ENG-ENERGY | 1751-4223 | 1751-4231 | SCIE | 1.4 | Q4 | 11.3 | 170/191 |
+| Proceedings of the Institution of Civil Engineers-Engineering and Computational Mechanics | P I CIV ENG-ENG COMP | 1755-0777 | 1755-0785 | ESCI | 0.4 | Q4 | 6.0 | 182/193 |
+| Proceedings of the Institution of Civil Engineers-Engineering History and Heritage | P I CIV ENG-ENG HIST | 1757-9430 | 1757-9449 | ESCI | 0.2 | Q4 | 3.4 | 187/193 |
+| Proceedings of the Institution of Civil Engineers-Engineering Sustainability | P I CIVIL ENG-ENG SU | 1478-4629 | 1751-7680 | SCIE | 2.5 | Q3 | 50.0 | 97/193 |
+| Proceedings of the Institution of Civil Engineers-Forensic Engineering | PROC INST CIV ENG-FO | 2043-9903 | 2043-9911 | ESCI | 0.4 | Q4 | 6.0 | 182/193 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-GEOTECHNICAL ENGINEERING | P I CIVIL ENG-GEOTEC | 1353-2618 | 1751-8563 | SCIE | 1.8 | Q3 | 36.9 | 164/259 |
+| Proceedings of the Institution of Civil Engineers-Ground Improvement | PROC INST CIV ENG-GR | 1755-0750 | 1755-0769 | ESCI | 1.3 | Q3 | 25.7 | 51/68 |
+| Proceedings of the Institution of Civil Engineers-Management Procurement and Law | PROC INST CIV ENG-MA | 1751-4304 | 1751-4312 | ESCI | 1.3 | Q4 | 21.7 | 334/426 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-MUNICIPAL ENGINEER | P I CIVIL ENG-MUNIC | 0965-0903 | 1751-7699 | SCIE | 1.2 | Q4 | 25.1 | 145/193 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-STRUCTURES AND BUILDINGS | P I CIVIL ENG-STR B | 0965-0911 | 1751-7702 | SCIE | 1.2 | Q4 | 25.1 | 145/193 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-TRANSPORT | P I CIVIL ENG-TRANSP | 0965-092X | 1751-7710 | SCIE | 2.0 | Q3 | 40.2 | 116/193 |
+| Proceedings of the Institution of Civil Engineers-Urban Design and Planning | PROC INST CIV ENG-U | 1755-0793 | 1755-0807 | ESCI | 2.2 | Q2 | 54.1 | 40/86 |
+| Proceedings of the Institution of Civil Engineers-Waste and Resource Management | PROC INST CIV ENG-WA | 1747-6526 | 1747-6534 | ESCI | 1.0 | Q4 | 10.8 | 79/88 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-WATER MANAGEMENT | P I CIVIL ENG-WAT M | 1741-7589 | 1751-7729 | SCIE | 1.0 | Q4 | 21.5 | 152/193 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART A-JOURNAL OF POWER AND ENERGY | P I MECH ENG A-J POW | 0957-6509 | 2041-2967 | SCIE | 1.5 | Q3 | 27.6 | 57/78 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART B-JOURNAL OF ENGINEERING MANUFACTURE | P I MECH ENG B-J ENG | 0954-4054 | 2041-2975 | SCIE | 2.1 | Q3 | 44.3 | 103/184 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART C-JOURNAL OF MECHANICAL ENGINEERING SCIENCE | P I MECH ENG C-J MEC | 0954-4062 | 2041-2983 | SCIE | 1.8 | Q3 | 35.1 | 120/184 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART D-JOURNAL OF AUTOMOBILE ENGINEERING | P I MECH ENG D-J AUT | 0954-4070 | 2041-2991 | SCIE | 1.7 | Q3 | 30.7 | 128/184 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART E-JOURNAL OF PROCESS MECHANICAL ENGINEERING | P I MECH ENG E-J PRO | 0954-4089 | 2041-3009 | SCIE | 2.0 | Q3 | 39.4 | 112/184 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART F-JOURNAL OF RAIL AND RAPID TRANSIT | P I MECH ENG F-J RAI | 0954-4097 | 2041-3017 | SCIE | 1.9 | Q3 | 38.6 | 119/193 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART G-JOURNAL OF AEROSPACE ENGINEERING | P I MECH ENG G-J AER | 0954-4100 | 2041-3025 | SCIE | 1.2 | Q3 | 26.3 | 44/59 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART H-JOURNAL OF ENGINEERING IN MEDICINE | P I MECH ENG H | 0954-4119 | 2041-3033 | SCIE | 1.8 | Q4 | 23.5 | 100/130 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART I-JOURNAL OF SYSTEMS AND CONTROL ENGINEERING | P I MECH ENG I-J SYS | 0959-6518 | 2041-3041 | SCIE | 1.6 | Q3 | 32.4 | 60/88 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART J-JOURNAL OF ENGINEERING TRIBOLOGY | P I MECH ENG J-J ENG | 1350-6501 | 2041-305X | SCIE | 2.2 | Q3 | 48.6 | 95/184 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART K-JOURNAL OF MULTI-BODY DYNAMICS | P I MECH ENG K-J MUL | 1464-4193 | 2041-3068 | SCIE | 2.1 | Q3 | 44.3 | 103/184 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART L-JOURNAL OF MATERIALS-DESIGN AND APPLICATIONS | P I MECH ENG L-J MAT | 1464-4207 | 2041-3076 | SCIE | 2.2 | Q3 | 26.4 | 348/472 |
+| Proceedings of the Institution of Mechanical Engineers Part M-Journal of Engineering for the Maritime Environment | P I MECH ENG M-J ENG | 1475-0902 | 2041-3084 | SCIE | 1.8 | Q2 | 55.8 | 12/26 |
+| Proceedings of the Institution of Mechanical Engineers Part N-Journal of Nanomaterials Nanoengineering and Nanosystems | P I MECH ENG N-J NAN | 2397-7914 | 2397-7922 | ESCI | 4.4 | Q3 | 48.3 | 77/148 |
+| Proceedings of the Institution of Mechanical Engineers Part O-Journal of Risk and Reliability | P I MECH ENG O-J RIS | 1748-006X | 1748-0078 | SCIE | 1.8 | Q2 | 52.5 | 85/178 |
+| Proceedings of the Institution of Mechanical Engineers Part P-Journal of Sports Engineering and Technology | P I MECH ENG P-J SPO | 1754-3371 | 1754-338X | SCIE | 1.2 | Q4 | 21.7 | 107/136 |
+| PROCEEDINGS OF THE JAPAN ACADEMY SERIES A-MATHEMATICAL SCIENCES | P JPN ACAD A-MATH | 0386-2194 | N/A | SCIE | 0.4 | Q4 | 17.4 | 407/492 |
+| PROCEEDINGS OF THE JAPAN ACADEMY SERIES B-PHYSICAL AND BIOLOGICAL SCIENCES | P JPN ACAD B-PHYS | 0386-2208 | 1349-2896 | SCIE | 2.9 | Q2 | 68.9 | 44/140 |
+| PROCEEDINGS OF THE LINNEAN SOCIETY OF NEW SOUTH WALES | P LINN SOC N S W | 0370-047X | N/A | SCIE | 0.6 | Q4 | 11.0 | 69/77 |
+| PROCEEDINGS OF THE LONDON MATHEMATICAL SOCIETY | P LOND MATH SOC | 0024-6115 | 1460-244X | SCIE | 1.9 | Q1 | 91.8 | 41/492 |
+| PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES INDIA SECTION A-PHYSICAL SCIENCES | P NATL A SCI INDIA A | 0369-8203 | 2250-1762 | SCIE | 1.3 | Q3 | 43.9 | 79/140 |
+| Proceedings of the National Academy of Sciences of Belarus-Agrarian Series | P NATL A SCI BEL AGR | 1817-7204 | 1817-7239 | ESCI | 0.2 | Q4 | 6.8 | 89/95 |
+| PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA | P NATL ACAD SCI USA | 0027-8424 | 1091-6490 | SCIE | 9.5 | Q1 | 90.4 | 14/140 |
+| PROCEEDINGS OF THE NUTRITION SOCIETY | P NUTR SOC | 0029-6651 | 1475-2719 | SCIE | 7.1 | Q1 | 89.9 | 12/114 |
+| Proceedings of the Romanian Academy Series A-Mathematics Physics Technical Sciences Information Science | P ROMANIAN ACAD A | 1454-9069 | 1454-9069 | SCIE | 0.5 | Q4 | 20.4 | 112/140 |
+| PROCEEDINGS OF THE ROYAL IRISH ACADEMY SECTION C-ARCHAEOLOGY CELTIC STUDIES HISTORY LINGUISTICS LITERATURE | P ROY IRISH ACAD C | 0035-8991 | N/A | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| PROCEEDINGS OF THE ROYAL SOCIETY A-MATHEMATICAL PHYSICAL AND ENGINEERING SCIENCES | P ROY SOC A-MATH PHY | 1364-5021 | 1471-2946 | SCIE | 2.7 | Q2 | 65.4 | 49/140 |
+| PROCEEDINGS OF THE ROYAL SOCIETY B-BIOLOGICAL SCIENCES | P ROY SOC B-BIOL SCI | 0962-8452 | 1471-2954 | SCIE | 3.6 | Q1 | 78.8 | 23/106 |
+| PROCEEDINGS OF THE ROYAL SOCIETY OF EDINBURGH SECTION A-MATHEMATICS | P ROY SOC EDINB A | 0308-2105 | 1473-7124 | SCIE | 0.9 | Q2 | 63.7 | 179/492 |
+| Proceedings of the Steklov Institute of Mathematics | P STEKLOV I MATH+ | 0081-5438 | 1531-8605 | SCIE | 0.6 | Q3 | 36.5 | 313/492 |
+| Proceedings of the Tula States University-Sciences of Earth | PROC TULA STATES UNI | 2218-5194 | 2218-5194 | ESCI | 0.1 | Q4 | 0.6 | 258/259 |
+| Proceedings of the VLDB Endowment | PROC VLDB ENDOW | 2150-8097 | 2150-8097 | SCIE | 3.8 | Q2 | 73.6 | 39/146 |
+| PROCEEDINGS OF THE YORKSHIRE GEOLOGICAL SOCIETY | P YORKS GEOL SOC | 0044-0604 | 2041-4811 | SCIE | 0.5 | Q4 | 13.9 | 53/61 |
+| PROCESAMIENTO DEL LENGUAJE NATURAL | PROCES LENG NAT | 1135-5948 | 1989-7553 | ESCI | 0.9 | Q3 | 42.8 | 179/312 |
+| Procesos Historicos-Revista Semestral de Historia Arte y Ciencias Sociales | PROCESOS HIST | 1690-4818 | 1690-4818 | ESCI | &lt;0.1 | Q4 | 10.9 | 493/553 |
+| Procesos-Revista Ecuatoriana de Historia | PROCESOS | 1390-0099 | 2588-0780 | ESCI | &lt;0.1 | Q4 | 10.9 | 493/553 |
+| PROCESS BIOCHEMISTRY | PROCESS BIOCHEM | 1359-5113 | 1873-3298 | SCIE | 4.4 | Q2 | 67.5 | 59/180 |
+| Process Integration and Optimization for Sustainability | PROC INTEGR OPTIM | 2509-4238 | 2509-4246 | ESCI | 2.8 | Q3 | 43.4 | 104/183 |
+| PROCESS SAFETY AND ENVIRONMENTAL PROTECTION | PROCESS SAF ENVIRON | 0957-5820 | 1744-3598 | SCIE | 7.9 | Q1 | 83.9 | 30/183 |
+| PROCESS SAFETY PROGRESS | PROCESS SAF PROG | 1066-8527 | 1547-5913 | SCIE | 1.2 | Q4 | 17.8 | 151/183 |
+| Processes | PROCESSES | N/A | 2227-9717 | SCIE | 3.4 | Q3 | 48.4 | 95/183 |
+| Processes of Petrochemistry and Oil Refining | PROCESS PETROCHEM OI | 1726-4685 | 2519-2876 | ESCI | 1.1 | Q4 | 14.5 | 157/183 |
+| Processing and Application of Ceramics | PROCESS APPL CERAM | 1820-6131 | 2406-1034 | SCIE | 1.2 | Q3 | 33.8 | 23/34 |
+| Production and Manufacturing Research-An Open Access Journal | PROD MANUF RES | N/A | 2169-3277 | ESCI | 3.8 | Q2 | 61.6 | 27/69 |
+| PRODUCTION AND OPERATIONS MANAGEMENT | PROD OPER MANAG | 1059-1478 | 1937-5956 | SCIE | 4.4 | Q1 | 76.6 | 26/109 |
+| Production Engineering Archives | PROD ENG ARCH | 2353-5156 | 2353-7779 | ESCI | 2.2 | Q3 | 32.6 | 47/69 |
+| Production Engineering-Research and Development | PROD ENG-RES DEV | 0944-6524 | 1863-7353 | ESCI | 1.9 | Q4 | 16.2 | 60/71 |
+| PRODUCTION PLANNING &amp; CONTROL | PROD PLAN CONTROL | 0953-7287 | 1366-5871 | SCIE | 6.5 | Q1 | 85.8 | 16/109 |
+| Profesorado-Revista de Curriculum y Formacion de Profesorado | PROFESORADO | 1138-414X | 1989-6395 | ESCI | 1.1 | Q3 | 40.1 | 456/760 |
+| Professional Case Management | PROF CASE MANAG | 1932-8087 | 1932-8095 | ESCI | 1.2 | Q4 | 14.2 | 167/194 |
+| Professional Development in Education | PROF DEV EDUC | 1941-5257 | 1941-5265 | SSCI | 2.9 | Q1 | 82.3 | 135/760 |
+| PROFESSIONAL GEOGRAPHER | PROF GEOGR | 0033-0124 | 1467-9272 | SSCI | 1.8 | Q2 | 59.5 | 71/174 |
+| PROFESSIONAL PSYCHOLOGY-RESEARCH AND PRACTICE | PROF PSYCHOL-RES PR | 0735-7028 | 1939-1323 | SSCI | 1.8 | Q2 | 54.7 | 101/222 |
+| Profile-Issues in Teachers Professional Development | PROFILE-BOGOTA | 1657-0790 | 2256-5760 | ESCI | 1.0 | Q3 | 37.4 | 476/760 |
+| PROGRAMMING AND COMPUTER SOFTWARE | PROGRAM COMPUT SOFT+ | 0361-7688 | 1608-3261 | SCIE | 0.6 | Q4 | 3.5 | 124/128 |
+| PROGRES EN UROLOGIE | PROG UROL | 1166-7087 | 2405-5131 | SCIE | 1.2 | Q4 | 25.0 | 101/134 |
+| Progress in Additive Manufacturing | PROG ADDIT MANUF | 2363-9512 | 2363-9520 | ESCI | 5.2 | Q2 | 72.5 | 20/71 |
+| PROGRESS IN AEROSPACE SCIENCES | PROG AEROSP SCI | 0376-0421 | 1873-1724 | SCIE | 24.2 | Q1 | 99.2 | 1/59 |
+| Progress in Artificial Intelligence | PROG ARTIF INTELL | 2192-6352 | 2192-6360 | ESCI | 3.1 | Q3 | 46.0 | 114/210 |
+| PROGRESS IN BIOCHEMISTRY AND BIOPHYSICS | PROG BIOCHEM BIOPHYS | 1000-3282 | 1000-3282 | SCIE | 0.3 | Q4 | 0.6 | 81/81 |
+| Progress in Biomaterials | PROG BIOMATER | 2194-0509 | 2194-0517 | SCIE | 1.2 | Q4 | 10.4 | 117/130 |
+| Progress in Biomedical Engineering | PROG BIOMED ENG | N/A | 2516-1091 | ESCI | 8.5 | Q1 | 87.3 | 17/130 |
+| PROGRESS IN BIOPHYSICS &amp; MOLECULAR BIOLOGY | PROG BIOPHYS MOL BIO | 0079-6107 | 1873-1732 | SCIE | 4.5 | Q1 | 84.6 | 13/81 |
+| PROGRESS IN CARDIOVASCULAR DISEASES | PROG CARDIOVASC DIS | 0033-0620 | 1873-1740 | SCIE | 10.6 | Q1 | 93.9 | 15/237 |
+| PROGRESS IN CHEMISTRY | PROG CHEM | 1005-281X | 1005-281X | SCIE | 1.5 | Q3 | 28.6 | 179/250 |
+| Progress in Community Health Partnerships-Research Education and Action | PROG COMM HLTH PARTN | 1557-0541 | 1557-055X | SSCI | 0.9 | Q4 | 12.1 | 390/443 |
+| PROGRESS IN COMPUTATIONAL FLUID DYNAMICS | PROG COMPUT FLUID DY | 1468-4349 | 1741-5233 | SCIE | 0.7 | Q4 | 10.2 | 155/172 |
+| PROGRESS IN CRYSTAL GROWTH AND CHARACTERIZATION OF MATERIALS | PROG CRYST GROWTH CH | 0960-8974 | 1878-4208 | SCIE | 5.6 | Q1 | 95.2 | 2/31 |
+| Progress in Development Studies | PROG DEV STUD | 1464-9934 | 1477-027X | SSCI | 1.5 | Q3 | 31.1 | 46/66 |
+| Progress in Disaster Science | PROG DISASTER SCI | 2590-0617 | 2590-0617 | ESCI | 4.0 | Q1 | 82.3 | 79/443 |
+| Progress in Earth and Planetary Science | PROG EARTH PLANET SC | 2197-4284 | 2197-4284 | SCIE | 3.6 | Q2 | 70.1 | 78/259 |
+| Progress in Electromagnetics Research Letters | PROG ELECTROM RES LE | 1937-6480 | 1937-6480 | ESCI | 0.6 | Q4 | 5.3 | 350/369 |
+| Progress in Electromagnetics Research M | PROG ELECTROMA RES M | N/A | 1937-8726 | ESCI | 1.1 | Q4 | 14.8 | 315/369 |
+| Progress in Electromagnetics Research-PIER | PROG ELECTROMAGN RES | 1070-4698 | 1559-8985 | SCIE | 6.7 | Q1 | 87.1 | 48/369 |
+| Progress in Energy | PROG ENERGY | N/A | 2516-1083 | ESCI | 7.2 | Q2 | 69.9 | 58/191 |
+| PROGRESS IN ENERGY AND COMBUSTION SCIENCE | PROG ENERG COMBUST | 0360-1285 | 1873-216X | SCIE | 41.3 | Q1 | 99.7 | 1/183 |
+| PROGRESS IN HUMAN GEOGRAPHY | PROG HUM GEOG | 0309-1325 | 1477-0288 | SSCI | 7.0 | Q1 | 96.3 | 7/174 |
+| PROGRESS IN LIPID RESEARCH | PROG LIPID RES | 0163-7827 | 1873-2194 | SCIE | 18.1 | Q1 | 99.6 | 1/114 |
+| PROGRESS IN MATERIALS SCIENCE | PROG MATER SCI | 0079-6425 | 1873-2208 | SCIE | 42.9 | Q1 | 99.3 | 4/472 |
+| Progress in Natural Science-Materials International | PROG NAT SCI-MATER | 1002-0071 | 1745-5391 | SCIE | 7.4 | Q1 | 76.4 | 112/472 |
+| PROGRESS IN NEURO-PSYCHOPHARMACOLOGY &amp; BIOLOGICAL PSYCHIATRY | PROG NEURO-PSYCHOPH | 0278-5846 | 1878-4216 | SCIE | 4.2 | Q1 | 79.6 | 61/296 |
+| PROGRESS IN NEUROBIOLOGY | PROG NEUROBIOL | 0301-0082 | 1873-5118 | SCIE | 4.6 | Q1 | 75.6 | 81/330 |
+| Progress in Neurology and Psychiatry | PROG NEUROL PSYCHIAT | 1367-7543 | 1931-227X | ESCI | 0.3 | Q4 | 1.7 | 325/330 |
+| Progress in Nuclear Energy | PROG NUCL ENERG | 0149-1970 | 1878-4224 | SCIE | 3.2 | Q1 | 89.3 | 5/42 |
+| PROGRESS IN NUCLEAR MAGNETIC RESONANCE SPECTROSCOPY | PROG NUCL MAG RES SP | 0079-6565 | 1873-3301 | SCIE | 9.6 | Q1 | 98.8 | 1/43 |
+| PROGRESS IN OCEANOGRAPHY | PROG OCEANOGR | 0079-6611 | 1873-4472 | SCIE | 3.9 | Q1 | 88.8 | 8/67 |
+| PROGRESS IN ORGANIC COATINGS | PROG ORG COAT | 0300-9440 | 1873-331X | SCIE | 7.9 | Q1 | 94.0 | 2/25 |
+| Progress in Orthodontics | PROG ORTHOD | 2196-1042 | 2196-1042 | SCIE | 6.3 | Q1 | 96.1 | 7/165 |
+| PROGRESS IN PALLIATIVE CARE | PROG PALLIAT CARE | 0969-9260 | 1743-291X | ESCI | 0.7 | Q4 | 7.1 | 412/443 |
+| PROGRESS IN PARTICLE AND NUCLEAR PHYSICS | PROG PART NUCL PHYS | 0146-6410 | 1873-2224 | SCIE | 15.9 | Q1 | 97.7 | 1/22 |
+| PROGRESS IN PEDIATRIC CARDIOLOGY | PROG PEDIATR CARDIOL | 1058-9813 | 1558-1519 | ESCI | 0.4 | Q4 | 15.5 | 161/190 |
+| PROGRESS IN PHOTOVOLTAICS | PROG PHOTOVOLTAICS | 1062-7995 | 1099-159X | SCIE | 10.2 | Q1 | 89.8 | 20/191 |
+| Progress in Physical Geography-Earth and Environment | PROG PHYS GEOG | 0309-1333 | 1477-0296 | SCIE | 3.5 | Q2 | 72.5 | 20/71 |
+| PROGRESS IN PLANNING | PROG PLANN | 0305-9006 | 1873-4510 | SSCI | 8.3 | Q1 | 89.9 | 21/202 |
+| PROGRESS IN POLYMER SCIENCE | PROG POLYM SCI | 0079-6700 | 1873-1619 | SCIE | 32.8 | Q1 | 99.5 | 1/96 |
+| PROGRESS IN QUANTUM ELECTRONICS | PROG QUANT ELECTRON | 0079-6727 | 1873-1627 | SCIE | 10.8 | Q1 | 96.6 | 13/369 |
+| PROGRESS IN REACTION KINETICS AND MECHANISM | PROG REACT KINET MEC | 1468-6783 | 1471-406X | SCIE | 13.8 | Q1 | 89.8 | 20/191 |
+| Progress in Rehabilitation Medicine | PROG REHABIL MED | N/A | 2432-1354 | ESCI | 1.3 | Q3 | 31.1 | 121/175 |
+| PROGRESS IN RETINAL AND EYE RESEARCH | PROG RETIN EYE RES | 1350-9462 | 1873-1635 | SCIE | 16.2 | Q1 | 99.5 | 1/98 |
+| Progress in Rubber Plastics and Recycling Technology | PROG RUBBER PLAST RE | 1477-7606 | 1478-2413 | SCIE | 2.1 | Q3 | 28.6 | 69/96 |
+| PROGRESS IN SOLID STATE CHEMISTRY | PROG SOLID STATE CH | 0079-6786 | 1873-1643 | SCIE | 9.7 | Q1 | 92.2 | 4/45 |
+| Progress in Superconductivity and Cryogenics | PROG SUPERCOND CRYOG | 1229-3008 | 2287-6251 | ESCI | 0.2 | Q4 | 0.8 | 190/191 |
+| PROGRESS IN SURFACE SCIENCE | PROG SURF SCI | 0079-6816 | 1878-4240 | SCIE | 6.5 | Q1 | 78.4 | 18/81 |
+| Progress in Transplantation | PROG TRANSPLANT | 1526-9248 | 2164-6708 | SCIE | 1.1 | Q3 | 29.4 | 227/321 |
+| Progress of Theoretical and Experimental Physics | PROG THEOR EXP PHYS | 2050-3911 | 2050-3911 | SCIE | 2.4 | Q2 | 61.2 | 44/112 |
+| Progress on Chemistry and Application of Chitin and its Derivatives | PROG CHEM APPL CHITI | 1896-5644 | 1896-5644 | ESCI | 0.8 | Q4 | 2.6 | 57/58 |
+| Project Leadership and Society | PROJ LEADERSH SOC | N/A | 2666-7215 | ESCI | 4.2 | Q1 | 83.3 | 41/243 |
+| Project Management Journal | PROJ MANAG J | 8756-9728 | 1938-9507 | SSCI | 4.9 | Q2 | 74.1 | 111/426 |
+| Prolegomena | PROLEGOMENA | 1333-4395 | N/A | AHCI | &lt;0.1 | N/A | N/A | N/A |
+| Prolegomenos-Derechos y Valores | PROLEGOMENOS | 0121-182X | 1909-7727 | ESCI | 0.1 | Q4 | 13.9 | 382/443 |
+| Promet-Traffic &amp; Transportation | PROMET-ZAGREB | 0353-5320 | 1848-4069 | SCIE | 1.4 | Q4 | 21.9 | 63/80 |
+| Prometeica-Revista de Filosofia y Ciencias | PROMETEICA | 1852-9488 | 1852-9488 | ESCI | 0.2 | N/A | N/A | N/A |
+| PROOFTEXTS-A JOURNAL OF JEWISH LITERARY HISTORY | PROOFTEXTS | 0272-9601 | 1086-3311 | AHCI | 0.1 | N/A | N/A | N/A |
+| Propagation of Ornamental Plants | PROPAG ORNAM PLANTS | 1311-9109 | N/A | SCIE | 0.3 | Q4 | 5.6 | 43/45 |
+| PROPELLANTS EXPLOSIVES PYROTECHNICS | PROPELL EXPLOS PYROT | 0721-3115 | 1521-4087 | SCIE | 2.2 | Q3 | 42.2 | 45/77 |
+| Property Management | PROP MANAG | 0263-7472 | 1758-731X | ESCI | 1.6 | Q3 | 28.1 | 307/426 |
+| Propulsion and Power Research | PROPULS POWER RES | 2212-540X | 2212-540X | SCIE | 6.7 | Q1 | 92.1 | 15/184 |
+| Prose Studies-History Theory Criticism | PROSE STUD | 0144-0357 | 1743-9426 | ESCI | 0.1 | N/A | N/A | N/A |
+| PROSPECTIVA | PROSPECTIVA | 0122-1213 | 2389-993X | ESCI | 0.5 | Q4 | 11.6 | 88/99 |
+| Prospects in Pharmaceutical Sciences | PROSPECT PHARM SCI | N/A | 2957-0468 | ESCI | 2.3 | Q3 | 36.7 | 226/356 |
+| PROSTAGLANDINS &amp; OTHER LIPID MEDIATORS | PROSTAG OTH LIPID M | 1098-8823 | 2212-196X | SCIE | 2.6 | Q3 | 31.9 | 224/328 |
+| PROSTAGLANDINS LEUKOTRIENES AND ESSENTIAL FATTY ACIDS | PROSTAG LEUKOTR ESS | 0952-3278 | 1532-2823 | SCIE | 2.4 | Q3 | 32.1 | 135/198 |
+| PROSTATE | PROSTATE | 0270-4137 | 1097-0045 | SCIE | 2.7 | Q2 | 63.1 | 50/134 |
+| Prostate Cancer | PROSTATE CANCER-US | 2090-3111 | 2090-312X | ESCI | 1.8 | Q4 | 20.9 | 264/333 |
+| PROSTATE CANCER AND PROSTATIC DISEASES | PROSTATE CANCER P D | 1365-7852 | 1476-5608 | SCIE | 6.9 | Q1 | 90.7 | 13/134 |
+| Prostate International | PROSTATE INT | 2287-8882 | 2287-903X | SCIE | 4.0 | Q1 | 83.2 | 23/134 |
+| Prosthesis | PROSTHESIS | N/A | 2673-1592 | ESCI | 2.9 | Q3 | 28.4 | 42/58 |
+| PROSTHETICS AND ORTHOTICS INTERNATIONAL | PROSTHET ORTHOT INT | 0309-3646 | 1746-1553 | SCIE | 1.4 | Q3 | 36.9 | 111/175 |
+| Prostor | PROSTOR | 1330-0652 | 1333-9117 | AHCI | 0.2 | N/A | N/A | N/A |
+| Protection and Control of Modern Power Systems | PROT CONTR MOD POW | 2367-2617 | 2367-0983 | SCIE | 13.8 | Q1 | 97.7 | 9/369 |
+| Protection of Metals and Physical Chemistry of Surfaces | PROT MET PHYS CHEM+ | 2070-2051 | 2070-206X | SCIE | 1.1 | Q4 | 23.2 | 75/97 |
+| Protein &amp; Cell | PROTEIN CELL | 1674-800X | 1674-8018 | SCIE | 18.2 | Q1 | 93.5 | 14/207 |
+| PROTEIN AND PEPTIDE LETTERS | PROTEIN PEPTIDE LETT | 0929-8665 | 1875-5305 | SCIE | 2.5 | Q3 | 28.2 | 236/328 |
+| PROTEIN ENGINEERING DESIGN &amp; SELECTION | PROTEIN ENG DES SEL | 1741-0126 | 1741-0134 | SCIE | 3.5 | Q2 | 51.4 | 88/180 |
+| PROTEIN EXPRESSION AND PURIFICATION | PROTEIN EXPRES PURIF | 1046-5928 | 1096-0279 | SCIE | 1.8 | Q4 | 21.8 | 67/85 |
+| PROTEIN JOURNAL | PROTEIN J | 1572-3887 | 1875-8355 | SCIE | 1.9 | Q4 | 16.3 | 275/328 |
+| PROTEIN SCIENCE | PROTEIN SCI | 0961-8368 | 1469-896X | SCIE | 5.6 | Q1 | 78.2 | 72/328 |
+| PROTEINS-STRUCTURE FUNCTION AND BIOINFORMATICS | PROTEINS | 0887-3585 | 1097-0134 | SCIE | 3.3 | Q2 | 67.3 | 27/81 |
+| Proteomes | PROTEOMES | N/A | 2227-7382 | ESCI | 4.3 | Q2 | 63.9 | 119/328 |
+| PROTEOMICS | PROTEOMICS | 1615-9853 | 1615-9861 | SCIE | 4.1 | Q2 | 74.7 | 22/85 |
+| Proteomics Clinical Applications | PROTEOM CLIN APPL | 1862-8346 | 1862-8354 | SCIE | 2.9 | Q2 | 54.7 | 39/85 |
+| PROTIST | PROTIST | 1434-4610 | 1618-0941 | SCIE | 1.9 | Q4 | 17.1 | 139/167 |
+| PROTOPLASMA | PROTOPLASMA | 0033-183X | 1615-6102 | SCIE | 2.7 | Q2 | 61.2 | 111/285 |
+| Proyecto Progreso Arquitectura | PROY PROGRESO ARQUIT | 2171-6897 | 2173-1616 | AHCI | 0.1 | N/A | N/A | N/A |
+| PRX Quantum | PRX QUANTUM | N/A | 2691-3399 | SCIE | 12.3 | Q1 | 98.2 | 1/28 |
+| Przeglad Dermatologiczny | PRZ DERMATOL | 0033-2526 | 2084-9893 | ESCI | 1.4 | Q3 | 30.8 | 69/99 |
+| Przeglad Nauk Historycznych-Review of Historical Sciences | PRZEGL NAUK HIST | 1644-857X | 2450-7660 | ESCI | 0.2 | Q3 | 47.1 | 293/553 |
+| Przeglad Sejmowy | PRZEGL SEJMOWY | 1230-5502 | 1230-5502 | ESCI | 0.1 | Q4 | 13.9 | 382/443 |
+| Przeglad Socjologii Jakosciowej | PRZEGL SOC JAKOSC | N/A | 1733-8069 | ESCI | 0.4 | Q4 | 24.5 | 208/275 |
+| PRZEMYSL CHEMICZNY | PRZEM CHEM | 0033-2496 | 0033-2496 | SCIE | 0.2 | Q4 | 1.9 | 180/183 |
+| PS-POLITICAL SCIENCE &amp; POLITICS | PS-POLIT SCI POLIT | 1049-0965 | 1537-5935 | SSCI | 2.9 | Q1 | 79.4 | 69/332 |
+| Psi Chi Journal of Psychological Research | PSI CHI J PSYCHOL R | 2164-8204 | 2325-7342 | ESCI | 0.8 | Q4 | 24.1 | 169/222 |
+| Psicodebate-Psicologia Cultura y Sociedad | PSICODEBATE-PSICOL C | 1515-2251 | 2451-6600 | ESCI | 0.3 | Q4 | 7.9 | 205/222 |
+| Psicologia Clinica dello Sviluppo | PSICOL CLIN SVILUPP | 1824-078X | 1824-078X | ESCI | 0.6 | Q4 | 4.7 | 91/95 |
+| Psicologia Conocimiento y Sociedad | PSICOL CONOC SOC | 1688-7026 | 1688-7026 | ESCI | 0.2 | Q4 | 4.7 | 212/222 |
+| Psicologia Educativa | PSICOL EDUC | 1135-755X | 2174-0526 | SSCI | 2.1 | Q2 | 69.1 | 235/760 |
+| Psicologia Sociale | PSICOLOG SOC | 1827-2517 | 2612-2006 | ESCI | 0.5 | Q4 | 3.2 | 75/77 |
+| Psicologia-Reflexao e Critica | PSICOL-REFLEX CRIT | 0102-7972 | 1678-7153 | SSCI | 2.5 | Q2 | 72.3 | 62/222 |
+| Psicologica | PSICOLOGICA | 0211-2159 | 1576-8597 | SSCI | 1.0 | Q4 | 4.3 | 100/104 |
+| PSICOTHEMA | PSICOTHEMA | 0214-9915 | 1886-144X | SSCI | 4.1 | Q1 | 87.2 | 29/222 |
+| Psihologija | PSIHOLOGIJA | 0048-5705 | N/A | SSCI | 1.6 | Q3 | 47.5 | 117/222 |
+| Psihologijske teme | PSIHOLOGIJSKE TEME | 1332-0742 | 1849-0395 | ESCI | 0.6 | Q4 | 20.0 | 178/222 |
+| Psikhologicheskaya Nauka i Obrazovanie-Psychological Science and Education | PSIKHOL NAUK OBRAZOV | 1814-2052 | 2311-7273 | ESCI | 0.5 | Q4 | 21.0 | 601/760 |
+| PSIKHOLOGICHESKII ZHURNAL | PSIKHOL ZH | 0205-9592 | N/A | SSCI | 0.7 | Q4 | 22.7 | 172/222 |
+| PSL Quarterly Review | PSL Q REV | 2037-3635 | 2037-3643 | ESCI | 0.6 | Q4 | 20.5 | 498/626 |
+| Psoriasis-Targets and Therapy | PSORIASIS-TARGETS TH | N/A | 2230-326X | ESCI | 3.4 | Q2 | 75.3 | 25/99 |
+| PsyArt Journal-Online Journal for the Psychological Study of the Arts | PSYART J | N/A | 1088-5870 | ESCI | &lt;0.1 | Q4 | 1.6 | 219/222 |
+| PsyCh Journal | PSYCH J | 2046-0252 | 2046-0260 | SSCI | 1.5 | Q3 | 44.4 | 124/222 |
+| Psyche-A Journal of Entomology | PSYCHE-J ENTOMOL | 0033-2615 | 1687-7438 | ESCI | 1.4 | Q2 | 50.5 | 55/110 |
+| PSYCHE-ZEITSCHRIFT FUR PSYCHOANALYSE UND IHRE ANWENDUNGEN | PSYCHE-Z PSYCHOANAL | 0033-2623 | N/A | SSCI | 0.3 | Q3 | 35.4 | 16/24 |
+| Psychedelic Medicine | PSYCHEDELIC MED | 2831-4425 | 2831-4433 | ESCI | 5.0 | Q1 | 86.2 | 41/293 |
+| Psychiatria i Psychologia Kliniczna-JOURNAL OF PSYCHIATRY AND CLINICAL PSYCHOLOGY | PSYCHIATR PSYCHOL KL | 1644-6313 | 1644-6313 | ESCI | 0.4 | Q4 | 5.6 | 277/293 |
+| Psychiatria Polska | PSYCHIATR POL | 0033-2674 | N/A | SCIE | 1.5 | Q3 | 25.4 | 219/293 |
+| PSYCHIATRIC ANNALS | PSYCHIAT ANN | 0048-5713 | 1938-2456 | SSCI | 0.8 | Q4 | 13.5 | 254/293 |
+| PSYCHIATRIC CLINICS OF NORTH AMERICA | PSYCHIAT CLIN N AM | 0193-953X | 1558-3147 | SSCI | 3.8 | Q2 | 74.6 | 75/293 |
+| PSYCHIATRIC GENETICS | PSYCHIAT GENET | 0955-8829 | 1473-5873 | SCIE | 1.4 | Q4 | 18.0 | 158/192 |
+| PSYCHIATRIC QUARTERLY | PSYCHIAT QUART | 0033-2720 | 1573-6709 | SSCI | 2.6 | Q2 | 52.7 | 139/293 |
+| PSYCHIATRIC REHABILITATION JOURNAL | PSYCHIATR REHABIL J | 1095-158X | 1559-3126 | SSCI | 1.9 | Q2 | 56.9 | 76/175 |
+| PSYCHIATRIC SERVICES | PSYCHIAT SERV | 1075-2730 | 1557-9700 | SSCI; SCIE; SCIE, SSCI | 3.3 | Q1 | 78.0 | 28/125 |
+| PSYCHIATRIE DE L ENFANT | PSYCHIAT ENFANT | 0079-726X | 2102-5320 | SCIE, SSCI | &lt;0.1 | Q4 | 0.2 | 293/293 |
+| PSYCHIATRISCHE PRAXIS | PSYCHIAT PRAX | 0303-4259 | 1439-0876 | SSCI | 0.9 | Q4 | 14.2 | 252/293 |
+| Psychiatry and Behavioral Sciences | PSYCHIAT BEHAV SCI | N/A | 2636-834X | ESCI | 0.6 | Q4 | 10.1 | 264/293 |
+| PSYCHIATRY AND CLINICAL NEUROSCIENCES | PSYCHIAT CLIN NEUROS | 1323-1316 | 1440-1819 | SCIE | 5.9 | Q1 | 90.7 | 28/296 |
+| Psychiatry and Clinical Neurosciences Reports | PSYCH CLIN NEURO REP | 2769-2558 | 2769-2558 | ESCI | 1.3 | Q4 | 20.6 | 233/293 |
+| Psychiatry and Clinical Psychopharmacology | PSYCHIAT CLIN PSYCH | 2475-0573 | 2475-0581 | SCIE | 1.6 | Q3 | 27.5 | 213/293 |
+| Psychiatry International | PSYCHIAT INT | N/A | 2673-5318 | ESCI | 1.8 | Q3 | 31.9 | 200/293 |
+| Psychiatry Investigation | PSYCHIAT INVEST | N/A | 1976-3026 | SCIE, SSCI | 2.0 | Q3 | 38.4 | 181/293 |
+| Psychiatry Psychology and Law | PSYCHIAT PSYCHOL LAW | 1321-8719 | 1934-1687 | SSCI | 1.6 | Q1 | 80.9 | 85/443 |
+| PSYCHIATRY RESEARCH | PSYCHIAT RES | 0165-1781 | 1872-7123 | SCIE, SSCI | 5.1 | Q1 | 87.2 | 38/293 |
+| Psychiatry Research Communications | PSYCHIAT RES COMMUN | N/A | 2772-5987 | ESCI | 1.5 | Q3 | 25.4 | 219/293 |
+| PSYCHIATRY RESEARCH-NEUROIMAGING | PSYCHIAT RES-NEUROIM | 0925-4927 | 1872-7506 | SCIE | 2.4 | Q3 | 48.6 | 151/293 |
+| PSYCHIATRY-INTERPERSONAL AND BIOLOGICAL PROCESSES | PSYCHIATRY | 0033-2747 | 1943-281X | SCIE, SSCI | 1.9 | Q3 | 36.3 | 187/293 |
+| Psycho-Oncologie | PSYCHO-ONCOLOGIE | 1778-3798 | 1778-381X | SCIE | 0.5 | Q4 | 10.2 | 84/93 |
+| PSYCHO-ONCOLOGY | PSYCHO-ONCOLOGY | 1057-9249 | 1099-1611 | SCIE; SSCI | 3.9 | Q1 | 90.6 | 5/48 |
+| Psychoanalysis and History | PSYCHOANAL HIST | 1460-8235 | 1755-201X | AHCI, SSCI; SSCI | 0.3 | Q2 | 59.8 | 223/553 |
+| Psychoanalysis Culture &amp; Society | PSYCHOANAL CULT SOC | 1088-0763 | 1543-3390 | ESCI | 0.7 | Q3 | 38.4 | 170/275 |
+| Psychoanalysis Self and Context | PSYCHOANAL SELF CONT | 2472-0038 | 2472-0046 | ESCI | 1.0 | Q2 | 72.9 | 7/24 |
+| PSYCHOANALYTIC DIALOGUES | PSYCHOANAL DIALOGUES | 1048-1885 | 1940-9222 | SSCI | 1.1 | Q1 | 81.3 | 5/24 |
+| PSYCHOANALYTIC INQUIRY | PSYCHOANAL INQ | 0735-1690 | 1940-9133 | SSCI | 0.7 | Q2 | 60.4 | 10/24 |
+| PSYCHOANALYTIC PSYCHOLOGY | PSYCHOANAL PSYCHOL | 0736-9735 | 1939-1331 | SSCI | 1.3 | Q1 | 89.6 | 3/24 |
+| Psychoanalytic Psychotherapy | PSYCHOANAL PSYCHOTHE | 0266-8734 | 1474-9734 | ESCI | 2.1 | Q1 | 97.9 | 1/24 |
+| PSYCHOANALYTIC QUARTERLY | PSYCHOANAL QUART | 0033-2828 | 2167-4086 | SSCI | 1.1 | Q1 | 81.3 | 5/24 |
+| Psychoanalytic Social Work | PSYCHOANAL SOC WORK | 1522-8878 | 1522-9033 | ESCI | 0.2 | Q4 | 3.5 | 96/99 |
+| Psychoanalytic Study of the Child | PSYCHOANAL STUD CHIL | 0079-7308 | 2474-3356 | SSCI | 1.5 | Q1 | 93.8 | 2/24 |
+| Psychodynamic Practice | PSYCHODYN PRACT | 1475-3634 | 1475-3626 | ESCI | 0.3 | Q3 | 35.4 | 16/24 |
+| Psychogeriatrics | PSYCHOGERIATRICS | 1346-3500 | 1479-8301 | SCIE | 2.1 | Q3 | 42.2 | 170/293 |
+| Psycholinguistics | PSYCHOLINGUISTICS | 2309-1797 | 2415-3397 | ESCI | 0.6 | Q3 | 29.6 | 220/312 |
+| PSYCHOLOGIA | PSYCHOLOGIA | 0033-2852 | 1347-5916 | SSCI | 0.5 | Q4 | 16.0 | 187/222 |
+| Psychologica | PSYCHOLOGICA-COIMBRA | 0871-4657 | 1647-8606 | ESCI | 0.4 | Q4 | 11.0 | 198/222 |
+| PSYCHOLOGICA BELGICA | PSYCHOL BELG | 0033-2879 | 2054-670X | SSCI | 1.8 | Q2 | 54.7 | 101/222 |
+| PSYCHOLOGICAL ASSESSMENT | PSYCHOL ASSESSMENT | 1040-3590 | 1939-134X | SSCI | 3.1 | Q1 | 76.9 | 43/184 |
+| PSYCHOLOGICAL BULLETIN | PSYCHOL BULL | 0033-2909 | 1939-1455 | SCIE; SSCI | 19.9 | Q1 | 98.9 | 3/222 |
+| Psychological Injury &amp; Law | PSYCHOL INJ LAW | 1938-971X | 1938-9728 | ESCI | 3.1 | Q1 | 76.9 | 43/184 |
+| PSYCHOLOGICAL INQUIRY | PSYCHOL INQ | 1047-840X | 1532-7965 | SSCI | 4.3 | Q1 | 87.6 | 28/222 |
+| PSYCHOLOGICAL MEDICINE | PSYCHOL MED | 0033-2917 | 1469-8978 | SCIE, SSCI; SCIE; SSCI | 5.2 | Q1 | 93.8 | 12/184 |
+| PSYCHOLOGICAL METHODS | PSYCHOL METHODS | 1082-989X | 1939-1463 | SSCI | 7.5 | Q1 | 96.6 | 8/222 |
+| Psychological Perspectives-A Quarterly Journal of Jungian Thought | PSYCHOL PERSPECT | 0033-2925 | 1556-3030 | ESCI | 0.1 | Q4 | 14.6 | 21/24 |
+| PSYCHOLOGICAL RECORD | PSYCHOL REC | 0033-2933 | 2163-3452 | SSCI | 1.1 | Q3 | 32.7 | 150/222 |
+| PSYCHOLOGICAL REPORTS | PSYCHOL REP | 0033-2941 | 1558-691X | SSCI | 1.9 | Q2 | 57.0 | 96/222 |
+| PSYCHOLOGICAL RESEARCH-PSYCHOLOGISCHE FORSCHUNG | PSYCHOL RES-PSYCH FO | 0340-0727 | 1430-2772 | SSCI | 2.1 | Q3 | 48.6 | 54/104 |
+| PSYCHOLOGICAL REVIEW | PSYCHOL REV | 0033-295X | 1939-1471 | SCIE; SSCI | 5.7 | Q1 | 92.6 | 17/222 |
+| PSYCHOLOGICAL SCIENCE | PSYCHOL SCI | 0956-7976 | 1467-9280 | SSCI | 5.4 | Q1 | 91.2 | 20/222 |
+| Psychological Science in the Public Interest | PSYCHOL SCI PUBL INT | 1529-1006 | 2160-0031 | SSCI | 17.6 | Q1 | 98.4 | 4/222 |
+| Psychological Services | PSYCHOL SERV | 1541-1559 | 1939-148X | SSCI | 1.8 | Q3 | 44.8 | 102/184 |
+| PSYCHOLOGICAL STUDIES | PSYCHOL STUD | 0033-2968 | 0974-9861 | ESCI | 1.1 | Q3 | 32.7 | 150/222 |
+| Psychological Trauma-Theory Research Practice and Policy | PSYCHOL TRAUMA-US | 1942-9681 | 1942-969X | SSCI | 2.8 | Q2 | 70.9 | 54/184 |
+| Psychologie du Travail et des Organisations | PSYCHOL TRAV ORGAN | 1420-2530 | 1420-2530 | ESCI | 0.7 | Q4 | 10.9 | 103/115 |
+| Psychologie Francaise | PSYCHOL FR | 0033-2984 | 0033-2984 | SSCI | 0.7 | Q4 | 22.7 | 172/222 |
+| PSYCHOLOGIE IN ERZIEHUNG UND UNTERRICHT | PSYCHOL ERZ UNTERR | 0342-183X | 0342-183X | SSCI | 0.8 | Q4 | 7.5 | 68/73 |
+| PSYCHOLOGISCHE RUNDSCHAU | PSYCHOL RUNDSCH | 0033-3042 | 2190-6238 | SSCI | 1.3 | Q3 | 39.0 | 136/222 |
+| PSYCHOLOGIST | PSYCHOLOGIST | 0952-8229 | 0952-8229 | SSCI | 0.2 | Q4 | 4.7 | 212/222 |
+| PSYCHOLOGY &amp; HEALTH | PSYCHOL HEALTH | 0887-0446 | 1476-8321 | SSCI | 2.0 | Q2 | 59.7 | 90/222 |
+| PSYCHOLOGY &amp; MARKETING | PSYCHOL MARKET | 0742-6046 | 1520-6793 | SSCI | 8.2 | Q1 | 93.5 | 8/115 |
+| Psychology &amp; Sexuality | PSYCHOL SEX | 1941-9899 | 1941-9902 | SSCI | 1.6 | Q3 | 47.5 | 117/222 |
+| PSYCHOLOGY AND AGING | PSYCHOL AGING | 0882-7974 | 1939-1498 | SSCI | 3.6 | Q1 | 81.6 | 18/95 |
+| Psychology and Developing Societies | PSYCHOL DEV SOC | 0971-3336 | 0973-0761 | ESCI | 1.3 | Q3 | 39.0 | 136/222 |
+| Psychology and Law | PSYCHOL LAW | 2222-5196 | 2222-5196 | ESCI | 0.5 | Q4 | 16.0 | 187/222 |
+| PSYCHOLOGY AND PSYCHOTHERAPY-THEORY RESEARCH AND PRACTICE | PSYCHOL PSYCHOTHER-T | 1476-0835 | 2044-8341 | SCIE, SSCI; SCIE; SSCI | 3.4 | Q1 | 81.8 | 34/184 |
+| PSYCHOLOGY CRIME &amp; LAW | PSYCHOL CRIME LAW | 1068-316X | 1477-2744 | SSCI | 2.0 | Q1 | 87.5 | 56/443 |
+| Psychology Health &amp; Medicine | PSYCHOL HEALTH MED | 1354-8506 | 1465-3966 | SCIE, SSCI | 2.2 | Q2 | 50.9 | 218/443 |
+| Psychology in Russia-State of the Art | PSYCHOL RUSS | 2074-6857 | 2307-2202 | ESCI | 1.7 | Q2 | 51.1 | 109/222 |
+| PSYCHOLOGY IN THE SCHOOLS | PSYCHOL SCHOOLS | 0033-3085 | 1520-6807 | SSCI | 2.2 | Q2 | 58.2 | 31/73 |
+| Psychology Learning and Teaching-PLAT | PSYCHOL LEARN TEACH- | 1475-7257 | 2057-3022 | ESCI | 0.9 | Q3 | 27.7 | 161/222 |
+| PSYCHOLOGY OF ADDICTIVE BEHAVIORS | PSYCHOL ADDICT BEHAV | 0893-164X | 1939-1501 | SSCI | 2.8 | Q1 | 75.9 | 54/222 |
+| Psychology of Aesthetics Creativity and the Arts | PSYCHOL AESTHET CREA | 1931-3896 | 1931-390X | AHCI; SSCI | 3.0 | Q2 | 72.6 | 29/104 |
+| Psychology of Consciousness-Theory Research and Practice | PSYCHOL CONSCIOUS | 2326-5523 | 2326-5531 | ESCI | 1.5 | Q4 | 21.6 | 82/104 |
+| Psychology of Leaders and Leadership | PSYCHOL LEAD LEADERS | 2769-6863 | 2769-6898 | ESCI | 1.2 | Q4 | 23.0 | 89/115 |
+| Psychology of Men &amp; Masculinities | PSYCHOL MEN MASCULIN | 1524-9220 | 1939-151X | SSCI | 2.1 | Q3 | 46.1 | 42/77 |
+| Psychology of Music | PSYCHOL MUSIC | 0305-7356 | 1741-3087 | AHCI; SSCI | 1.5 | Q3 | 32.6 | 78/115 |
+| Psychology of Popular Media | PSYCHOL POP MEDIA | 2689-6567 | 2689-6575 | SSCI | 2.2 | Q2 | 69.8 | 69/227 |
+| Psychology of Religion and Spirituality | PSYCHOL RELIG SPIRIT | 1941-1022 | 1943-1562 | SSCI; AHCI | 1.8 | Q2 | 54.7 | 101/222 |
+| Psychology of Sexual Orientation and Gender Diversity | PSYCHOL SEX ORIENTAT | 2329-0382 | 2329-0390 | SCIE; SSCI | 3.4 | Q1 | 80.0 | 45/222 |
+| PSYCHOLOGY OF SPORT AND EXERCISE | PSYCHOL SPORT EXERC | 1469-0292 | 1878-5476 | SSCI; SCIE | 3.9 | Q1 | 86.6 | 13/93 |
+| Psychology of Violence | PSYCHOL VIOLENCE | 2152-0828 | 2152-081X | SSCI | 1.9 | Q2 | 69.5 | 35/113 |
+| PSYCHOLOGY OF WOMEN QUARTERLY | PSYCHOL WOMEN QUART | 0361-6843 | 1471-6402 | SSCI | 3.4 | Q1 | 95.1 | 4/71 |
+| PSYCHOLOGY PUBLIC POLICY AND LAW | PSYCHOL PUBLIC POL L | 1076-8971 | 1939-1528 | SSCI | 1.5 | Q1 | 79.3 | 92/443 |
+| Psychology Research and Behavior Management | PSYCHOL RES BEHAV MA | 1179-1578 | 1179-1578 | SSCI | 4.5 | Q1 | 90.5 | 18/184 |
+| Psychology Society &amp; Education | PSYCHOL SOC EDUC | 2171-2085 | 1989-709X | ESCI | 1.3 | Q3 | 39.0 | 136/222 |
+| Psychology-Journal of the Higher School of Economics | PSYCHOL-J HIGH SCH E | 1813-8918 | 1813-8918 | ESCI | 0.6 | Q4 | 20.0 | 178/222 |
+| PSYCHOMETRIKA | PSYCHOMETRIKA | 0033-3123 | 1860-0980 | SCIE; SSCI | 2.9 | Q1 | 77.0 | 32/137 |
+| PSYCHONEUROENDOCRINOLOGY | PSYCHONEUROENDOCRINO | 0306-4530 | 1873-3360 | SCIE | 3.4 | Q2 | 68.8 | 92/293 |
+| PSYCHONOMIC BULLETIN &amp; REVIEW | PSYCHON B REV | 1069-9384 | 1531-5320 | SSCI | 3.1 | Q1 | 80.8 | 3/13 |
+| PSYCHOPATHOLOGY | PSYCHOPATHOLOGY | 0254-4962 | 1423-033X | SCIE, SSCI | 3.1 | Q2 | 63.3 | 108/293 |
+| PSYCHOPHARMACOLOGY | PSYCHOPHARMACOLOGY | 0033-3158 | 1432-2072 | SCIE | 3.3 | Q2 | 67.1 | 97/293 |
+| PSYCHOPHYSIOLOGY | PSYCHOPHYSIOLOGY | 0048-5772 | 1469-8986 | SCIE; SSCI | 3.2 | Q1 | 78.4 | 23/104 |
+| Psychoradiology | PSYCHORADIOLOGY | N/A | 2634-4416 | ESCI | 7.4 | Q1 | 97.2 | 1/18 |
+| Psychosis-Psychological Social and Integrative Approaches | PSYCHOSIS | 1752-2439 | 1752-2447 | SSCI | 0.6 | Q4 | 10.1 | 264/293 |
+| Psychosocial Intervention | PSYCHOSOC INTERV | 1132-0559 | 2173-4712 | SSCI | 6.0 | Q1 | 93.9 | 14/222 |
+| PSYCHOSOMATIC MEDICINE | PSYCHOSOM MED | 0033-3174 | N/A | SCIE | 2.8 | Q2 | 65.1 | 33/93 |
+| Psychoterapia | PSYCHOTERAPIA | 0239-4170 | 2391-5862 | ESCI | 0.1 | Q4 | 1.9 | 288/293 |
+| Psychotherapie | PSYCHOTHERAPIE | 2731-7161 | 2731-717X | SSCI | 0.8 | Q4 | 16.0 | 155/184 |
+| PSYCHOTHERAPIE PSYCHOSOMATIK MEDIZINISCHE PSYCHOLOGIE | PSYCHOTHER PSYCH MED | 0937-2032 | 1439-1058 | SSCI | 0.8 | Q4 | 16.0 | 155/184 |
+| PSYCHOTHERAPY | PSYCHOTHERAPY | 0033-3204 | 1939-1536 | SSCI | 3.3 | Q1 | 79.6 | 38/184 |
+| Psychotherapy and Politics International | PSYCHOTHER POLITICS | 1476-9263 | 1556-9195 | ESCI | 0.9 | Q3 | 27.7 | 161/222 |
+| PSYCHOTHERAPY AND PSYCHOSOMATICS | PSYCHOTHER PSYCHOSOM | 0033-3190 | 1423-0348 | SCIE, SSCI; SCIE | 9.0 | Q1 | 96.4 | 11/293 |
+| PSYCHOTHERAPY RESEARCH | PSYCHOTHER RES | 1050-3307 | 1468-4381 | SSCI | 3.8 | Q1 | 85.6 | 27/184 |
+| Psyecology-Bilingual Journal of Environmental Psychology-Revista Bilingue de Psicologia Ambiental | PSYECOLOGY | 2171-1976 | 1989-9386 | ESCI | 1.5 | Q3 | 44.4 | 124/222 |
+| PTERIDINES | PTERIDINES | 0933-4807 | 2195-4720 | SCIE | 0.7 | Q4 | 4.3 | 78/81 |
+| PUBLIC ADMINISTRATION | PUBLIC ADMIN | 0033-3298 | 1467-9299 | SSCI | 4.7 | Q1 | 95.3 | 16/332 |
+| PUBLIC ADMINISTRATION AND DEVELOPMENT | PUBLIC ADMIN DEVELOP | 0271-2075 | 1099-162X | SSCI | 3.3 | Q1 | 79.5 | 14/66 |
+| Public Administration and Policy-An Asia-Pacific Journal | PUBLIC ADMIN POLICY | 1727-2645 | 2517-679X | ESCI | 1.6 | Q2 | 54.4 | 152/332 |
+| PUBLIC ADMINISTRATION REVIEW | PUBLIC ADMIN REV | 0033-3352 | 1540-6210 | SSCI | 5.9 | Q1 | 97.4 | 3/97 |
+| Public and Private International Law Bulletin | PUB PRIV INT LAW B | 2651-5377 | 2667-4114 | ESCI | 0.1 | Q4 | 13.9 | 382/443 |
+| Public Archaeology | PUBLIC ARCHAEOL | 1465-5187 | 1753-5530 | AHCI | 0.4 | N/A | N/A | N/A |
+| Public Budgeting and Finance | PUBLIC BUDG FINANC | 0275-1100 | 1540-5850 | ESCI | 0.7 | Q4 | 24.2 | 74/97 |
+| PUBLIC CHOICE | PUBLIC CHOICE | 0048-5829 | 1573-7101 | SSCI | 2.4 | Q2 | 73.6 | 88/332 |
+| PUBLIC CULTURE | PUBLIC CULTURE | 0899-2363 | 1527-8018 | SSCI; AHCI, SSCI | 1.1 | Q2 | 72.0 | 19/66 |
+| Public Finance Quarterly-Hungary | PUBLIC FINANC Q-HUNG | 0031-496X | 2064-8278 | ESCI | 0.3 | Q4 | 9.3 | 221/243 |
+| PUBLIC FINANCE REVIEW | PUBLIC FINANC REV | 1091-1421 | 1552-7530 | ESCI | 1.0 | Q3 | 33.8 | 415/626 |
+| PUBLIC HEALTH | PUBLIC HEALTH | 0033-3506 | 1476-5616 | SCIE, SSCI | 3.5 | Q1 | 78.4 | 96/443 |
+| Public Health Action | PUBLIC HEALTH ACTION | 2220-8372 | 2220-8372 | ESCI | 1.6 | Q3 | 32.2 | 301/443 |
+| Public Health Challenges | PUBLIC HEALTH CHALL | N/A | 2769-2450 | ESCI | 1.8 | Q3 | 38.5 | 273/443 |
+| Public Health Ethics | PUBLIC HEALTH ETH-UK | 1754-9973 | 1754-9981 | SSCI; SCIE; SCIE, SSCI | 4.3 | Q1 | 91.7 | 7/78 |
+| Public Health Genomics | PUBLIC HEALTH GENOM | 1662-4246 | 1662-8063 | SCIE; SCIE, SSCI | 2.2 | Q2 | 50.9 | 218/443 |
+| Public Health in Practice | PUBLIC HEALTH PRACT | 2666-5352 | 2666-5352 | ESCI | 2.2 | Q2 | 50.9 | 218/443 |
+| PUBLIC HEALTH NURSING | PUBLIC HEALTH NURS | 0737-1209 | 1525-1446 | SCIE, SSCI | 1.8 | Q3 | 48.7 | 100/194 |
+| PUBLIC HEALTH NUTRITION | PUBLIC HEALTH NUTR | 1368-9800 | 1475-2727 | SCIE | 3.0 | Q2 | 70.1 | 133/443 |
+| PUBLIC HEALTH REPORTS | PUBLIC HEALTH REP | 0033-3549 | 1468-2877 | SCIE, SSCI | 2.3 | Q2 | 52.9 | 209/443 |
+| Public Health Research &amp; Practice | PUBLIC HEALTH RES PR | 2204-2091 | 2204-2091 | ESCI | 2.2 | Q2 | 50.9 | 218/443 |
+| PUBLIC HEALTH REVIEWS | PUBLIC HEALTH REV | N/A | 2107-6952 | ESCI | 5.2 | Q1 | 89.7 | 46/443 |
+| PUBLIC HISTORIAN | PUBL HISTORIAN | 0272-3433 | N/A | AHCI | 0.3 | Q2 | 59.8 | 223/553 |
+| Public History Review | PUBLIC HIST REV | 1037-9851 | 1833-4989 | ESCI | 0.3 | Q2 | 59.8 | 223/553 |
+| Public Integrity | PUBLIC INTEGR | 1099-9922 | 1558-0989 | ESCI | 1.4 | Q3 | 38.7 | 60/97 |
+| Public Law Review | PUBLIC LAW REV | 1034-3024 | 1034-3024 | ESCI | 0.5 | Q3 | 45.0 | 244/443 |
+| Public Library Quarterly | PUBLIC LIBR Q | 0161-6846 | 1541-1540 | ESCI | 1.8 | Q2 | 56.1 | 76/172 |
+| Public Management Review | PUBLIC MANAG REV | 1471-9037 | 1471-9045 | SSCI | 5.2 | Q1 | 92.3 | 8/97 |
+| PUBLIC MONEY &amp; MANAGEMENT | PUBLIC MONEY MANAGE | 0954-0962 | 1467-9302 | SSCI | 2.6 | Q2 | 64.4 | 35/97 |
+| PUBLIC OPINION QUARTERLY | PUBLIC OPIN QUART | 0033-362X | 1537-5331 | SSCI | 4.6 | Q1 | 96.2 | 11/275 |
+| Public Organization Review | PUBLIC ORGAN REV | 1566-7170 | 1573-7098 | ESCI | 1.4 | Q3 | 38.7 | 60/97 |
+| Public Performance &amp; Management Review | PUBLIC PERFORM MANAG | 1530-9576 | 1557-9271 | SSCI | 3.9 | Q1 | 82.0 | 18/97 |
+| PUBLIC PERSONNEL MANAGEMENT | PUBLIC PERS MANAGE | 0091-0260 | 1945-7421 | SSCI | 3.2 | Q2 | 75.0 | 14/54 |
+| Public Policy and Administration | PUBLIC POLICY ADMIN | 0952-0767 | 1749-4192 | SSCI | 5.5 | Q1 | 95.4 | 5/97 |
+| Public Relations Inquiry | PUBLIC RELAT INQ | 2046-147X | 2046-1488 | ESCI | 2.7 | Q1 | 80.0 | 46/227 |
+| PUBLIC RELATIONS REVIEW | PUBLIC RELAT REV | 0363-8111 | 1873-4537 | SSCI | 4.4 | Q1 | 92.7 | 17/227 |
+| Public Sector Economics | PUBLIC SECT ECON | N/A | 2459-8860 | ESCI | 0.6 | Q4 | 22.2 | 76/97 |
+| Public Transport | PUBLIC TRANSPORT | 1866-749X | 1613-7159 | ESCI | 3.2 | Q2 | 50.6 | 40/80 |
+| PUBLIC UNDERSTANDING OF SCIENCE | PUBLIC UNDERST SCI | 0963-6625 | 1361-6609 | SSCI; AHCI, SSCI | 4.3 | Q1 | 98.6 | 2/111 |
+| Public Works Management &amp; Policy | PUBLIC WORKS MANAG P | 1087-724X | 1552-7549 | ESCI | 1.9 | Q3 | 46.9 | 52/97 |
+| Public-Art Culture Ideas | PUBLIC | 0845-4450 | 2048-6928 | ESCI | 0.1 | N/A | N/A | N/A |
+| Publicacion Electronica de la Asociacion Paleontologica Argentina | PUBL ELECTRON ASOC P | N/A | 2469-0228 | ESCI | 0.9 | Q4 | 21.6 | 46/58 |
+| PUBLICACIONS MATEMATIQUES | PUBL MAT | 0214-1493 | 0214-1493 | SCIE | 0.7 | Q3 | 47.5 | 259/492 |
+| PUBLICATIONES MATHEMATICAE DEBRECEN | PUBL MATH-DEBRECEN | 0033-3883 | 2064-2849 | SCIE | 0.5 | Q3 | 26.5 | 362/492 |
+| Publications | PUBLICATIONS-BASEL | N/A | 2304-6775 | ESCI | 3.4 | Q1 | 75.3 | 43/172 |
+| Publications de l Institut Mathematique-Beograd | PUBL I MATH-BEOGRAD | 0350-1302 | 0350-1302 | ESCI | 0.5 | Q3 | 26.5 | 362/492 |
+| Publications Mathematiques de l IHES | PUBL MATH-PARIS | 0073-8301 | 1618-1913 | SCIE | 3.3 | Q1 | 98.1 | 10/492 |
+| PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF AUSTRALIA | PUBL ASTRON SOC AUST | 1323-3580 | 1448-6083 | SCIE | 4.0 | Q2 | 73.8 | 23/86 |
+| PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF JAPAN | PUBL ASTRON SOC JPN | 0004-6264 | 2053-051X | SCIE | 2.7 | Q2 | 59.9 | 35/86 |
+| PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF THE PACIFIC | PUBL ASTRON SOC PAC | 0004-6280 | 1538-3873 | SCIE | 6.8 | Q1 | 86.6 | 12/86 |
+| Publications of the English Goethe Society | PUBL ENGL GOETHE SOC | 0959-3683 | 1749-6284 | AHCI | 0.1 | N/A | N/A | N/A |
+| PUBLICATIONS OF THE RESEARCH INSTITUTE FOR MATHEMATICAL SCIENCES | PUBL RES I MATH SCI | 0034-5318 | 1663-4926 | SCIE | 0.5 | Q3 | 26.5 | 362/492 |
+| PUBLISHING HISTORY | PUBL HIST | 0309-2445 | 0309-2445 | AHCI | 0.2 | Q3 | 47.1 | 293/553 |
+| PUBLISHING RESEARCH QUARTERLY | PUBLISH RES Q | 1053-8801 | 1936-4792 | ESCI | 1.3 | Q3 | 46.8 | 92/172 |
+| PUBLIUS-THE JOURNAL OF FEDERALISM | PUBLIUS J FEDERALISM | 0048-5950 | 1747-7107 | SSCI | 2.5 | Q1 | 77.0 | 77/332 |
+| Puerto Rico Health Sciences Journal | P R HEALTH SCI J | 0738-0658 | 2373-6011 | SCIE | 0.3 | Q4 | 2.4 | 433/443 |
+| Pulmonary Circulation | PULM CIRC | 2045-8932 | 2045-8940 | SCIE | 2.4 | Q2 | 50.8 | 117/237 |
+| Pulmonary Medicine | PULM MED | 2090-1836 | 2090-1844 | ESCI | 1.9 | Q3 | 32.2 | 73/107 |
+| PULMONARY PHARMACOLOGY &amp; THERAPEUTICS | PULM PHARMACOL THER | 1094-5539 | N/A | SCIE | 3.8 | Q2 | 74.3 | 28/107 |
+| Pulmonary Therapy | PULM THER | 2364-1754 | 2364-1746 | ESCI | 3.4 | Q2 | 66.8 | 36/107 |
+| Pulmonology | PULMONOLOGY | 2531-0429 | 2531-0437 | SCIE | 5.3 | Q1 | 85.5 | 16/107 |
+| PULP &amp; PAPER-CANADA | PULP PAP-CANADA | 0316-4004 | 1923-3515 | SCIE | 0.2 | Q4 | 10.4 | 22/24 |
+| Pulse | PULSE | 2235-8676 | 2235-8668 | ESCI | 3.4 | Q2 | 73.5 | 27/100 |
+| PUNISHMENT &amp; SOCIETY-INTERNATIONAL JOURNAL OF PENOLOGY | PUNISHM SOC | 1462-4745 | 1741-3095 | SSCI | 1.8 | Q2 | 63.3 | 42/113 |
+| Punjab University Journal of Mathematics | PUNJAB UNIV J MATH | N/A | 1016-2526 | ESCI | 0.9 | Q2 | 63.7 | 179/492 |
+| Punto Genero | PUNTO GENERO | 0719-0417 | 0719-0417 | ESCI | 0.1 | Q4 | 3.5 | 70/72 |
+| Pure and Applied Analysis | PURE APPL ANAL | 2578-5893 | 2578-5885 | ESCI | 1.8 | Q1 | 91.2 | 44/492 |
+| PURE AND APPLIED CHEMISTRY | PURE APPL CHEM | 0033-4545 | 1365-3075 | SCIE | 1.7 | Q3 | 30.2 | 175/250 |
+| PURE AND APPLIED GEOPHYSICS | PURE APPL GEOPHYS | 0033-4553 | 1420-9136 | SCIE | 2.1 | Q2 | 51.0 | 51/103 |
+| Pure and Applied Mathematics Quarterly | PURE APPL MATH Q | 1558-8599 | 1558-8602 | SCIE | 0.9 | Q2 | 63.7 | 179/492 |
+| Purinergic Signalling | PURINERG SIGNAL | 1573-9538 | 1573-9546 | SCIE | 2.5 | Q3 | 33.5 | 220/330 |
+| Pythagoras | PYTHAGORAS | 1012-2346 | 2223-7895 | ESCI | 0.6 | Q4 | 18.5 | 73/89 |
+
+## Category_Quartiles
+
+| Journal name | ISSN | eISSN | Category | Edition | JIF quartile | JIF percentile | JIF rank | 2025 JIF |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P-Adic Numbers Ultrametric Analysis and Applications | 2070-0466 | 2070-0474 | MATHEMATICS, INTERDISCIPLINARY APPLICATIONS | ESCI | Q4 | 9.9 | 124/137 | 0.5 |
+| PACE-PACING AND CLINICAL ELECTROPHYSIOLOGY | 0147-8389 | 1540-8159 | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | SCIE | Q4 | 22.6 | 184/237 | 1.3 |
+| PACE-PACING AND CLINICAL ELECTROPHYSIOLOGY | 0147-8389 | 1540-8159 | ENGINEERING, BIOMEDICAL | SCIE | Q4 | 13.5 | 113/130 | 1.3 |
+| PACHYDERM | 1026-2881 | N/A | BIODIVERSITY CONSERVATION | SCIE | Q4 | 3.2 | 75/77 | 0.3 |
+| PACHYDERM | 1026-2881 | N/A | ZOOLOGY | SCIE | Q4 | 1.4 | 181/183 | 0.3 |
+| Pacific Accounting Review | 0114-0582 | 2041-5494 | BUSINESS, FINANCE | ESCI | Q2 | 53.3 | 114/243 | 2.1 |
+| PACIFIC AFFAIRS | 0030-851X | 1715-3379 | AREA STUDIES | SSCI | Q1 | 77.4 | 42/184 | 1.4 |
+| Pacific Asia Journal of the Association for Information Systems | 1943-7536 | 1943-7544 | INFORMATION SCIENCE &amp; LIBRARY SCIENCE | ESCI | Q2 | 69.5 | 53/172 | 2.9 |
+| Pacific Business Review International | 0974-438X | 0974-438X | BUSINESS | ESCI | Q4 | 3.3 | 313/323 | 0.2 |
+| PACIFIC CONSERVATION BIOLOGY | 1038-2097 | 2204-4604 | BIODIVERSITY CONSERVATION | ESCI | Q3 | 35.7 | 50/77 | 1.5 |
+| PACIFIC CONSERVATION BIOLOGY | 1038-2097 | 2204-4604 | ECOLOGY | ESCI | Q3 | 26.1 | 152/205 | 1.5 |
+| Pacific Economic Review | 1361-374X | 1468-0106 | ECONOMICS | SSCI | Q3 | 49.4 | 317/626 | 1.5 |
+| Pacific Focus | 1225-4657 | 1976-5118 | AREA STUDIES | SSCI | Q2 | 70.4 | 55/184 | 1.1 |
+| Pacific Focus | 1225-4657 | 1976-5118 | INTERNATIONAL RELATIONS | SSCI | Q3 | 36.7 | 110/173 | 1.1 |
+| PACIFIC HISTORICAL REVIEW | 0030-8684 | N/A | HISTORY | AHCI | Q2 | 70.8 | 162/553 | 0.4 |
+| PACIFIC JOURNAL OF MATHEMATICS | 0030-8730 | 1945-5844 | MATHEMATICS | SCIE | Q3 | 47.5 | 259/492 | 0.7 |
+| Pacific Journal of Optimization | 1348-9151 | 1348-9151 | MATHEMATICS, APPLIED | SCIE | Q3 | 29.4 | 244/345 | 0.8 |
+| Pacific Journal of Optimization | 1348-9151 | 1348-9151 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q4 | 6.9 | 102/109 | 0.8 |
+| Pacific Journalism Review | 1023-9499 | 2324-2035 | COMMUNICATION | ESCI | Q4 | 18.3 | 186/227 | 0.4 |
+| PACIFIC NORTHWEST QUARTERLY | 0030-8803 | 2327-9753 | HISTORY | AHCI | Q4 | 10.9 | 493/553 | &lt;0.1 |
+| PACIFIC PHILOSOPHICAL QUARTERLY | 0279-0750 | 1468-0114 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 1.0 |
+| PACIFIC REVIEW | 0951-2748 | 1470-1332 | AREA STUDIES | SSCI | Q1 | 93.2 | 13/184 | 2.4 |
+| PACIFIC REVIEW | 0951-2748 | 1470-1332 | INTERNATIONAL RELATIONS | SSCI | Q2 | 74.9 | 44/173 | 2.4 |
+| Pacific Rim International Journal of Nursing Research | 1906-8107 | 1906-8107 | NURSING | ESCI | Q4 | 11.1 | 173/194 | 0.7 |
+| Pacific Rim Property Research Journal | 1444-5921 | 2201-6716 | BUSINESS | ESCI | Q4 | 5.1 | 307/323 | 0.3 |
+| PACIFIC SCIENCE | 0030-8870 | 1534-6188 | MARINE &amp; FRESHWATER BIOLOGY | SCIE | Q4 | 13.3 | 108/124 | 0.6 |
+| PACIFIC SCIENCE | 0030-8870 | 1534-6188 | ZOOLOGY | SCIE | Q4 | 15.0 | 156/183 | 0.6 |
+| Pacific-Basin Finance Journal | 0927-538X | 1879-0585 | BUSINESS, FINANCE | SSCI | Q1 | 89.9 | 25/243 | 5.4 |
+| PACKAGING TECHNOLOGY AND SCIENCE | 0894-3214 | 1099-1522 | ENGINEERING, MANUFACTURING | SCIE | Q2 | 68.3 | 23/71 | 4.7 |
+| PACKAGING TECHNOLOGY AND SCIENCE | 0894-3214 | 1099-1522 | FOOD SCIENCE &amp; TECHNOLOGY | SCIE | Q2 | 69.8 | 57/187 | 4.7 |
+| Paddy and Water Environment | 1611-2490 | 1611-2504 | AGRICULTURAL ENGINEERING | SCIE | Q3 | 43.2 | 13/22 | 2.1 |
+| Paddy and Water Environment | 1611-2490 | 1611-2504 | AGRONOMY | SCIE | Q2 | 61.3 | 52/133 | 2.1 |
+| PAEDAGOGICA HISTORICA | 0030-9230 | 1477-674X | EDUCATION &amp; EDUCATIONAL RESEARCH | SSCI | Q4 | 21.0 | 601/760 | 0.5 |
+| PAEDAGOGICA HISTORICA | 0030-9230 | 1477-674X | HISTORY OF SOCIAL SCIENCES | SSCI | Q3 | 32.2 | 31/45 | 0.5 |
+| PAEDIATRIC AND PERINATAL EPIDEMIOLOGY | 0269-5022 | 1365-3016 | OBSTETRICS &amp; GYNECOLOGY | SCIE | Q2 | 70.3 | 43/143 | 2.7 |
+| PAEDIATRIC AND PERINATAL EPIDEMIOLOGY | 0269-5022 | 1365-3016 | PEDIATRICS | SCIE | Q1 | 80.3 | 38/190 | 2.7 |
+| PAEDIATRIC AND PERINATAL EPIDEMIOLOGY | 0269-5022 | 1365-3016 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q2 | 64.0 | 160/443 | 2.7 |
+| Paediatric Respiratory Reviews | 1526-0542 | 1526-0550 | PEDIATRICS | SCIE | Q1 | 88.2 | 23/190 | 3.4 |
+| Paediatric Respiratory Reviews | 1526-0542 | 1526-0550 | RESPIRATORY SYSTEM | SCIE | Q2 | 66.8 | 36/107 | 3.4 |
+| Paediatrica Indonesiana | 0030-9311 | 2338-476X | PEDIATRICS | ESCI | Q4 | 9.7 | 172/190 | 0.3 |
+| Paediatrics &amp; Child Health | 1205-7088 | 1918-1485 | PEDIATRICS | SCIE | Q1 | 77.6 | 43/190 | 2.5 |
+| Paediatrics and International Child Health | 2046-9047 | 2046-9055 | PEDIATRICS | SCIE | Q3 | 47.1 | 101/190 | 1.6 |
+| PAEDIATRIE UND PAEDOLOGIE | 0030-9338 | 1613-7558 | PEDIATRICS | ESCI | Q4 | 1.3 | 188/190 | 0.1 |
+| Paginas de Educacion | 1688-5287 | 1688-7468 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 21.0 | 601/760 | 0.5 |
+| Paideusis-The Journal of the Canadian Philosophy of Education Society | N/A | 1916-0348 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 21.0 | 601/760 | 0.5 |
+| PAIN | 0304-3959 | 1872-6623 | ANESTHESIOLOGY | SCIE | Q1 | 91.0 | 7/72 | 5.8 |
+| PAIN | 0304-3959 | 1872-6623 | CLINICAL NEUROLOGY | SCIE | Q1 | 90.4 | 29/296 | 5.8 |
+| PAIN | 0304-3959 | 1872-6623 | NEUROSCIENCES | SCIE | Q1 | 83.5 | 55/330 | 5.8 |
+| Pain and Therapy | 2193-8237 | 2193-651X | CLINICAL NEUROLOGY | SCIE | Q1 | 81.9 | 54/296 | 4.4 |
+| Pain Management | 1758-1869 | 1758-1877 | CLINICAL NEUROLOGY | ESCI | Q3 | 26.2 | 219/296 | 1.7 |
+| Pain Management Nursing | 1524-9042 | 1532-8635 | NURSING | SCIE, SSCI | Q2 | 75.0 | 49/194 | 2.5 |
+| PAIN MEDICINE | 1526-2375 | 1526-4637 | ANESTHESIOLOGY | SCIE | Q1 | 84.0 | 12/72 | 4.0 |
+| PAIN MEDICINE | 1526-2375 | 1526-4637 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q1 | 83.2 | 57/336 | 4.0 |
+| Pain Physician | 1533-3159 | N/A | ANESTHESIOLOGY | SCIE | Q2 | 71.5 | 21/72 | 3.2 |
+| Pain Physician | 1533-3159 | N/A | CLINICAL NEUROLOGY | SCIE | Q2 | 60.6 | 117/296 | 3.2 |
+| Pain Practice | 1530-7085 | 1533-2500 | ANESTHESIOLOGY | SCIE | Q2 | 63.2 | 27/72 | 2.7 |
+| Pain Practice | 1530-7085 | 1533-2500 | CLINICAL NEUROLOGY | SCIE | Q3 | 49.5 | 150/296 | 2.7 |
+| Pain Reports | N/A | 2471-2531 | ANESTHESIOLOGY | ESCI | Q1 | 86.8 | 10/72 | 4.3 |
+| Pain Reports | N/A | 2471-2531 | CLINICAL NEUROLOGY | ESCI | Q1 | 80.9 | 57/296 | 4.3 |
+| Pain Reports | N/A | 2471-2531 | NEUROSCIENCES | ESCI | Q2 | 70.5 | 98/330 | 4.3 |
+| Pain Research &amp; Management | 1203-6765 | 1918-1523 | CLINICAL NEUROLOGY | SCIE | Q2 | 57.3 | 127/296 | 3.1 |
+| Pakistan Heart Journal | 0048-2706 | 2227-9199 | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | ESCI | Q4 | 9.5 | 215/237 | 0.5 |
+| PAKISTAN JOURNAL OF AGRICULTURAL SCIENCES | 0552-9034 | 2076-0906 | AGRICULTURE, MULTIDISCIPLINARY | SCIE | Q3 | 47.9 | 50/95 | 1.3 |
+| Pakistan Journal of Analytical &amp; Environmental Chemistry | 1996-918X | 2221-5255 | CHEMISTRY, ANALYTICAL | ESCI | Q4 | 3.2 | 107/110 | 0.4 |
+| PAKISTAN JOURNAL OF BOTANY | 0556-3321 | 2070-3368 | PLANT SCIENCES | SCIE | Q3 | 26.5 | 210/285 | 1.1 |
+| Pakistan Journal of Medical Sciences | 1682-024X | 1681-715X | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q2 | 58.8 | 139/336 | 1.6 |
+| Pakistan Journal of Pharmaceutical Sciences | 1011-601X | 1011-601X | PHARMACOLOGY &amp; PHARMACY | SCIE | Q4 | 4.1 | 342/356 | 0.6 |
+| Pakistan Journal of Statistics and Operation Research | 1816-2711 | 2220-5810 | STATISTICS &amp; PROBABILITY | ESCI | Q2 | 59.7 | 69/170 | 1.5 |
+| PAKISTAN VETERINARY JOURNAL | 0253-8318 | 2074-7764 | VETERINARY SCIENCES | SCIE | Q1 | 97.4 | 5/170 | 6.5 |
+| Palabra | 0121-8530 | 2346-3864 | LITERATURE | ESCI | N/A | N/A | N/A | 0.2 |
+| Palabra Clave | 0122-8285 | 2027-534X | COMMUNICATION | ESCI | Q3 | 29.7 | 160/227 | 0.7 |
+| Palaeobiodiversity and Palaeoenvironments | 1867-1594 | 1867-1608 | BIODIVERSITY CONSERVATION | SCIE | Q3 | 46.1 | 42/77 | 1.8 |
+| Palaeobiodiversity and Palaeoenvironments | 1867-1594 | 1867-1608 | PALEONTOLOGY | SCIE | Q2 | 69.8 | 18/58 | 1.8 |
+| Palaeobulgarica-Starobalgaristika | 0204-4021 | 2603-2899 | HUMANITIES, MULTIDISCIPLINARY | ESCI | N/A | N/A | N/A | 0.2 |
+| Palaeoentomology | 2624-2826 | 2624-2834 | ENTOMOLOGY | ESCI | Q2 | 67.7 | 36/110 | 1.8 |
+| Palaeoentomology | 2624-2826 | 2624-2834 | PALEONTOLOGY | ESCI | Q2 | 69.8 | 18/58 | 1.8 |
+| PALAEOGEOGRAPHY PALAEOCLIMATOLOGY PALAEOECOLOGY | 0031-0182 | 1872-616X | GEOGRAPHY, PHYSICAL | SCIE | Q2 | 54.2 | 33/71 | 2.9 |
+| PALAEOGEOGRAPHY PALAEOCLIMATOLOGY PALAEOECOLOGY | 0031-0182 | 1872-616X | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q2 | 61.2 | 101/259 | 2.9 |
+| PALAEOGEOGRAPHY PALAEOCLIMATOLOGY PALAEOECOLOGY | 0031-0182 | 1872-616X | PALEONTOLOGY | SCIE | Q1 | 95.7 | 3/58 | 2.9 |
+| Palaeohispanica-Revista sobre Lenguas y Culturas de la Hispania Antigua | 1578-5386 | 2603-7637 | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | 0.4 |
+| PALAEONTOGRAPHICA ABTEILUNG A-PALAOZOOLOGIE-STRATIGRAPHIE | 0375-0442 | 0375-0442 | PALEONTOLOGY | SCIE | Q4 | 23.3 | 45/58 | 1.0 |
+| Palaeontographica Abteilung B-Palaeophytologie Palaeobotany-Palaeophytology | 2194-900X | 2509-839X | PALEONTOLOGY | SCIE | Q4 | 0.9 | 58/58 | 0.3 |
+| PALAEONTOLOGIA ELECTRONICA | 1935-3952 | 1094-8074 | PALEONTOLOGY | SCIE | Q2 | 75.0 | 15/58 | 1.9 |
+| PALAEONTOLOGY | 0031-0239 | 1475-4983 | PALEONTOLOGY | SCIE | Q1 | 99.1 | 1/58 | 3.2 |
+| Palaeoworld | 1871-174X | 1875-5887 | PALEONTOLOGY | SCIE | Q2 | 50.9 | 29/58 | 1.5 |
+| Palaestra | 8756-5811 | 2372-1391 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 9.9 | 685/760 | 0.2 |
+| PALAIOS | 0883-1351 | 1938-5323 | GEOLOGY | SCIE | Q1 | 79.5 | 13/61 | 2.0 |
+| PALAIOS | 0883-1351 | 1938-5323 | PALEONTOLOGY | SCIE | Q1 | 80.2 | 12/58 | 2.0 |
+| Palawan Scientist | 2467-5903 | 2467-5903 | BIOLOGY | ESCI | Q4 | 5.2 | 101/106 | 0.3 |
+| PaleoAmerica | 2055-5563 | 2055-5571 | ANTHROPOLOGY | ESCI | Q2 | 64.7 | 51/143 | 1.3 |
+| PaleoAmerica | 2055-5563 | 2055-5571 | ARCHAEOLOGY | ESCI | N/A | N/A | N/A | 1.3 |
+| PALEOBIOLOGY | 0094-8373 | 1938-5331 | BIODIVERSITY CONSERVATION | SCIE | Q2 | 68.2 | 25/77 | 2.9 |
+| PALEOBIOLOGY | 0094-8373 | 1938-5331 | ECOLOGY | SCIE | Q2 | 60.7 | 81/205 | 2.9 |
+| PALEOBIOLOGY | 0094-8373 | 1938-5331 | EVOLUTIONARY BIOLOGY | SCIE | Q2 | 65.7 | 19/54 | 2.9 |
+| PALEOBIOLOGY | 0094-8373 | 1938-5331 | PALEONTOLOGY | SCIE | Q1 | 95.7 | 3/58 | 2.9 |
+| Paleoceanography and Paleoclimatology | 2572-4517 | 2572-4525 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q2 | 63.5 | 95/259 | 3.0 |
+| Paleoceanography and Paleoclimatology | 2572-4517 | 2572-4525 | OCEANOGRAPHY | SCIE | Q2 | 72.4 | 19/67 | 3.0 |
+| Paleoceanography and Paleoclimatology | 2572-4517 | 2572-4525 | PALEONTOLOGY | SCIE | Q1 | 97.4 | 2/58 | 3.0 |
+| PALEONTOLOGICAL JOURNAL | 0031-0301 | 1555-6174 | PALEONTOLOGY | SCIE | Q4 | 12.9 | 51/58 | 0.7 |
+| PALEONTOLOGICAL RESEARCH | 1342-8144 | N/A | PALEONTOLOGY | SCIE | Q4 | 6.0 | 55/58 | 0.6 |
+| Palestine Exploration Quarterly | 0031-0328 | 1743-1301 | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 0.6 |
+| Palestine Exploration Quarterly | 0031-0328 | 1743-1301 | HISTORY | AHCI | Q1 | 84.0 | 89/553 | 0.6 |
+| Palimpsest-A Journal on Women Gender and the Black International | 2165-1604 | 2165-1612 | WOMENS STUDIES | ESCI | Q4 | 10.6 | 64/71 | 0.1 |
+| Palliative &amp; Supportive Care | 1478-9515 | 1478-9523 | HEALTH POLICY &amp; SERVICES | SSCI | Q2 | 55.6 | 56/125 | 2.4 |
+| Palliative Care &amp; Social Practice | 2632-3524 | 2632-3524 | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q2 | 58.0 | 82/194 | 2.7 |
+| Palliative Care &amp; Social Practice | 2632-3524 | 2632-3524 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q2 | 64.0 | 160/443 | 2.7 |
+| PALLIATIVE MEDICINE | 0269-2163 | 1477-030X | HEALTH CARE SCIENCES &amp; SERVICES | SCIE | Q1 | 93.0 | 14/194 | 6.4 |
+| PALLIATIVE MEDICINE | 0269-2163 | 1477-030X | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q1 | 91.2 | 30/336 | 6.4 |
+| PALLIATIVE MEDICINE | 0269-2163 | 1477-030X | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q1 | 93.8 | 28/443 | 6.4 |
+| Palliative Medicine in Practice | 2545-0425 | 2545-1359 | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q4 | 9.0 | 177/194 | 1.0 |
+| Palliative Medicine Reports | 2689-2820 | 2689-2820 | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q4 | 16.8 | 162/194 | 1.3 |
+| PALYNOLOGY | 0191-6122 | 1558-9188 | PALEONTOLOGY | SCIE | Q2 | 56.0 | 26/58 | 1.7 |
+| PALYNOLOGY | 0191-6122 | 1558-9188 | PLANT SCIENCES | SCIE | Q3 | 43.0 | 163/285 | 1.7 |
+| PalZ | 0031-0220 | 1867-6812 | PALEONTOLOGY | SCIE | Q2 | 50.9 | 29/58 | 1.5 |
+| Pamatky Archeologicke | 0031-0506 | N/A | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 0.8 |
+| Pamiec i Sprawiedliwosc | 1427-7476 | 1427-7476 | HISTORY | ESCI | Q3 | 30.1 | 387/553 | 0.1 |
+| PAMIETNIK LITERACKI | 0031-0514 | 0031-0514 | LITERATURE, SLAVIC | AHCI | N/A | N/A | N/A | 0.1 |
+| Pampa | 1669-3299 | 2314-0208 | AREA STUDIES | ESCI | Q3 | 30.2 | 129/184 | 0.4 |
+| Pamukkale Universitesi Egitim Fakultesi Dergisi-Pamukkale University Journal of Education | 1301-0085 | 1309-0275 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 13.9 | 655/760 | 0.3 |
+| Pamukkale University Journal of Engineering Sciences-Pamukkale Universitesi Muhendislik Bilimleri Dergisi | 1300-7009 | 2147-5881 | ENGINEERING, MULTIDISCIPLINARY | ESCI | Q4 | 15.4 | 151/178 | 0.5 |
+| Pan African Medical Journal | N/A | 1937-8688 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q4 | 12.1 | 390/443 | 0.9 |
+| PAN-PACIFIC ENTOMOLOGIST | 0031-0603 | 2162-0237 | ENTOMOLOGY | SCIE | Q4 | 10.5 | 99/110 | 0.5 |
+| Panacea-Boletin de Medicina y Traduccion | 1537-1964 | 1537-1964 | LINGUISTICS | ESCI | Q4 | 15.5 | 264/312 | 0.3 |
+| PANCREAS | 0885-3177 | 1536-4828 | GASTROENTEROLOGY &amp; HEPATOLOGY | SCIE | Q3 | 37.6 | 96/153 | 2.2 |
+| Pancreatology | 1424-3903 | 1424-3911 | GASTROENTEROLOGY &amp; HEPATOLOGY | SCIE | Q2 | 71.6 | 44/153 | 3.9 |
+| Panoeconomicus | 1452-595X | 2217-2386 | ECONOMICS | SSCI | Q3 | 26.3 | 462/626 | 0.8 |
+| Panorama | 1909-7433 | 2145-308X | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q2 | 52.5 | 131/275 | 1.1 |
+| Panta Rei-Digital Journal of History and Didactics of History | 1136-2464 | 2386-8864 | HISTORY | ESCI | Q2 | 70.8 | 162/553 | 0.4 |
+| Papeles | 0123-0670 | 2346-0911 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 6.8 | 709/760 | 0.1 |
+| Papeles de Europa | 1989-5917 | 1989-5917 | AREA STUDIES | ESCI | Q4 | 11.1 | 164/184 | 0.1 |
+| Papeles de Identidad-Contar la Investigacion de Frontera | 3045-5650 | 3045-5650 | SOCIAL ISSUES | ESCI | Q4 | 24.3 | 55/72 | 0.5 |
+| Papeles de Poblacion | 1405-7425 | 1405-7425 | DEMOGRAPHY | SSCI | Q4 | 10.8 | 46/51 | 0.3 |
+| Papeles de Trabajo | 1851-2577 | 1851-2577 | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q4 | 12.9 | 240/275 | 0.2 |
+| Papeles del CEIC-International Journal on Collective Identity Research | 1695-6494 | 1695-6494 | SOCIAL ISSUES | ESCI | Q4 | 22.9 | 56/72 | 0.4 |
+| Papeles del Psicologo | 0214-7823 | 1886-1415 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q3 | 27.7 | 161/222 | 0.9 |
+| Papers from the Institute of Archaeology | 0965-9315 | 2041-9015 | ARCHAEOLOGY | ESCI | N/A | N/A | N/A | 0.3 |
+| Papers in Palaeontology | 2056-2799 | 2056-2802 | PALEONTOLOGY | SCIE | Q1 | 85.3 | 9/58 | 2.4 |
+| Papers in Physics | 1852-4249 | 1852-4249 | PHYSICS, MULTIDISCIPLINARY | ESCI | Q3 | 27.2 | 82/112 | 0.9 |
+| PAPERS IN REGIONAL SCIENCE | 1056-8190 | 1435-5957 | ECONOMICS | SSCI | Q1 | 86.5 | 85/626 | 4.0 |
+| PAPERS IN REGIONAL SCIENCE | 1056-8190 | 1435-5957 | ENVIRONMENTAL STUDIES | SSCI | Q2 | 64.6 | 72/202 | 4.0 |
+| PAPERS IN REGIONAL SCIENCE | 1056-8190 | 1435-5957 | GEOGRAPHY | SSCI | Q1 | 88.2 | 21/174 | 4.0 |
+| PAPERS IN REGIONAL SCIENCE | 1056-8190 | 1435-5957 | REGIONAL &amp; URBAN PLANNING | SSCI | Q2 | 73.3 | 16/58 | 4.0 |
+| PAPERS OF THE BIBLIOGRAPHICAL SOCIETY OF AMERICA | 0006-128X | 2377-6528 | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | 0.5 |
+| Papers of the British School at Rome | 0068-2462 | 2045-239X | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | 0.6 |
+| PAPERS ON LANGUAGE AND LITERATURE | 0031-1294 | N/A | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| PAPERS ON LANGUAGE AND LITERATURE | 0031-1294 | N/A | LITERARY THEORY &amp; CRITICISM | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| PAPERS ON LANGUAGE AND LITERATURE | 0031-1294 | N/A | LITERATURE | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| Papers on Social Representations | 1021-5573 | 1819-3978 | PSYCHOLOGY, SOCIAL | ESCI | Q4 | 4.5 | 74/77 | 0.7 |
+| Papers-Revista de Sociologia | 0210-2862 | 2013-9004 | SOCIOLOGY | ESCI | Q3 | 27.7 | 161/222 | 0.7 |
+| Papireto | N/A | 2974-668X | ART | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| Papireto | N/A | 2974-668X | HISTORY | ESCI | Q4 | 10.9 | 493/553 | &lt;0.1 |
+| PARAGRAPH | 0264-8334 | 1750-0176 | LITERATURE | AHCI | N/A | N/A | N/A | 0.4 |
+| Parallax | 1353-4645 | 1460-700X | CULTURAL STUDIES | AHCI, SSCI | Q3 | 46.2 | 36/66 | 0.5 |
+| PARALLEL COMPUTING | 0167-8191 | 1872-7336 | COMPUTER SCIENCE, THEORY &amp; METHODS | SCIE | Q3 | 32.5 | 99/146 | 1.1 |
+| Parallel Processing Letters | 0129-6264 | 1793-642X | COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS | ESCI | Q4 | 6.2 | 174/185 | 0.7 |
+| Parasite | 1252-607X | 1776-1042 | PARASITOLOGY | SCIE | Q2 | 71.3 | 14/47 | 2.8 |
+| Parasite Epidemiology and Control | 2405-6731 | 2405-6731 | INFECTIOUS DISEASES | ESCI | Q3 | 43.6 | 80/141 | 2.4 |
+| Parasite Epidemiology and Control | 2405-6731 | 2405-6731 | PARASITOLOGY | ESCI | Q2 | 60.6 | 19/47 | 2.4 |
+| Parasite Epidemiology and Control | 2405-6731 | 2405-6731 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q2 | 56.5 | 193/443 | 2.4 |
+| PARASITE IMMUNOLOGY | 0141-9838 | 1365-3024 | IMMUNOLOGY | SCIE | Q4 | 7.4 | 170/183 | 1.2 |
+| PARASITE IMMUNOLOGY | 0141-9838 | 1365-3024 | PARASITOLOGY | SCIE | Q4 | 11.7 | 42/47 | 1.2 |
+| Parasites &amp; Vectors | 1756-3305 | 1756-3305 | PARASITOLOGY | SCIE | Q1 | 90.4 | 5/47 | 3.7 |
+| Parasites &amp; Vectors | 1756-3305 | 1756-3305 | TROPICAL MEDICINE | SCIE | Q1 | 90.7 | 3/27 | 3.7 |
+| Parasites Hosts and Diseases | 2982-5164 | 2982-6799 | PARASITOLOGY | SCIE | Q3 | 35.1 | 31/47 | 1.6 |
+| Parasitologia | N/A | 2673-6772 | PARASITOLOGY | ESCI | Q3 | 30.9 | 33/47 | 1.5 |
+| Parasitologists United Journal | 1687-7942 | 2090-2646 | PARASITOLOGY | ESCI | Q4 | 3.2 | 46/47 | 0.9 |
+| PARASITOLOGY | 0031-1820 | 1469-8161 | PARASITOLOGY | SCIE | Q2 | 62.8 | 18/47 | 2.5 |
+| PARASITOLOGY INTERNATIONAL | 1383-5769 | 1873-0329 | PARASITOLOGY | SCIE | Q2 | 52.1 | 23/47 | 2.1 |
+| PARASITOLOGY RESEARCH | 0932-0113 | 1432-1955 | PARASITOLOGY | SCIE | Q3 | 43.6 | 27/47 | 1.9 |
+| Parenting-Science and Practice | 1529-5192 | 1532-7922 | FAMILY STUDIES | SSCI | Q2 | 50.8 | 33/66 | 1.4 |
+| Parenting-Science and Practice | 1529-5192 | 1532-7922 | PSYCHOLOGY, DEVELOPMENTAL | SSCI | Q4 | 19.5 | 77/95 | 1.4 |
+| PARERGON | 0313-6221 | 1832-8334 | MEDIEVAL &amp; RENAISSANCE STUDIES | AHCI | N/A | N/A | N/A | 0.3 |
+| PARIS REVIEW | 0031-2037 | 0031-2037 | LITERARY REVIEWS | AHCI | N/A | N/A | N/A | 0.1 |
+| PARKINSONISM &amp; RELATED DISORDERS | 1353-8020 | 1873-5126 | CLINICAL NEUROLOGY | SCIE | Q1 | 80.9 | 57/296 | 4.3 |
+| Parkinsons Disease | 2090-8083 | 2042-0080 | CLINICAL NEUROLOGY | SCIE | Q3 | 39.4 | 180/296 | 2.2 |
+| PARLIAMENTARY AFFAIRS | 0031-2290 | 1460-2482 | POLITICAL SCIENCE | SSCI | Q2 | 61.0 | 130/332 | 1.8 |
+| Parliamentary History | 0264-2824 | 1750-0206 | HISTORY | AHCI | Q3 | 47.1 | 293/553 | 0.2 |
+| Partecipazione e Conflitto | 1972-7623 | 2035-6609 | POLITICAL SCIENCE | ESCI | Q3 | 39.9 | 200/332 | 1.1 |
+| Partial Answers-Journal of Literature and the History of Ideas | 1565-3668 | 1936-9247 | LITERARY THEORY &amp; CRITICISM | AHCI | N/A | N/A | N/A | 0.1 |
+| Partial Differential Equations and Applications | 2662-2963 | 2662-2971 | MATHEMATICS, APPLIED | ESCI | Q1 | 89.4 | 37/345 | 2.6 |
+| PARTICLE &amp; PARTICLE SYSTEMS CHARACTERIZATION | 0934-0866 | 1521-4117 | CHEMISTRY, PHYSICAL | SCIE | Q3 | 31.2 | 132/191 | 2.7 |
+| PARTICLE &amp; PARTICLE SYSTEMS CHARACTERIZATION | 0934-0866 | 1521-4117 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q3 | 35.5 | 305/472 | 2.7 |
+| PARTICLE &amp; PARTICLE SYSTEMS CHARACTERIZATION | 0934-0866 | 1521-4117 | NANOSCIENCE &amp; NANOTECHNOLOGY | SCIE | Q3 | 30.1 | 104/148 | 2.7 |
+| Particle and Fibre Toxicology | 1743-8977 | 1743-8977 | TOXICOLOGY | SCIE | Q1 | 93.9 | 7/106 | 10.6 |
+| Particles | N/A | 2571-712X | ASTRONOMY &amp; ASTROPHYSICS | ESCI | Q3 | 45.9 | 47/86 | 2.3 |
+| Particles | N/A | 2571-712X | PHYSICS, NUCLEAR | ESCI | Q2 | 52.3 | 11/22 | 2.3 |
+| Particles | N/A | 2571-712X | PHYSICS, PARTICLES &amp; FIELDS | ESCI | Q3 | 43.5 | 18/31 | 2.3 |
+| PARTICULATE SCIENCE AND TECHNOLOGY | 0272-6351 | 1548-0046 | ENGINEERING, CHEMICAL | SCIE | Q3 | 33.1 | 123/183 | 2.0 |
+| Particuology | 1674-2001 | 2210-4291 | ENGINEERING, CHEMICAL | SCIE | Q2 | 66.4 | 62/183 | 4.7 |
+| Particuology | 1674-2001 | 2210-4291 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q2 | 61.1 | 184/472 | 4.7 |
+| Partner Abuse | 1946-6560 | 1946-6579 | FAMILY STUDIES | ESCI | Q4 | 25.0 | 50/66 | 0.8 |
+| PARTY POLITICS | 1354-0688 | 1460-3683 | POLITICAL SCIENCE | SSCI | Q2 | 73.6 | 88/332 | 2.4 |
+| Pasado y Memoria-Revista de Historia Contemporanea | 1579-3311 | 2386-4745 | HISTORY | ESCI | Q3 | 47.1 | 293/553 | 0.2 |
+| Pasavento-Revista de Estudios Hispanicos | 2255-4505 | 2255-4505 | LITERATURE, ROMANCE | ESCI | N/A | N/A | N/A | 0.1 |
+| Pasos-Revista de Turismo y Patrimonio Cultural | 1695-7121 | 1695-7121 | HOSPITALITY, LEISURE, SPORT &amp; TOURISM | ESCI | Q4 | 14.5 | 121/141 | 0.6 |
+| Passagens-International Review of Political History and Legal Culture | 1984-2503 | 1984-2503 | HISTORY | ESCI | Q3 | 30.1 | 387/553 | 0.1 |
+| PAST &amp; PRESENT | 0031-2746 | 1477-464X | HISTORY | AHCI, SSCI | Q1 | 98.6 | 8/553 | 1.4 |
+| Pastoral Care in Education | 0264-3944 | 1468-0122 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q3 | 47.4 | 400/760 | 1.3 |
+| Pastoral Liturgy-Formation and Resources for Lectionary Worship | 1446-0661 | 1446-0661 | RELIGION | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| Pastoral Psychology | 0031-2789 | 1573-6679 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q3 | 35.8 | 143/222 | 1.2 |
+| Pastoral Psychology | 0031-2789 | 1573-6679 | RELIGION | ESCI | N/A | N/A | N/A | 1.2 |
+| Pastoralism-Research Policy and Practice | 2041-7136 | 2041-7136 | ENVIRONMENTAL STUDIES | ESCI | Q2 | 61.6 | 78/202 | 3.8 |
+| PATHOBIOLOGY | 1015-2008 | 1423-0291 | CELL BIOLOGY | SCIE | Q4 | 8.9 | 189/207 | 1.7 |
+| PATHOBIOLOGY | 1015-2008 | 1423-0291 | PATHOLOGY | SCIE | Q3 | 38.8 | 55/89 | 1.7 |
+| Pathogens | N/A | 2076-0817 | MICROBIOLOGY | SCIE | Q2 | 54.8 | 76/167 | 3.8 |
+| Pathogens and Global Health | 2047-7724 | 2047-7732 | PARASITOLOGY | SCIE | Q1 | 81.9 | 9/47 | 3.4 |
+| Pathogens and Global Health | 2047-7724 | 2047-7732 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q1 | 77.3 | 101/443 | 3.4 |
+| Pathogens and Global Health | 2047-7724 | 2047-7732 | TROPICAL MEDICINE | SCIE | Q1 | 79.6 | 6/27 | 3.4 |
+| Pathologia | 2306-8027 | 2310-1237 | PATHOLOGY | ESCI | Q4 | 0.6 | 89/89 | 0.1 |
+| PATHOLOGICA | 0031-2983 | 1591-951X | PATHOLOGY | ESCI | Q2 | 64.6 | 32/89 | 2.8 |
+| Pathologie | 2731-7188 | 2731-7196 | PATHOLOGY | SCIE | Q4 | 10.7 | 80/89 | 0.7 |
+| PATHOLOGY | 0031-3025 | 1465-3931 | PATHOLOGY | SCIE | Q1 | 82.6 | 16/89 | 3.9 |
+| PATHOLOGY &amp; ONCOLOGY RESEARCH | 1219-4956 | 1532-2807 | ONCOLOGY | SCIE | Q3 | 44.6 | 185/333 | 2.7 |
+| PATHOLOGY &amp; ONCOLOGY RESEARCH | 1219-4956 | 1532-2807 | PATHOLOGY | SCIE | Q2 | 61.2 | 35/89 | 2.7 |
+| PATHOLOGY INTERNATIONAL | N/A | 1440-1827 | PATHOLOGY | SCIE | Q3 | 41.0 | 53/89 | 1.9 |
+| PATHOLOGY RESEARCH AND PRACTICE | 0344-0338 | 1618-0631 | PATHOLOGY | SCIE | Q1 | 78.1 | 20/89 | 3.7 |
+| PATHOPHYSIOLOGY | 0928-4680 | 1873-149X | PATHOLOGY | ESCI | Q1 | 75.8 | 22/89 | 3.5 |
+| PATIENT EDUCATION AND COUNSELING | 0738-3991 | 1873-5134 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q2 | 71.2 | 128/443 | 3.1 |
+| PATIENT EDUCATION AND COUNSELING | 0738-3991 | 1873-5134 | SOCIAL SCIENCES, INTERDISCIPLINARY | SSCI | Q1 | 90.0 | 28/275 | 3.1 |
+| Patient Preference and Adherence | 1177-889X | N/A | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q2 | 73.4 | 90/336 | 2.6 |
+| Patient Safety in Surgery | 1754-9493 | 1754-9493 | SURGERY | ESCI | Q1 | 84.6 | 50/321 | 3.3 |
+| Patient-Patient Centered Outcomes Research | 1178-1653 | 1178-1661 | HEALTH CARE SCIENCES &amp; SERVICES | SCIE | Q1 | 81.7 | 36/194 | 4.4 |
+| Patient-Patient Centered Outcomes Research | 1178-1653 | 1178-1661 | HEALTH POLICY &amp; SERVICES | SSCI | Q1 | 91.6 | 11/125 | 4.4 |
+| Patient-Related Outcome Measures | 1179-271X | 1179-271X | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q2 | 50.3 | 97/194 | 2.4 |
+| Patrimonio e Memoria | 1808-1967 | 1808-1967 | HISTORY | ESCI | Q4 | 10.9 | 493/553 | &lt;0.1 |
+| PATTERN ANALYSIS AND APPLICATIONS | 1433-7541 | 1433-755X | COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE | SCIE | Q3 | 38.3 | 130/210 | 2.6 |
+| PATTERN RECOGNITION | 0031-3203 | 1873-5142 | COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE | SCIE | Q1 | 86.4 | 29/210 | 9.1 |
+| PATTERN RECOGNITION | 0031-3203 | 1873-5142 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | SCIE | Q1 | 93.4 | 25/369 | 9.1 |
+| PATTERN RECOGNITION AND IMAGE ANALYSIS | 1054-6618 | 1555-6212 | COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS | ESCI | Q4 | 3.0 | 180/185 | 0.4 |
+| PATTERN RECOGNITION LETTERS | 0167-8655 | 1872-7344 | COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE | SCIE | Q2 | 51.7 | 102/210 | 3.5 |
+| Patterns | 2666-3899 | 2666-3899 | COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE | ESCI | Q1 | 90.7 | 20/210 | 10.8 |
+| Patterns | 2666-3899 | 2666-3899 | COMPUTER SCIENCE, INFORMATION SYSTEMS | ESCI | Q1 | 97.2 | 8/266 | 10.8 |
+| Patterns | 2666-3899 | 2666-3899 | COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS | ESCI | Q1 | 92.2 | 15/185 | 10.8 |
+| PATTERNS OF PREJUDICE | 0031-322X | 1461-7331 | ETHNIC STUDIES | SSCI | Q4 | 16.3 | 34/40 | 0.5 |
+| PATTERNS OF PREJUDICE | 0031-322X | 1461-7331 | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | 0.5 |
+| PCI JOURNAL | 0887-9672 | 0887-9672 | CONSTRUCTION &amp; BUILDING TECHNOLOGY | SCIE | Q4 | 17.8 | 86/104 | 0.9 |
+| Peace and Conflict-Journal of Peace Psychology | 1078-1919 | 1532-7949 | PSYCHOLOGY, SOCIAL | ESCI | Q4 | 24.0 | 59/77 | 1.4 |
+| Peace Economics Peace Science and Public Policy | 1079-2457 | 1554-8597 | POLITICAL SCIENCE | ESCI | Q2 | 64.3 | 119/332 | 1.9 |
+| Peace Review-A Journal of Social Justice | 1040-2659 | 1469-9982 | INTERNATIONAL RELATIONS | ESCI | Q4 | 17.6 | 143/173 | 0.5 |
+| Peacebuilding | 2164-7259 | 2164-7267 | INTERNATIONAL RELATIONS | SSCI | Q3 | 48.8 | 89/173 | 1.4 |
+| Peacebuilding | 2164-7259 | 2164-7267 | POLITICAL SCIENCE | SSCI | Q3 | 48.6 | 171/332 | 1.4 |
+| PEC Innovation | N/A | 2772-6282 | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q3 | 39.9 | 117/194 | 2.1 |
+| PEC Innovation | N/A | 2772-6282 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q3 | 48.0 | 231/443 | 2.1 |
+| Pedagogia Social Revista Interuniversitaria | 1989-9742 | 1989-9742 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 24.1 | 577/760 | 0.6 |
+| Pedagogical Linguistics | 2665-9581 | 2665-959X | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 16.8 | 633/760 | 0.4 |
+| Pedagogical Linguistics | 2665-9581 | 2665-959X | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | 0.4 |
+| Pedagogical Linguistics | 2665-9581 | 2665-959X | LINGUISTICS | ESCI | Q4 | 18.8 | 254/312 | 0.4 |
+| Pedagogies | 1554-480X | 1554-4818 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q2 | 50.1 | 380/760 | 1.4 |
+| Pedagogika-Pedagogy | 0861-3982 | 1314-8540 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 13.9 | 655/760 | 0.3 |
+| Pedagogische Studien | 0165-0645 | 2666-3996 | EDUCATION &amp; EDUCATIONAL RESEARCH | SSCI | Q4 | 21.0 | 601/760 | 0.5 |
+| Pedagogy Culture and Society | 1468-1366 | 1747-5104 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q2 | 69.1 | 235/760 | 2.1 |
+| Pedagogy in Health Promotion | 2373-3799 | 2373-3802 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q3 | 47.4 | 400/760 | 1.3 |
+| Pedagogy in Health Promotion | 2373-3799 | 2373-3802 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q4 | 20.2 | 354/443 | 1.3 |
+| Pedagogy of Physical Culture and Sports | N/A | 2664-9837 | HOSPITALITY, LEISURE, SPORT &amp; TOURISM | ESCI | Q4 | 24.5 | 107/141 | 0.9 |
+| Pediatria i Medycyna Rodzinna-Paediatrics and Family Medicine | 1734-1531 | 2451-0742 | PEDIATRICS | ESCI | Q4 | 6.1 | 179/190 | 0.2 |
+| Pediatria-Asuncion | 1683-979X | 1683-9803 | PEDIATRICS | ESCI | Q4 | 1.3 | 188/190 | 0.1 |
+| PEDIATRIC ALLERGY AND IMMUNOLOGY | 0905-6157 | 1399-3038 | ALLERGY | SCIE | Q2 | 73.8 | 11/40 | 4.5 |
+| PEDIATRIC ALLERGY AND IMMUNOLOGY | 0905-6157 | 1399-3038 | IMMUNOLOGY | SCIE | Q2 | 66.4 | 62/183 | 4.5 |
+| PEDIATRIC ALLERGY AND IMMUNOLOGY | 0905-6157 | 1399-3038 | PEDIATRICS | SCIE | Q1 | 96.1 | 8/190 | 4.5 |
+| Pediatric Allergy Immunology and Pulmonology | 2151-321X | 2151-3228 | ALLERGY | SCIE | Q4 | 23.8 | 31/40 | 1.3 |
+| Pediatric Allergy Immunology and Pulmonology | 2151-321X | 2151-3228 | IMMUNOLOGY | SCIE | Q4 | 9.0 | 167/183 | 1.3 |
+| Pediatric Allergy Immunology and Pulmonology | 2151-321X | 2151-3228 | PEDIATRICS | SCIE | Q3 | 38.2 | 118/190 | 1.3 |
+| Pediatric Allergy Immunology and Pulmonology | 2151-321X | 2151-3228 | RESPIRATORY SYSTEM | SCIE | Q4 | 19.2 | 87/107 | 1.3 |
+| PEDIATRIC AND DEVELOPMENTAL PATHOLOGY | 1093-5266 | 1615-5742 | PATHOLOGY | SCIE | Q4 | 19.7 | 72/89 | 1.1 |
+| PEDIATRIC AND DEVELOPMENTAL PATHOLOGY | 1093-5266 | 1615-5742 | PEDIATRICS | SCIE | Q3 | 31.3 | 131/190 | 1.1 |
+| PEDIATRIC ANESTHESIA | 1155-5645 | 1460-9592 | ANESTHESIOLOGY | SCIE | Q3 | 46.5 | 39/72 | 1.6 |
+| PEDIATRIC ANESTHESIA | 1155-5645 | 1460-9592 | PEDIATRICS | SCIE | Q3 | 47.1 | 101/190 | 1.6 |
+| Pediatric Anesthesia and Critical Care Journal | 2281-8421 | 2281-8421 | ANESTHESIOLOGY | ESCI | Q4 | 0.7 | 72/72 | &lt;0.1 |
+| PEDIATRIC ANNALS | 0090-4481 | 1938-2359 | PEDIATRICS | SCIE | Q3 | 26.6 | 140/190 | 0.9 |
+| PEDIATRIC BLOOD &amp; CANCER | 1545-5009 | 1545-5017 | HEMATOLOGY | SCIE | Q2 | 51.0 | 51/103 | 2.4 |
+| PEDIATRIC BLOOD &amp; CANCER | 1545-5009 | 1545-5017 | ONCOLOGY | SCIE | Q3 | 35.9 | 214/333 | 2.4 |
+| PEDIATRIC BLOOD &amp; CANCER | 1545-5009 | 1545-5017 | PEDIATRICS | SCIE | Q2 | 73.9 | 50/190 | 2.4 |
+| PEDIATRIC CARDIOLOGY | 0172-0643 | 1432-1971 | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | SCIE | Q4 | 22.6 | 184/237 | 1.3 |
+| PEDIATRIC CARDIOLOGY | 0172-0643 | 1432-1971 | PEDIATRICS | SCIE | Q3 | 38.2 | 118/190 | 1.3 |
+| PEDIATRIC CLINICS OF NORTH AMERICA | 0031-3955 | 1557-8240 | PEDIATRICS | SCIE | Q2 | 65.5 | 66/190 | 2.2 |
+| Pediatric Critical Care Medicine | 1529-7535 | 1947-3893 | CRITICAL CARE MEDICINE | SCIE | Q1 | 78.0 | 15/66 | 4.9 |
+| Pediatric Critical Care Medicine | 1529-7535 | 1947-3893 | PEDIATRICS | SCIE | Q1 | 97.1 | 6/190 | 4.9 |
+| Pediatric Dental Journal | 0917-2394 | 1880-3997 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | ESCI | Q4 | 22.1 | 129/165 | 1.0 |
+| PEDIATRIC DENTISTRY | 0164-1263 | 1942-5473 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q2 | 53.0 | 78/165 | 2.1 |
+| PEDIATRIC DENTISTRY | 0164-1263 | 1942-5473 | PEDIATRICS | SCIE | Q2 | 61.8 | 73/190 | 2.1 |
+| PEDIATRIC DERMATOLOGY | 0736-8046 | 1525-1470 | DERMATOLOGY | SCIE | Q3 | 26.8 | 73/99 | 1.2 |
+| PEDIATRIC DERMATOLOGY | 0736-8046 | 1525-1470 | PEDIATRICS | SCIE | Q3 | 32.9 | 128/190 | 1.2 |
+| PEDIATRIC DIABETES | 1399-543X | 1399-5448 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q4 | 22.5 | 154/198 | 1.9 |
+| PEDIATRIC DIABETES | 1399-543X | 1399-5448 | PEDIATRICS | SCIE | Q2 | 55.5 | 85/190 | 1.9 |
+| PEDIATRIC DRUGS | 1174-5878 | 1179-2019 | PEDIATRICS | SCIE | Q1 | 91.8 | 16/190 | 3.7 |
+| PEDIATRIC DRUGS | 1174-5878 | 1179-2019 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q2 | 66.4 | 120/356 | 3.7 |
+| PEDIATRIC EMERGENCY CARE | 0749-5161 | 1535-1815 | EMERGENCY MEDICINE | SCIE | Q3 | 35.5 | 36/55 | 1.1 |
+| PEDIATRIC EMERGENCY CARE | 0749-5161 | 1535-1815 | PEDIATRICS | SCIE | Q3 | 31.3 | 131/190 | 1.1 |
+| PEDIATRIC EXERCISE SCIENCE | 0899-8493 | 1543-2920 | PEDIATRICS | SCIE | Q3 | 38.2 | 118/190 | 1.3 |
+| PEDIATRIC EXERCISE SCIENCE | 0899-8493 | 1543-2920 | PHYSIOLOGY | SCIE | Q4 | 9.6 | 81/89 | 1.3 |
+| PEDIATRIC EXERCISE SCIENCE | 0899-8493 | 1543-2920 | SPORT SCIENCES | SCIE | Q3 | 27.6 | 99/136 | 1.3 |
+| Pediatric Gastroenterology Hepatology &amp; Nutrition | 2234-8646 | 2234-8840 | PEDIATRICS | ESCI | Q3 | 38.2 | 118/190 | 1.3 |
+| Pediatric Health Medicine and Therapeutics | N/A | 1179-9927 | PEDIATRICS | ESCI | Q2 | 52.9 | 90/190 | 1.8 |
+| PEDIATRIC HEMATOLOGY AND ONCOLOGY | 0888-0018 | 1521-0669 | HEMATOLOGY | SCIE | Q4 | 24.8 | 78/103 | 1.4 |
+| PEDIATRIC HEMATOLOGY AND ONCOLOGY | 0888-0018 | 1521-0669 | ONCOLOGY | SCIE | Q4 | 14.0 | 287/333 | 1.4 |
+| PEDIATRIC HEMATOLOGY AND ONCOLOGY | 0888-0018 | 1521-0669 | PEDIATRICS | SCIE | Q3 | 41.3 | 112/190 | 1.4 |
+| PEDIATRIC INFECTIOUS DISEASE JOURNAL | 0891-3668 | 1532-0987 | IMMUNOLOGY | SCIE | Q3 | 26.5 | 135/183 | 2.3 |
+| PEDIATRIC INFECTIOUS DISEASE JOURNAL | 0891-3668 | 1532-0987 | INFECTIOUS DISEASES | SCIE | Q3 | 38.7 | 87/141 | 2.3 |
+| PEDIATRIC INFECTIOUS DISEASE JOURNAL | 0891-3668 | 1532-0987 | PEDIATRICS | SCIE | Q2 | 71.3 | 55/190 | 2.3 |
+| Pediatric Investigation | 2096-3726 | 2574-2272 | PEDIATRICS | ESCI | Q2 | 59.2 | 78/190 | 2.0 |
+| Pediatric Medicine | N/A | 2617-5428 | PEDIATRICS | ESCI | Q4 | 23.4 | 146/190 | 0.8 |
+| PEDIATRIC NEPHROLOGY | 0931-041X | 1432-198X | PEDIATRICS | SCIE | Q1 | 77.6 | 43/190 | 2.5 |
+| PEDIATRIC NEPHROLOGY | 0931-041X | 1432-198X | UROLOGY &amp; NEPHROLOGY | SCIE | Q2 | 60.1 | 54/134 | 2.5 |
+| PEDIATRIC NEUROLOGY | 0887-8994 | 1873-5150 | CLINICAL NEUROLOGY | SCIE | Q3 | 36.7 | 188/296 | 2.0 |
+| PEDIATRIC NEUROLOGY | 0887-8994 | 1873-5150 | PEDIATRICS | SCIE | Q2 | 59.2 | 78/190 | 2.0 |
+| PEDIATRIC NEUROSURGERY | 1016-2291 | 1423-0305 | CLINICAL NEUROLOGY | SCIE | Q4 | 19.1 | 240/296 | 1.3 |
+| PEDIATRIC NEUROSURGERY | 1016-2291 | 1423-0305 | PEDIATRICS | SCIE | Q3 | 38.2 | 118/190 | 1.3 |
+| PEDIATRIC NEUROSURGERY | 1016-2291 | 1423-0305 | SURGERY | SCIE | Q3 | 34.7 | 210/321 | 1.3 |
+| Pediatric Obesity | 2047-6302 | 2047-6310 | PEDIATRICS | SCIE | Q1 | 77.6 | 43/190 | 2.5 |
+| Pediatric Physical Therapy | 0898-5669 | 1538-005X | PEDIATRICS | SCIE | Q2 | 55.5 | 85/190 | 1.9 |
+| Pediatric Physical Therapy | 0898-5669 | 1538-005X | REHABILITATION | SCIE | Q2 | 56.9 | 76/175 | 1.9 |
+| PEDIATRIC PULMONOLOGY | 8755-6863 | 1099-0496 | PEDIATRICS | SCIE | Q2 | 73.9 | 50/190 | 2.4 |
+| PEDIATRIC PULMONOLOGY | 8755-6863 | 1099-0496 | RESPIRATORY SYSTEM | SCIE | Q3 | 47.2 | 57/107 | 2.4 |
+| Pediatric Quality &amp; Safety | N/A | 2472-0054 | PEDIATRICS | ESCI | Q3 | 32.9 | 128/190 | 1.2 |
+| PEDIATRIC RADIOLOGY | 0301-0449 | 1432-1998 | PEDIATRICS | SCIE | Q1 | 77.6 | 43/190 | 2.5 |
+| PEDIATRIC RADIOLOGY | 0301-0449 | 1432-1998 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | SCIE | Q2 | 57.4 | 93/217 | 2.5 |
+| Pediatric Reports | 2036-7503 | 2036-7503 | PEDIATRICS | ESCI | Q2 | 55.5 | 85/190 | 1.9 |
+| PEDIATRIC RESEARCH | 0031-3998 | 1530-0447 | PEDIATRICS | SCIE | Q1 | 86.1 | 27/190 | 3.3 |
+| Pediatric Rheumatology | N/A | 1546-0096 | PEDIATRICS | SCIE | Q2 | 71.3 | 55/190 | 2.3 |
+| Pediatric Rheumatology | N/A | 1546-0096 | RHEUMATOLOGY | SCIE | Q3 | 45.7 | 32/58 | 2.3 |
+| PEDIATRIC SURGERY INTERNATIONAL | 0179-0358 | 1437-9813 | PEDIATRICS | SCIE | Q2 | 52.9 | 90/190 | 1.8 |
+| PEDIATRIC SURGERY INTERNATIONAL | 0179-0358 | 1437-9813 | SURGERY | SCIE | Q2 | 51.2 | 157/321 | 1.8 |
+| PEDIATRIC TRANSPLANTATION | 1397-3142 | 1399-3046 | PEDIATRICS | SCIE | Q3 | 41.3 | 112/190 | 1.4 |
+| PEDIATRIC TRANSPLANTATION | 1397-3142 | 1399-3046 | TRANSPLANTATION | SCIE | Q4 | 25.0 | 23/30 | 1.4 |
+| PEDIATRICS | 0031-4005 | 1098-4275 | PEDIATRICS | SCIE | Q1 | 97.6 | 5/190 | 6.1 |
+| Pediatrics and Neonatology | 1875-9572 | 2212-1692 | PEDIATRICS | SCIE | Q2 | 71.3 | 55/190 | 2.3 |
+| PEDIATRICS IN REVIEW | 0191-9601 | 1526-3347 | PEDIATRICS | ESCI | Q3 | 43.9 | 107/190 | 1.5 |
+| PEDIATRICS INTERNATIONAL | 1328-8067 | 1442-200X | PEDIATRICS | SCIE | Q3 | 26.6 | 140/190 | 0.9 |
+| PEDOBIOLOGIA | 0031-4056 | 1873-1511 | ECOLOGY | SCIE | Q2 | 53.4 | 96/205 | 2.6 |
+| PEDOBIOLOGIA | 0031-4056 | 1873-1511 | SOIL SCIENCE | SCIE | Q3 | 38.5 | 30/48 | 2.6 |
+| PEDOSPHERE | 1002-0160 | 2210-5107 | SOIL SCIENCE | SCIE | Q1 | 88.5 | 6/48 | 7.0 |
+| Peer Community Journal | N/A | 2804-3871 | MULTIDISCIPLINARY SCIENCES | ESCI | Q2 | 57.5 | 60/140 | 2.2 |
+| Peer-to-Peer Networking and Applications | 1936-6442 | 1936-6450 | COMPUTER SCIENCE, INFORMATION SYSTEMS | SCIE | Q2 | 51.3 | 130/266 | 3.2 |
+| Peer-to-Peer Networking and Applications | 1936-6442 | 1936-6450 | TELECOMMUNICATIONS | SCIE | Q3 | 48.4 | 66/127 | 3.2 |
+| PeerJ | 2167-8359 | 2167-8359 | MULTIDISCIPLINARY SCIENCES | SCIE | Q2 | 68.9 | 44/140 | 2.9 |
+| PeerJ Computer Science | N/A | 2376-5992 | COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE | SCIE | Q3 | 42.6 | 121/210 | 2.9 |
+| PeerJ Computer Science | N/A | 2376-5992 | COMPUTER SCIENCE, INFORMATION SYSTEMS | SCIE | Q3 | 46.4 | 143/266 | 2.9 |
+| PeerJ Computer Science | N/A | 2376-5992 | COMPUTER SCIENCE, THEORY &amp; METHODS | SCIE | Q2 | 66.1 | 50/146 | 2.9 |
+| Pennsylvania History-A Journal of Mid-Atlantic Studies | 0031-4528 | 2153-2109 | HISTORY | ESCI | Q3 | 30.1 | 387/553 | 0.1 |
+| PENNSYLVANIA MAGAZINE OF HISTORY AND BIOGRAPHY | 0031-4587 | 2169-8546 | HISTORY | AHCI | Q3 | 30.1 | 387/553 | 0.1 |
+| PENSAMIENTO | 0031-4749 | 2386-5822 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.2 |
+| Pensamiento al Margen | 2386-6098 | 2386-6098 | POLITICAL SCIENCE | ESCI | Q4 | 6.8 | 310/332 | 0.1 |
+| Pensando Psicologia | 1900-3099 | 2382-3984 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 1.6 | 219/222 | &lt;0.1 |
+| Pensando-Revista de Filosofia | 2178-843X | 2178-843X | PHILOSOPHY | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| Pensar en Movimiento-Revista de Ciencias del Ejercicio y la Salud | 1409-0724 | 1659-4436 | SPORT SCIENCES | ESCI | Q4 | 3.3 | 132/136 | 0.2 |
+| PentecoStudies-An Interdisciplinary Journal for Research on the Pentecostal and Charismatic Movements | 2041-3599 | 1871-7691 | RELIGION | ESCI | N/A | N/A | N/A | 0.1 |
+| People and Nature | N/A | 2575-8314 | BIODIVERSITY CONSERVATION | SCIE | Q1 | 94.2 | 5/77 | 5.8 |
+| People and Nature | N/A | 2575-8314 | ECOLOGY | SCIE | Q1 | 89.0 | 23/205 | 5.8 |
+| Peptide Science | 2475-8817 | 2475-8817 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q4 | 16.3 | 275/328 | 1.9 |
+| Peptide Science | 2475-8817 | 2475-8817 | BIOPHYSICS | SCIE | Q4 | 25.3 | 61/81 | 1.9 |
+| PEPTIDES | 0196-9781 | 1873-5169 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 50.5 | 163/328 | 3.5 |
+| PEPTIDES | 0196-9781 | 1873-5169 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q2 | 56.3 | 87/198 | 3.5 |
+| PEPTIDES | 0196-9781 | 1873-5169 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q2 | 62.5 | 134/356 | 3.5 |
+| Per Linguam-A Journal of Language Learning | 0259-2312 | 2224-0012 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 21.0 | 601/760 | 0.5 |
+| Percees-Explorations En Arts Vivants | N/A | 2563-660X | THEATER | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| PERCEPTION | 0301-0066 | 1468-4233 | OPHTHALMOLOGY | SCIE | Q3 | 32.1 | 67/98 | 1.5 |
+| PERCEPTION | 0301-0066 | 1468-4233 | PSYCHOLOGY | SCIE | Q3 | 26.3 | 69/93 | 1.5 |
+| PERCEPTION | 0301-0066 | 1468-4233 | PSYCHOLOGY, EXPERIMENTAL | SSCI | Q4 | 21.6 | 82/104 | 1.5 |
+| PERCEPTUAL AND MOTOR SKILLS | 0031-5125 | 1558-688X | PSYCHOLOGY, EXPERIMENTAL | SSCI | Q2 | 58.2 | 44/104 | 2.4 |
+| Perfiles Latinoamericanos | 0188-7653 | 2309-4982 | SOCIAL SCIENCES, INTERDISCIPLINARY | SSCI | Q3 | 34.7 | 180/275 | 0.6 |
+| Performance Enhancement &amp; Health | 2211-2669 | 2211-2669 | HOSPITALITY, LEISURE, SPORT &amp; TOURISM | ESCI | Q1 | 79.8 | 29/141 | 4.1 |
+| Performance Enhancement &amp; Health | 2211-2669 | 2211-2669 | PSYCHOLOGY, APPLIED | ESCI | Q1 | 80.4 | 23/115 | 4.1 |
+| Performance Enhancement &amp; Health | 2211-2669 | 2211-2669 | SPORT SCIENCES | ESCI | Q1 | 89.3 | 15/136 | 4.1 |
+| Performance Enhancement &amp; Health | 2211-2669 | 2211-2669 | SUBSTANCE ABUSE | ESCI | Q1 | 89.3 | 7/61 | 4.1 |
+| PERFORMANCE EVALUATION | 0166-5316 | 1872-745X | COMPUTER SCIENCE, HARDWARE &amp; ARCHITECTURE | SCIE | Q4 | 14.2 | 52/60 | 1.5 |
+| PERFORMANCE EVALUATION | 0166-5316 | 1872-745X | COMPUTER SCIENCE, THEORY &amp; METHODS | SCIE | Q3 | 41.4 | 86/146 | 1.5 |
+| Performance Measurement and Metrics | 1467-8047 | 1758-6925 | INFORMATION SCIENCE &amp; LIBRARY SCIENCE | ESCI | Q3 | 46.8 | 92/172 | 1.3 |
+| PERFORMANCE RESEARCH | 1352-8165 | 1469-9990 | THEATER | AHCI | N/A | N/A | N/A | 0.1 |
+| PERFUSION-UK | 0267-6591 | 1477-111X | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | SCIE | Q4 | 22.6 | 184/237 | 1.3 |
+| PERFUSION-UK | 0267-6591 | 1477-111X | PERIPHERAL VASCULAR DISEASE | SCIE | Q4 | 24.5 | 76/100 | 1.3 |
+| Perichoresis | 1224-984X | 2284-7308 | RELIGION | ESCI | N/A | N/A | N/A | 0.1 |
+| Periferia | N/A | 1984-9540 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 2.0 | 745/760 | &lt;0.1 |
+| Perifrasis-Revista de Literatura Teoria y Critica | 2145-8987 | 2145-9045 | LITERATURE | ESCI | N/A | N/A | N/A | 0.1 |
+| Perinola-Revista de Investigacion Quevediana | 1138-6363 | 1138-6363 | LITERATURE, ROMANCE | AHCI | N/A | N/A | N/A | 0.4 |
+| Periodica Mathematica Hungarica | 0031-5303 | 1588-2829 | MATHEMATICS | SCIE | Q3 | 26.5 | 362/492 | 0.5 |
+| Periodica Mathematica Hungarica | 0031-5303 | 1588-2829 | MATHEMATICS, APPLIED | SCIE | Q4 | 12.0 | 304/345 | 0.5 |
+| PERIODICA POLYTECHNICA-CHEMICAL ENGINEERING | 0324-5853 | 1587-3765 | ENGINEERING, CHEMICAL | SCIE | Q3 | 34.2 | 121/183 | 2.1 |
+| Periodica Polytechnica-Civil Engineering | 0553-6626 | 1587-3773 | ENGINEERING, CIVIL | SCIE | Q3 | 32.9 | 130/193 | 1.7 |
+| PERIODICA POLYTECHNICA-MECHANICAL ENGINEERING | 0324-6051 | 1587-379X | ENGINEERING, MECHANICAL | ESCI | Q4 | 22.6 | 143/184 | 1.3 |
+| Periodico di Mineralogia | 0369-8963 | 2239-1002 | GEOCHEMISTRY &amp; GEOPHYSICS | SCIE | Q3 | 35.4 | 67/103 | 1.4 |
+| Periodico di Mineralogia | 0369-8963 | 2239-1002 | MINERALOGY | SCIE | Q3 | 38.3 | 19/30 | 1.4 |
+| Periodico Tche Quimica | 1806-0374 | 2179-0302 | CHEMISTRY, MULTIDISCIPLINARY | ESCI | Q4 | 1.8 | 246/250 | 0.2 |
+| PERIODICUM BIOLOGORUM | 0031-5362 | N/A | BIOLOGY | SCIE | Q4 | 9.9 | 96/106 | 0.4 |
+| PERIODONTOLOGY 2000 | 0906-6713 | 1600-0757 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q1 | 99.7 | 1/165 | 17.8 |
+| Perioperative Care and Operating Room Management | N/A | 2405-6030 | ANESTHESIOLOGY | ESCI | Q3 | 28.5 | 52/72 | 1.0 |
+| Perioperative Care and Operating Room Management | N/A | 2405-6030 | SURGERY | ESCI | Q3 | 27.6 | 233/321 | 1.0 |
+| Perioperative Medicine | N/A | 2047-0525 | ANESTHESIOLOGY | SCIE | Q2 | 56.3 | 32/72 | 2.5 |
+| Perioperative Medicine | N/A | 2047-0525 | SURGERY | SCIE | Q2 | 73.7 | 85/321 | 2.5 |
+| PERIPLO SUSTENTABLE | 1870-9036 | 1870-9036 | HOSPITALITY, LEISURE, SPORT &amp; TOURISM | ESCI | Q4 | 8.9 | 129/141 | 0.3 |
+| PERITONEAL DIALYSIS INTERNATIONAL | 0896-8608 | 1718-4304 | UROLOGY &amp; NEPHROLOGY | SCIE | Q3 | 38.4 | 83/134 | 1.8 |
+| PERMAFROST AND PERIGLACIAL PROCESSES | 1045-6740 | 1099-1530 | GEOGRAPHY, PHYSICAL | SCIE | Q2 | 75.4 | 18/71 | 4.2 |
+| PERMAFROST AND PERIGLACIAL PROCESSES | 1045-6740 | 1099-1530 | GEOLOGY | SCIE | Q1 | 95.9 | 3/61 | 4.2 |
+| Persian Journal of Acarology | N/A | 2251-8169 | ENTOMOLOGY | ESCI | Q3 | 30.5 | 77/110 | 0.9 |
+| Person and the Challenges-The Journal of Theology Education Canon Law and Social Studies Inspired by Pope John Paul II | 2083-8018 | 2083-8018 | RELIGION | ESCI | N/A | N/A | N/A | 0.2 |
+| Person-Centered and Experiential Psychotherapies | 1477-9757 | 1752-9182 | PSYCHOLOGY, CLINICAL | ESCI | Q3 | 29.1 | 131/184 | 1.3 |
+| Persona y Derecho | 0211-4526 | 2254-6243 | LAW | ESCI | Q4 | 13.9 | 382/443 | 0.1 |
+| Persona y Derecho | 0211-4526 | 2254-6243 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.1 |
+| PERSONAL RELATIONSHIPS | 1350-4126 | 1475-6811 | COMMUNICATION | SSCI | Q2 | 65.0 | 80/227 | 2.0 |
+| PERSONAL RELATIONSHIPS | 1350-4126 | 1475-6811 | FAMILY STUDIES | SSCI | Q2 | 68.9 | 21/66 | 2.0 |
+| PERSONAL RELATIONSHIPS | 1350-4126 | 1475-6811 | PSYCHOLOGY, SOCIAL | SSCI | Q3 | 44.8 | 43/77 | 2.0 |
+| PERSONALITY AND INDIVIDUAL DIFFERENCES | 0191-8869 | 1873-3549 | PSYCHOLOGY, SOCIAL | SSCI | Q2 | 66.9 | 26/77 | 2.8 |
+| Personality and Mental Health | 1932-8621 | 1932-863X | PSYCHIATRY | SSCI | Q2 | 56.5 | 128/293 | 2.8 |
+| Personality and Mental Health | 1932-8621 | 1932-863X | PSYCHOLOGY, SOCIAL | SSCI | Q2 | 66.9 | 26/77 | 2.8 |
+| PERSONALITY AND SOCIAL PSYCHOLOGY BULLETIN | 0146-1672 | 1552-7433 | PSYCHOLOGY, SOCIAL | SSCI | Q1 | 78.6 | 17/77 | 3.3 |
+| PERSONALITY AND SOCIAL PSYCHOLOGY REVIEW | 1088-8683 | 1532-7957 | PSYCHOLOGY, SOCIAL | SSCI | Q1 | 99.4 | 1/77 | 14.6 |
+| Personality Disorders-Theory Research and Treatment | 1949-2715 | 1949-2723 | PSYCHOLOGY, CLINICAL | SSCI | Q1 | 84.0 | 30/184 | 3.6 |
+| Personalized Medicine | 1741-0541 | 1744-828X | PHARMACOLOGY &amp; PHARMACY | SCIE | Q4 | 13.9 | 307/356 | 1.2 |
+| Personalized Medicine in Psychiatry | 2468-1717 | 2468-1725 | NEUROSCIENCES | ESCI | Q3 | 25.6 | 246/330 | 2.1 |
+| Personalized Medicine in Psychiatry | 2468-1717 | 2468-1725 | PSYCHIATRY | ESCI | Q3 | 42.2 | 170/293 | 2.1 |
+| PERSONNEL PSYCHOLOGY | 0031-5826 | 1744-6570 | MANAGEMENT | SSCI | Q1 | 96.4 | 16/426 | 10.8 |
+| PERSONNEL PSYCHOLOGY | 0031-5826 | 1744-6570 | PSYCHOLOGY, APPLIED | SSCI | Q1 | 98.7 | 2/115 | 10.8 |
+| PERSONNEL REVIEW | 0048-3486 | 1758-6933 | INDUSTRIAL RELATIONS &amp; LABOR | SSCI | Q1 | 93.5 | 4/54 | 5.1 |
+| PERSONNEL REVIEW | 0048-3486 | 1758-6933 | MANAGEMENT | SSCI | Q1 | 75.5 | 105/426 | 5.1 |
+| PERSONNEL REVIEW | 0048-3486 | 1758-6933 | PSYCHOLOGY, APPLIED | SSCI | Q1 | 86.5 | 16/115 | 5.1 |
+| PERSOONIA | 0031-5850 | N/A | MYCOLOGY | SCIE | Q1 | 89.4 | 4/33 | 9.5 |
+| Perspectiva Educacional | 0718-9729 | 0718-9729 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 24.1 | 577/760 | 0.6 |
+| Perspectiva Geografica | 0123-3769 | 2500-8684 | GEOGRAPHY | ESCI | Q4 | 12.9 | 152/174 | 0.2 |
+| Perspectiva Teologica | 0102-4469 | 2176-8757 | RELIGION | ESCI | N/A | N/A | N/A | 0.2 |
+| Perspectivas de la Comunicacion | 0718-4867 | 0718-4867 | COMMUNICATION | ESCI | Q4 | 9.5 | 206/227 | 0.2 |
+| Perspectivas em Ciencia da Informacao | 1413-9936 | 1981-5344 | INFORMATION SCIENCE &amp; LIBRARY SCIENCE | ESCI | Q4 | 21.2 | 136/172 | 0.4 |
+| Perspectivas em Dialogo-Revista de Educacao e Sociedade | 2358-1840 | 2358-1840 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 6.8 | 709/760 | 0.1 |
+| Perspective-Actualite en Histoire de L Art | 1777-7852 | 1777-7852 | ART | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| PERSPECTIVES IN BIOLOGY AND MEDICINE | 0031-5982 | 1529-8795 | HISTORY &amp; PHILOSOPHY OF SCIENCE | SCIE | Q2 | 58.1 | 47/111 | 0.7 |
+| PERSPECTIVES IN BIOLOGY AND MEDICINE | 0031-5982 | 1529-8795 | MEDICINE, RESEARCH &amp; EXPERIMENTAL | SCIE | Q4 | 11.3 | 170/191 | 0.7 |
+| Perspectives in Ecology and Conservation | 2530-0644 | 2530-0644 | BIODIVERSITY CONSERVATION | SCIE | Q1 | 85.1 | 12/77 | 5.0 |
+| PERSPECTIVES IN PLANT ECOLOGY EVOLUTION AND SYSTEMATICS | 1433-8319 | 1433-8319 | ECOLOGY | SCIE | Q2 | 50.5 | 102/205 | 2.5 |
+| PERSPECTIVES IN PLANT ECOLOGY EVOLUTION AND SYSTEMATICS | 1433-8319 | 1433-8319 | PLANT SCIENCES | SCIE | Q2 | 59.1 | 117/285 | 2.5 |
+| PERSPECTIVES IN PSYCHIATRIC CARE | 0031-5990 | 1744-6163 | NURSING | SCIE, SSCI | Q2 | 60.1 | 78/194 | 2.1 |
+| PERSPECTIVES IN PSYCHIATRIC CARE | 0031-5990 | 1744-6163 | PSYCHIATRY | SCIE, SSCI | Q3 | 42.2 | 170/293 | 2.1 |
+| Perspectives in Public Health | 1757-9139 | 1757-9147 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SSCI | Q2 | 52.9 | 209/443 | 2.3 |
+| Perspectives Medievales-Revue d'epistemologie des Langues et Litteratures du Moyen Age | 2103-6527 | 2262-5534 | MEDIEVAL &amp; RENAISSANCE STUDIES | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| Perspectives on Behavior Science | 2520-8969 | 2520-8977 | PSYCHOLOGY, CLINICAL | SSCI | Q2 | 51.9 | 89/184 | 2.0 |
+| Perspectives on Global Development and Technology | 1569-1500 | 1569-1497 | DEVELOPMENT STUDIES | ESCI | Q4 | 8.3 | 61/66 | 0.6 |
+| Perspectives on Medical Education | 2212-2761 | 2212-277X | EDUCATION, SCIENTIFIC DISCIPLINES | SCIE | Q1 | 81.5 | 17/89 | 3.5 |
+| Perspectives on Medical Education | 2212-2761 | 2212-277X | HEALTH CARE SCIENCES &amp; SERVICES | SCIE | Q2 | 72.4 | 54/194 | 3.5 |
+| Perspectives on Politics | 1537-5927 | 1541-0986 | POLITICAL SCIENCE | SSCI | Q1 | 86.6 | 45/332 | 3.5 |
+| Perspectives on Psychological Science | 1745-6916 | 1745-6924 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 97.1 | 7/222 | 9.5 |
+| Perspectives on Public Management and Governance | 2398-4910 | 2398-4929 | PUBLIC ADMINISTRATION | ESCI | Q1 | 76.8 | 23/97 | 3.3 |
+| Perspectives on Science and Christian Faith | 0892-2675 | 0892-2675 | RELIGION | ESCI | N/A | N/A | N/A | 1.4 |
+| PERSPECTIVES ON SEXUAL AND REPRODUCTIVE HEALTH | 1538-6341 | 1931-2393 | DEMOGRAPHY | SSCI | Q1 | 87.3 | 7/51 | 3.1 |
+| PERSPECTIVES ON SEXUAL AND REPRODUCTIVE HEALTH | 1538-6341 | 1931-2393 | FAMILY STUDIES | SSCI | Q1 | 91.7 | 6/66 | 3.1 |
+| Perspectives-Studies in Translation Theory and Practice | 0907-676X | 1747-6623 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 1.2 |
+| Perspectives-Studies in Translation Theory and Practice | 0907-676X | 1747-6623 | LINGUISTICS | SSCI | Q2 | 55.3 | 140/312 | 1.2 |
+| Pertanika Journal of Science and Technology | 0128-7680 | 0128-7680 | MULTIDISCIPLINARY SCIENCES | ESCI | Q3 | 38.9 | 86/140 | 1.1 |
+| Pertanika Journal of Social Science and Humanities | 0128-7702 | 2231-8534 | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q3 | 34.7 | 180/275 | 0.6 |
+| PERTANIKA JOURNAL OF TROPICAL AGRICULTURAL SCIENCE | 1511-3701 | 2231-8542 | AGRICULTURE, MULTIDISCIPLINARY | ESCI | Q3 | 27.9 | 69/95 | 0.6 |
+| Pervasive and Mobile Computing | 1574-1192 | 1873-1589 | COMPUTER SCIENCE, INFORMATION SYSTEMS | SCIE | Q2 | 60.0 | 107/266 | 3.9 |
+| Pervasive and Mobile Computing | 1574-1192 | 1873-1589 | TELECOMMUNICATIONS | SCIE | Q2 | 57.1 | 55/127 | 3.9 |
+| PESQUISA AGROPECUARIA BRASILEIRA | 0100-204X | 1678-3921 | AGRICULTURE, MULTIDISCIPLINARY | SCIE | Q3 | 27.9 | 69/95 | 0.6 |
+| Pesquisa Agropecuaria Tropical | 1517-6398 | 1983-4063 | AGRICULTURE, MULTIDISCIPLINARY | ESCI | Q3 | 47.9 | 50/95 | 1.3 |
+| Pesquisa Brasileira em Odontopediatria e Clinica Integrada | 1519-0501 | 1983-4632 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | ESCI | Q4 | 11.8 | 146/165 | 0.5 |
+| PESQUISA VETERINARIA BRASILEIRA | 0100-736X | 1678-5150 | VETERINARY SCIENCES | SCIE | Q3 | 26.2 | 126/170 | 0.8 |
+| PEST MANAGEMENT SCIENCE | 1526-498X | 1526-4998 | AGRONOMY | SCIE | Q1 | 87.6 | 17/133 | 4.2 |
+| PEST MANAGEMENT SCIENCE | 1526-498X | 1526-4998 | ENTOMOLOGY | SCIE | Q1 | 93.2 | 8/110 | 4.2 |
+| Pesticide Biochemistry and Physiology | 0048-3575 | 1095-9939 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 72.1 | 92/328 | 4.8 |
+| Pesticide Biochemistry and Physiology | 0048-3575 | 1095-9939 | ENTOMOLOGY | SCIE | Q1 | 97.7 | 3/110 | 4.8 |
+| Pesticide Biochemistry and Physiology | 0048-3575 | 1095-9939 | PHYSIOLOGY | SCIE | Q1 | 86.0 | 13/89 | 4.8 |
+| PET Clinics | 1556-8598 | 1559-7814 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | ESCI | Q2 | 68.0 | 70/217 | 3.1 |
+| Petroleum | 2405-6561 | 2405-5816 | ENERGY &amp; FUELS | ESCI | Q2 | 53.1 | 90/191 | 5.5 |
+| Petroleum | 2405-6561 | 2405-5816 | ENGINEERING, CHEMICAL | ESCI | Q2 | 71.9 | 52/183 | 5.5 |
+| Petroleum | 2405-6561 | 2405-5816 | ENGINEERING, PETROLEUM | ESCI | Q1 | 88.6 | 3/22 | 5.5 |
+| PETROLEUM CHEMISTRY | 0965-5441 | 1555-6239 | CHEMISTRY, ORGANIC | SCIE | Q3 | 26.7 | 43/58 | 1.1 |
+| PETROLEUM CHEMISTRY | 0965-5441 | 1555-6239 | CHEMISTRY, PHYSICAL | SCIE | Q4 | 5.5 | 181/191 | 1.1 |
+| PETROLEUM CHEMISTRY | 0965-5441 | 1555-6239 | ENERGY &amp; FUELS | SCIE | Q4 | 8.6 | 175/191 | 1.1 |
+| PETROLEUM CHEMISTRY | 0965-5441 | 1555-6239 | ENGINEERING, CHEMICAL | SCIE | Q4 | 14.5 | 157/183 | 1.1 |
+| PETROLEUM CHEMISTRY | 0965-5441 | 1555-6239 | ENGINEERING, PETROLEUM | SCIE | Q3 | 43.2 | 13/22 | 1.1 |
+| Petroleum Exploration and Development | 2096-4803 | 1876-3804 | ENERGY &amp; FUELS | SCIE | Q1 | 85.1 | 29/191 | 10.7 |
+| Petroleum Exploration and Development | 2096-4803 | 1876-3804 | ENGINEERING, PETROLEUM | SCIE | Q1 | 97.7 | 1/22 | 10.7 |
+| Petroleum Exploration and Development | 2096-4803 | 1876-3804 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q1 | 96.3 | 10/259 | 10.7 |
+| PETROLEUM GEOSCIENCE | 1354-0793 | 2041-496X | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q3 | 32.2 | 176/259 | 1.6 |
+| Petroleum Research | 2096-2495 | 2524-1729 | ENERGY &amp; FUELS | ESCI | Q3 | 35.3 | 124/191 | 3.8 |
+| Petroleum Research | 2096-2495 | 2524-1729 | ENGINEERING, PETROLEUM | ESCI | Q2 | 65.9 | 8/22 | 3.8 |
+| Petroleum Science | 1672-5107 | 1995-8226 | ENERGY &amp; FUELS | SCIE | Q2 | 65.7 | 66/191 | 6.4 |
+| Petroleum Science | 1672-5107 | 1995-8226 | ENGINEERING, PETROLEUM | SCIE | Q1 | 93.2 | 2/22 | 6.4 |
+| PETROLEUM SCIENCE AND TECHNOLOGY | 1091-6466 | 1532-2459 | ENERGY &amp; FUELS | SCIE | Q4 | 10.2 | 172/191 | 1.3 |
+| PETROLEUM SCIENCE AND TECHNOLOGY | 1091-6466 | 1532-2459 | ENGINEERING, CHEMICAL | SCIE | Q4 | 20.5 | 146/183 | 1.3 |
+| PETROLEUM SCIENCE AND TECHNOLOGY | 1091-6466 | 1532-2459 | ENGINEERING, PETROLEUM | SCIE | Q3 | 47.7 | 12/22 | 1.3 |
+| PETROLOGY | 0869-5911 | 1556-2085 | GEOCHEMISTRY &amp; GEOPHYSICS | SCIE | Q4 | 20.9 | 82/103 | 1.0 |
+| PETROLOGY | 0869-5911 | 1556-2085 | MINERALOGY | SCIE | Q4 | 18.3 | 25/30 | 1.0 |
+| Petrophysics | 1529-9074 | 1529-9074 | ENGINEERING, PETROLEUM | SCIE | Q3 | 43.2 | 13/22 | 1.1 |
+| Petrophysics | 1529-9074 | 1529-9074 | GEOCHEMISTRY &amp; GEOPHYSICS | SCIE | Q4 | 23.8 | 79/103 | 1.1 |
+| PFERDEHEILKUNDE | 0177-7726 | N/A | VETERINARY SCIENCES | SCIE | Q4 | 3.2 | 165/170 | 0.2 |
+| PFG-Journal of Photogrammetry Remote Sensing and Geoinformation Science | 2512-2789 | 2512-2819 | IMAGING SCIENCE &amp; PHOTOGRAPHIC TECHNOLOGY | SCIE | Q3 | 47.4 | 21/39 | 3.1 |
+| PFG-Journal of Photogrammetry Remote Sensing and Geoinformation Science | 2512-2789 | 2512-2819 | REMOTE SENSING | SCIE | Q3 | 47.7 | 35/66 | 3.1 |
+| Pflege | 1012-5302 | 1664-283X | NURSING | SCIE, SSCI | Q4 | 10.1 | 175/194 | 0.6 |
+| PFLUGERS ARCHIV-EUROPEAN JOURNAL OF PHYSIOLOGY | 0031-6768 | 1432-2013 | PHYSIOLOGY | SCIE | Q2 | 70.2 | 27/89 | 3.2 |
+| PHAGE-Therapy Applications and Research | N/A | 2641-6549 | MICROBIOLOGY | ESCI | Q3 | 32.0 | 114/167 | 2.5 |
+| PHAGE-Therapy Applications and Research | N/A | 2641-6549 | VIROLOGY | ESCI | Q3 | 44.3 | 25/44 | 2.5 |
+| Phainomena | 1318-3362 | 2232-6650 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.3 |
+| Phares-Revue Philosophique Etudiante de l Universite Laval | 1496-8533 | 1496-8533 | PHILOSOPHY | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| PHARMACEUTICAL BIOLOGY | 1388-0209 | 1744-5116 | MEDICAL LABORATORY TECHNOLOGY | SCIE | Q1 | 86.4 | 5/33 | 6.0 |
+| PHARMACEUTICAL BIOLOGY | 1388-0209 | 1744-5116 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q1 | 87.2 | 46/356 | 6.0 |
+| PHARMACEUTICAL BIOLOGY | 1388-0209 | 1744-5116 | PLANT SCIENCES | SCIE | Q1 | 88.9 | 32/285 | 6.0 |
+| Pharmaceutical Care Espana | 1139-6202 | 1139-6202 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q4 | 2.4 | 348/356 | 0.4 |
+| PHARMACEUTICAL CHEMISTRY JOURNAL | 0091-150X | 1573-9031 | CHEMISTRY, MEDICINAL | SCIE | Q4 | 2.1 | 71/72 | 0.8 |
+| PHARMACEUTICAL CHEMISTRY JOURNAL | 0091-150X | 1573-9031 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q4 | 7.7 | 329/356 | 0.8 |
+| PHARMACEUTICAL DEVELOPMENT AND TECHNOLOGY | 1083-7450 | 1097-9867 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q2 | 51.5 | 173/356 | 2.9 |
+| Pharmaceutical Medicine | 1178-2595 | 1179-1993 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q1 | 78.2 | 78/356 | 4.7 |
+| PHARMACEUTICAL RESEARCH | 0724-8741 | 1573-904X | CHEMISTRY, MULTIDISCIPLINARY | SCIE | Q2 | 60.2 | 100/250 | 4.1 |
+| PHARMACEUTICAL RESEARCH | 0724-8741 | 1573-904X | PHARMACOLOGY &amp; PHARMACY | SCIE | Q2 | 70.4 | 106/356 | 4.1 |
+| Pharmaceutical Sciences | 1735-403X | 2383-2886 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q3 | 27.7 | 258/356 | 1.8 |
+| PHARMACEUTICAL STATISTICS | 1539-1604 | 1539-1612 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q4 | 19.8 | 286/356 | 1.5 |
+| PHARMACEUTICAL STATISTICS | 1539-1604 | 1539-1612 | STATISTICS &amp; PROBABILITY | SCIE | Q2 | 59.7 | 69/170 | 1.5 |
+| Pharmaceuticals | N/A | 1424-8247 | CHEMISTRY, MEDICINAL | SCIE | Q1 | 78.5 | 16/72 | 5.7 |
+| Pharmaceuticals | N/A | 1424-8247 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q1 | 85.5 | 52/356 | 5.7 |
+| Pharmaceutics | N/A | 1999-4923 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q1 | 90.6 | 34/356 | 6.9 |
+| PHARMACIA | 0428-0296 | 2603-557X | PHARMACOLOGY &amp; PHARMACY | ESCI | Q4 | 19.8 | 286/356 | 1.5 |
+| PHARMACOECONOMICS | 1170-7690 | 1179-2027 | ECONOMICS | SSCI | Q1 | 90.2 | 62/626 | 4.7 |
+| PHARMACOECONOMICS | 1170-7690 | 1179-2027 | HEALTH CARE SCIENCES &amp; SERVICES | SCIE | Q1 | 85.3 | 29/194 | 4.7 |
+| PHARMACOECONOMICS | 1170-7690 | 1179-2027 | HEALTH POLICY &amp; SERVICES | SSCI | Q1 | 93.2 | 9/125 | 4.7 |
+| PHARMACOECONOMICS | 1170-7690 | 1179-2027 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q1 | 78.2 | 78/356 | 4.7 |
+| Pharmacoeconomics-Open | 2509-4262 | 2509-4254 | ECONOMICS | ESCI | Q2 | 68.8 | 196/626 | 2.4 |
+| Pharmacoeconomics-Open | 2509-4262 | 2509-4254 | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q2 | 50.3 | 97/194 | 2.4 |
+| Pharmacoeconomics-Open | 2509-4262 | 2509-4254 | HEALTH POLICY &amp; SERVICES | ESCI | Q2 | 55.6 | 56/125 | 2.4 |
+| Pharmacoeconomics-Open | 2509-4262 | 2509-4254 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q3 | 39.7 | 215/356 | 2.4 |
+| Pharmacoepidemiology | N/A | 2813-0618 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q4 | 22.6 | 276/356 | 1.6 |
+| PHARMACOEPIDEMIOLOGY AND DRUG SAFETY | 1053-8569 | 1099-1557 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q3 | 45.4 | 195/356 | 2.6 |
+| PHARMACOEPIDEMIOLOGY AND DRUG SAFETY | 1053-8569 | 1099-1557 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q2 | 61.1 | 173/443 | 2.6 |
+| Pharmacogenetics and Genomics | 1744-6872 | 1744-6880 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q4 | 14.2 | 155/180 | 1.6 |
+| Pharmacogenetics and Genomics | 1744-6872 | 1744-6880 | GENETICS &amp; HEREDITY | SCIE | Q4 | 21.6 | 151/192 | 1.6 |
+| Pharmacogenetics and Genomics | 1744-6872 | 1744-6880 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q4 | 22.6 | 276/356 | 1.6 |
+| PHARMACOGENOMICS | 1462-2416 | 1744-8042 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q4 | 22.6 | 276/356 | 1.6 |
+| Pharmacogenomics &amp; Personalized Medicine | N/A | 1178-7066 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q3 | 39.7 | 215/356 | 2.4 |
+| PHARMACOGENOMICS JOURNAL | 1470-269X | 1473-1150 | GENETICS &amp; HEREDITY | SCIE | Q2 | 55.5 | 86/192 | 2.8 |
+| PHARMACOGENOMICS JOURNAL | 1470-269X | 1473-1150 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q3 | 49.3 | 181/356 | 2.8 |
+| Pharmacognosy Magazine | 0973-1296 | 0976-4062 | CHEMISTRY, MEDICINAL | SCIE | Q4 | 3.5 | 70/72 | 1.0 |
+| Pharmacognosy Research | 0974-8490 | 0976-4836 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q4 | 10.0 | 321/356 | 0.9 |
+| Pharmacological Reports | 1734-1140 | 2299-5684 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q2 | 74.9 | 90/356 | 4.5 |
+| PHARMACOLOGICAL RESEARCH | 1043-6618 | 1096-1186 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q1 | 96.5 | 13/356 | 12.2 |
+| PHARMACOLOGICAL REVIEWS | 0031-6997 | 1521-0081 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q1 | 98.7 | 5/356 | 20.3 |
+| PHARMACOLOGY | 0031-7012 | 1423-0313 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q3 | 49.3 | 181/356 | 2.8 |
+| PHARMACOLOGY &amp; THERAPEUTICS | 0163-7258 | 1879-016X | PHARMACOLOGY &amp; PHARMACY | SCIE | Q1 | 97.3 | 10/356 | 13.5 |
+| PHARMACOLOGY BIOCHEMISTRY AND BEHAVIOR | 0091-3057 | 1873-5177 | BEHAVIORAL SCIENCES | SCIE | Q2 | 58.8 | 24/57 | 2.4 |
+| PHARMACOLOGY BIOCHEMISTRY AND BEHAVIOR | 0091-3057 | 1873-5177 | NEUROSCIENCES | SCIE | Q3 | 32.0 | 225/330 | 2.4 |
+| PHARMACOLOGY BIOCHEMISTRY AND BEHAVIOR | 0091-3057 | 1873-5177 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q3 | 39.7 | 215/356 | 2.4 |
+| Pharmacology Research &amp; Perspectives | 2052-1707 | 2052-1707 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q3 | 45.4 | 195/356 | 2.6 |
+| PHARMACOPSYCHIATRY | 0176-3679 | 1439-0795 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q3 | 36.7 | 226/356 | 2.3 |
+| PHARMACOPSYCHIATRY | 0176-3679 | 1439-0795 | PSYCHIATRY | SCIE | Q3 | 45.9 | 159/293 | 2.3 |
+| PHARMACOTHERAPY | 0277-0008 | 1875-9114 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q2 | 69.5 | 109/356 | 4.0 |
+| Pharmacy | N/A | 2226-4787 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q3 | 35.3 | 231/356 | 2.2 |
+| Pharmacy &amp; Pharmacology-Farmatsiya i Farmakologiya | 2307-9266 | 2413-2241 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q4 | 1.5 | 351/356 | 0.3 |
+| PHARMACY EDUCATION | 1560-2214 | 1477-2701 | EDUCATION, SCIENTIFIC DISCIPLINES | ESCI | Q4 | 15.2 | 76/89 | 0.5 |
+| Pharmacy Practice-Granada | 1885-642X | 1886-3655 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q4 | 6.6 | 333/356 | 0.7 |
+| PharmaNutrition | 2213-4344 | 2213-4344 | NUTRITION &amp; DIETETICS | ESCI | Q3 | 46.1 | 62/114 | 2.9 |
+| PharmaNutrition | 2213-4344 | 2213-4344 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q2 | 51.5 | 173/356 | 2.9 |
+| PHARMAZIE | 0031-7144 | 0031-7144 | CHEMISTRY, MEDICINAL | SCIE | Q4 | 0.7 | 72/72 | 0.7 |
+| PHARMAZIE | 0031-7144 | 0031-7144 | CHEMISTRY, MULTIDISCIPLINARY | SCIE | Q4 | 13.0 | 218/250 | 0.7 |
+| PHARMAZIE | 0031-7144 | 0031-7144 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q4 | 6.6 | 333/356 | 0.7 |
+| PHASE TRANSITIONS | 0141-1594 | 1029-0338 | CRYSTALLOGRAPHY | SCIE | Q3 | 37.1 | 20/31 | 1.3 |
+| PHASE TRANSITIONS | 0141-1594 | 1029-0338 | PHYSICS, CONDENSED MATTER | SCIE | Q4 | 19.1 | 66/81 | 1.3 |
+| Phenomenology &amp; Practice | 1913-4711 | 1913-4711 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.3 |
+| Phenomenology and the Cognitive Sciences | 1568-7759 | 1572-8676 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 1.8 |
+| Phenomics | 2730-583X | 2730-5848 | GENETICS &amp; HEREDITY | ESCI | Q1 | 83.1 | 33/192 | 5.5 |
+| PHI DELTA KAPPAN | 0031-7217 | 1940-6487 | EDUCATION &amp; EDUCATIONAL RESEARCH | SSCI | Q3 | 26.9 | 556/760 | 0.7 |
+| PHILIPPINE AGRICULTURAL SCIENTIST | 1655-9711 | 3082-5547 | AGRICULTURE, MULTIDISCIPLINARY | SCIE | Q4 | 20.5 | 76/95 | 0.5 |
+| Philippine Journal of Crop Science | 0115-463X | N/A | AGRONOMY | SCIE | Q4 | 1.9 | 131/133 | 0.2 |
+| Philippine Political Science Journal | 0115-4451 | 2165-025X | AREA STUDIES | ESCI | Q3 | 30.2 | 129/184 | 0.4 |
+| Philippine Political Science Journal | 0115-4451 | 2165-025X | POLITICAL SCIENCE | ESCI | Q4 | 19.1 | 269/332 | 0.4 |
+| Philippine Studies-Historical and Ethnographic Viewpoints | 2244-1093 | 2244-1638 | HISTORY | ESCI | Q1 | 78.4 | 120/553 | 0.5 |
+| Philippiniana Sacra | 0115-9577 | 2651-7418 | RELIGION | ESCI | N/A | N/A | N/A | 0.2 |
+| Philobiblon-Transylvanian Journal of Multidisciplinary Research in Humanities | 1224-7448 | 2247-8442 | HUMANITIES, MULTIDISCIPLINARY | ESCI | N/A | N/A | N/A | 0.1 |
+| Philologia Classica | 0202-2532 | 2618-6969 | CLASSICS | ESCI | N/A | N/A | N/A | 0.1 |
+| Philologia Hispalensis | 1132-0265 | 2253-8321 | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | 0.5 |
+| Philologia Hispalensis | 1132-0265 | 2253-8321 | LINGUISTICS | ESCI | Q3 | 26.1 | 231/312 | 0.5 |
+| Philologia Hispalensis | 1132-0265 | 2253-8321 | LITERATURE | ESCI | N/A | N/A | N/A | 0.5 |
+| Philologica Canariensia | 1136-3169 | 2386-8635 | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | 0.2 |
+| Philologica Jassyensia | 1841-5377 | 2247-8353 | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| Philological Class | 2071-2405 | 2071-2405 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 2.0 | 745/760 | &lt;0.1 |
+| Philological Encounters | 2451-9189 | 2451-9197 | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | 0.3 |
+| Philological Encounters | 2451-9189 | 2451-9197 | LITERATURE | ESCI | N/A | N/A | N/A | 0.3 |
+| PHILOLOGICAL QUARTERLY | 0031-7977 | N/A | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| PHILOLOGICAL QUARTERLY | 0031-7977 | N/A | LITERATURE | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| Philologus | 0031-7985 | 2196-7008 | CLASSICS | AHCI | N/A | N/A | N/A | 0.1 |
+| Philomusica | 1826-9001 | 1826-9001 | MUSIC | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| Philosophers Imprint | 1533-628X | N/A | PHILOSOPHY | AHCI | N/A | N/A | N/A | 2.1 |
+| PHILOSOPHIA | 0048-3893 | 1574-9274 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.4 |
+| Philosophia Africana | 1539-8250 | 1944-7914 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.1 |
+| Philosophia Mathematica | 0031-8019 | 1744-6406 | HISTORY &amp; PHILOSOPHY OF SCIENCE | SCIE | Q2 | 72.5 | 31/111 | 0.9 |
+| Philosophia Mathematica | 0031-8019 | 1744-6406 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.9 |
+| PhiloSOPHIA-A Journal of Continental Feminism | 2155-0891 | 2155-0905 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.1 |
+| Philosophia-International Journal of Philosophy | 2244-1875 | 2244-1883 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.4 |
+| Philosophical Explorations | 1386-9795 | 1741-5918 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 1.2 |
+| PHILOSOPHICAL FORUM | 0031-806X | 1467-9191 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.5 |
+| Philosophical Inquiries | 2281-8618 | 2282-0248 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.1 |
+| PHILOSOPHICAL INVESTIGATIONS | 0190-0536 | 1467-9205 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.5 |
+| Philosophical Issues | 1533-6077 | 1758-2237 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.7 |
+| PHILOSOPHICAL MAGAZINE | 1478-6435 | 1478-6443 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q4 | 14.3 | 405/472 | 1.3 |
+| PHILOSOPHICAL MAGAZINE | 1478-6435 | 1478-6443 | METALLURGY &amp; METALLURGICAL ENGINEERING | SCIE | Q3 | 32.5 | 66/97 | 1.3 |
+| PHILOSOPHICAL MAGAZINE | 1478-6435 | 1478-6443 | PHYSICS, APPLIED | SCIE | Q4 | 17.0 | 159/191 | 1.3 |
+| PHILOSOPHICAL MAGAZINE | 1478-6435 | 1478-6443 | PHYSICS, CONDENSED MATTER | SCIE | Q4 | 19.1 | 66/81 | 1.3 |
+| PHILOSOPHICAL MAGAZINE LETTERS | 0950-0839 | 1362-3036 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q4 | 21.7 | 370/472 | 1.9 |
+| PHILOSOPHICAL MAGAZINE LETTERS | 0950-0839 | 1362-3036 | METALLURGY &amp; METALLURGICAL ENGINEERING | SCIE | Q3 | 47.9 | 51/97 | 1.9 |
+| PHILOSOPHICAL MAGAZINE LETTERS | 0950-0839 | 1362-3036 | PHYSICS, APPLIED | SCIE | Q3 | 28.0 | 138/191 | 1.9 |
+| PHILOSOPHICAL MAGAZINE LETTERS | 0950-0839 | 1362-3036 | PHYSICS, CONDENSED MATTER | SCIE | Q3 | 31.5 | 56/81 | 1.9 |
+| Philosophical Papers | 0556-8641 | 1996-8523 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 3.6 |
+| Philosophical Perspectives | 1520-8583 | 1758-2245 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 3.9 |
+| PHILOSOPHICAL PSYCHOLOGY | 0951-5089 | 1465-394X | ETHICS | SSCI | Q2 | 58.3 | 33/78 | 1.7 |
+| PHILOSOPHICAL PSYCHOLOGY | 0951-5089 | 1465-394X | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 51.1 | 109/222 | 1.7 |
+| PHILOSOPHICAL QUARTERLY | 0031-8094 | 1467-9213 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 1.3 |
+| PHILOSOPHICAL REVIEW | 0031-8108 | 1558-1470 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 3.9 |
+| PHILOSOPHICAL STUDIES | 0031-8116 | 1573-0883 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 1.4 |
+| PHILOSOPHICAL TRANSACTIONS OF THE ROYAL SOCIETY A-MATHEMATICAL PHYSICAL AND ENGINEERING SCIENCES | 1364-503X | 1471-2962 | MULTIDISCIPLINARY SCIENCES | SCIE | Q1 | 77.5 | 32/140 | 3.7 |
+| PHILOSOPHICAL TRANSACTIONS OF THE ROYAL SOCIETY B-BIOLOGICAL SCIENCES | 0962-8436 | 1471-2970 | BIOLOGY | SCIE | Q1 | 87.3 | 14/106 | 5.3 |
+| Philosophies | N/A | 2409-9287 | HISTORY &amp; PHILOSOPHY OF SCIENCE | ESCI | Q2 | 58.1 | 47/111 | 0.7 |
+| Philosophies | N/A | 2409-9287 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.7 |
+| Philosophiques | 0316-2923 | 1492-1391 | PHILOSOPHY | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| PHILOSOPHISCHE RUNDSCHAU | 0031-8159 | 1868-7261 | PHILOSOPHY | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| PHILOSOPHISCHES JAHRBUCH | 0031-8183 | 0031-8183 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.3 |
+| PHILOSOPHY | 0031-8191 | 1469-817X | PHILOSOPHY | AHCI | N/A | N/A | N/A | 1.1 |
+| PHILOSOPHY &amp; PUBLIC AFFAIRS | 0048-3915 | 1088-4963 | ETHICS | SSCI | Q2 | 68.6 | 25/78 | 2.2 |
+| PHILOSOPHY &amp; PUBLIC AFFAIRS | 0048-3915 | 1088-4963 | POLITICAL SCIENCE | SSCI | Q2 | 70.6 | 98/332 | 2.2 |
+| PHILOSOPHY &amp; SOCIAL CRITICISM | 0191-4537 | 1461-734X | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.7 |
+| Philosophy and Cosmology-Filosofiya i Kosmologiya | 2307-3705 | 2518-1866 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.4 |
+| PHILOSOPHY AND LITERATURE | 0190-0013 | 1086-329X | LITERARY THEORY &amp; CRITICISM | AHCI | N/A | N/A | N/A | 0.1 |
+| PHILOSOPHY AND LITERATURE | 0190-0013 | 1086-329X | LITERATURE | AHCI | N/A | N/A | N/A | 0.1 |
+| PHILOSOPHY AND PHENOMENOLOGICAL RESEARCH | 0031-8205 | 1933-1592 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 1.6 |
+| PHILOSOPHY AND RHETORIC | 0031-8213 | 1527-2079 | LITERATURE | AHCI | N/A | N/A | N/A | 0.3 |
+| PHILOSOPHY AND RHETORIC | 0031-8213 | 1527-2079 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.3 |
+| Philosophy and Society-Filozofija i Drustvo | 0353-5738 | 2334-8577 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.2 |
+| Philosophy Compass | N/A | 1747-9991 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 2.1 |
+| PHILOSOPHY EAST &amp; WEST | 0031-8221 | 1529-1898 | ASIAN STUDIES | AHCI | N/A | N/A | N/A | 0.5 |
+| PHILOSOPHY EAST &amp; WEST | 0031-8221 | 1529-1898 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.5 |
+| Philosophy Ethics and Humanities in Medicine | 1747-5341 | 1747-5341 | ETHICS | SSCI | Q2 | 73.7 | 21/78 | 2.4 |
+| Philosophy Ethics and Humanities in Medicine | 1747-5341 | 1747-5341 | HISTORY &amp; PHILOSOPHY OF SCIENCE | AHCI, SCIE, SSCI | Q1 | 89.6 | 12/111 | 2.4 |
+| Philosophy Ethics and Humanities in Medicine | 1747-5341 | 1747-5341 | MEDICAL ETHICS | SCIE | Q2 | 56.8 | 10/22 | 2.4 |
+| Philosophy Ethics and Humanities in Medicine | 1747-5341 | 1747-5341 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 2.4 |
+| Philosophy of Management | 1740-3812 | 2052-9597 | MANAGEMENT | ESCI | Q4 | 21.7 | 334/426 | 1.3 |
+| Philosophy of Music Education Review | 1063-5734 | 1543-3412 | MUSIC | ESCI | N/A | N/A | N/A | 0.9 |
+| Philosophy of Photography | 2040-3682 | 2040-3690 | ART | ESCI | N/A | N/A | N/A | 0.2 |
+| PHILOSOPHY OF SCIENCE | 0031-8248 | 1539-767X | HISTORY &amp; PHILOSOPHY OF SCIENCE | AHCI, SCIE, SSCI | Q1 | 85.1 | 17/111 | 1.7 |
+| PHILOSOPHY OF THE SOCIAL SCIENCES | 0048-3931 | 1552-7441 | ETHICS | SSCI | Q3 | 36.5 | 50/78 | 1.1 |
+| PHILOSOPHY OF THE SOCIAL SCIENCES | 0048-3931 | 1552-7441 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 1.1 |
+| Philosophy Psychiatry &amp; Psychology | 1071-6076 | 1086-3303 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 1.6 |
+| PHILOSOPHY TODAY | 0031-8256 | 2329-8596 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.2 |
+| PHLEBOLOGIE | 0939-978X | 2567-5826 | PERIPHERAL VASCULAR DISEASE | ESCI | Q4 | 5.5 | 95/100 | 0.3 |
+| PHLEBOLOGY | 0268-3555 | 1758-1125 | PERIPHERAL VASCULAR DISEASE | SCIE | Q4 | 20.5 | 80/100 | 1.2 |
+| Phlebolymphology | 1286-0107 | 1286-0107 | PERIPHERAL VASCULAR DISEASE | ESCI | Q4 | 1.5 | 99/100 | 0.1 |
+| PHOENIX-THE JOURNAL OF THE CLASSICAL ASSOCIATION OF CANADA | 0031-8299 | 1929-4883 | CLASSICS | AHCI | N/A | N/A | N/A | 0.1 |
+| PHONETICA | 0031-8388 | 1423-0321 | ACOUSTICS | SCIE | Q4 | 20.7 | 33/41 | 0.9 |
+| PHONETICA | 0031-8388 | 1423-0321 | AUDIOLOGY &amp; SPEECH-LANGUAGE PATHOLOGY | SCIE | Q4 | 12.9 | 31/35 | 0.9 |
+| PHONETICA | 0031-8388 | 1423-0321 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 0.9 |
+| PHONETICA | 0031-8388 | 1423-0321 | LINGUISTICS | SSCI | Q3 | 42.8 | 179/312 | 0.9 |
+| Phonology | 0952-6757 | 1469-8188 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 0.6 |
+| Phonology | 0952-6757 | 1469-8188 | LINGUISTICS | SSCI | Q3 | 29.6 | 220/312 | 0.6 |
+| PHOSPHORUS SULFUR AND SILICON AND THE RELATED ELEMENTS | 1042-6507 | 1563-5325 | CHEMISTRY, INORGANIC &amp; NUCLEAR | SCIE | Q4 | 16.7 | 38/45 | 1.3 |
+| PHOSPHORUS SULFUR AND SILICON AND THE RELATED ELEMENTS | 1042-6507 | 1563-5325 | CHEMISTRY, ORGANIC | SCIE | Q3 | 30.2 | 41/58 | 1.3 |
+| Photoacoustics | 2213-5979 | 2213-5979 | ENGINEERING, BIOMEDICAL | SCIE | Q1 | 83.5 | 22/130 | 6.9 |
+| Photoacoustics | 2213-5979 | 2213-5979 | INSTRUMENTS &amp; INSTRUMENTATION | SCIE | Q1 | 93.2 | 6/81 | 6.9 |
+| Photoacoustics | 2213-5979 | 2213-5979 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | SCIE | Q1 | 92.4 | 17/217 | 6.9 |
+| Photobiomodulation Photomedicine and Laser Surgery | N/A | 2578-5478 | SURGERY | SCIE | Q3 | 37.2 | 202/321 | 1.4 |
+| Photochem | N/A | 2673-7256 | CHEMISTRY, PHYSICAL | ESCI | Q3 | 33.2 | 128/191 | 2.8 |
+| PHOTOCHEMICAL &amp; PHOTOBIOLOGICAL SCIENCES | 1474-905X | 1474-9092 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 50.5 | 163/328 | 3.5 |
+| PHOTOCHEMICAL &amp; PHOTOBIOLOGICAL SCIENCES | 1474-905X | 1474-9092 | BIOPHYSICS | SCIE | Q2 | 71.0 | 24/81 | 3.5 |
+| PHOTOCHEMICAL &amp; PHOTOBIOLOGICAL SCIENCES | 1474-905X | 1474-9092 | CHEMISTRY, PHYSICAL | SCIE | Q3 | 45.8 | 104/191 | 3.5 |
+| PHOTOCHEMISTRY AND PHOTOBIOLOGY | 0031-8655 | 1751-1097 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q3 | 31.9 | 224/328 | 2.6 |
+| PHOTOCHEMISTRY AND PHOTOBIOLOGY | 0031-8655 | 1751-1097 | BIOPHYSICS | SCIE | Q3 | 46.3 | 44/81 | 2.6 |
+| PHOTODERMATOLOGY PHOTOIMMUNOLOGY &amp; PHOTOMEDICINE | 0905-4383 | 1600-0781 | DERMATOLOGY | SCIE | Q2 | 61.1 | 39/99 | 2.7 |
+| Photodiagnosis and Photodynamic Therapy | 1572-1000 | 1873-1597 | ONCOLOGY | SCIE | Q3 | 44.6 | 185/333 | 2.7 |
+| PHOTOGRAMMETRIC ENGINEERING AND REMOTE SENSING | 0099-1112 | 2374-8079 | GEOGRAPHY, PHYSICAL | SCIE | Q2 | 57.0 | 31/71 | 3.0 |
+| PHOTOGRAMMETRIC ENGINEERING AND REMOTE SENSING | 0099-1112 | 2374-8079 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q2 | 63.5 | 95/259 | 3.0 |
+| PHOTOGRAMMETRIC ENGINEERING AND REMOTE SENSING | 0099-1112 | 2374-8079 | IMAGING SCIENCE &amp; PHOTOGRAPHIC TECHNOLOGY | SCIE | Q3 | 44.9 | 22/39 | 3.0 |
+| PHOTOGRAMMETRIC ENGINEERING AND REMOTE SENSING | 0099-1112 | 2374-8079 | REMOTE SENSING | SCIE | Q3 | 46.2 | 36/66 | 3.0 |
+| PHOTOGRAMMETRIC RECORD | 0031-868X | 1477-9730 | GEOGRAPHY, PHYSICAL | SCIE | Q2 | 72.5 | 20/71 | 3.5 |
+| PHOTOGRAMMETRIC RECORD | 0031-868X | 1477-9730 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q2 | 68.9 | 81/259 | 3.5 |
+| PHOTOGRAMMETRIC RECORD | 0031-868X | 1477-9730 | IMAGING SCIENCE &amp; PHOTOGRAPHIC TECHNOLOGY | SCIE | Q2 | 52.6 | 19/39 | 3.5 |
+| PHOTOGRAMMETRIC RECORD | 0031-868X | 1477-9730 | REMOTE SENSING | SCIE | Q2 | 53.8 | 31/66 | 3.5 |
+| Photography and Culture | 1751-4517 | 1751-4525 | ART | AHCI | N/A | N/A | N/A | 0.1 |
+| PHOTONIC NETWORK COMMUNICATIONS | 1387-974X | 1572-8188 | COMPUTER SCIENCE, INFORMATION SYSTEMS | SCIE | Q4 | 24.6 | 201/266 | 1.5 |
+| PHOTONIC NETWORK COMMUNICATIONS | 1387-974X | 1572-8188 | OPTICS | SCIE | Q3 | 28.3 | 93/129 | 1.5 |
+| PHOTONIC NETWORK COMMUNICATIONS | 1387-974X | 1572-8188 | TELECOMMUNICATIONS | SCIE | Q4 | 16.9 | 106/127 | 1.5 |
+| Photonic Sensors | 1674-9251 | 2190-7439 | INSTRUMENTS &amp; INSTRUMENTATION | SCIE | Q1 | 78.4 | 18/81 | 4.6 |
+| Photonic Sensors | 1674-9251 | 2190-7439 | OPTICS | SCIE | Q1 | 77.1 | 30/129 | 4.6 |
+| Photonics | N/A | 2304-6732 | OPTICS | SCIE | Q3 | 46.1 | 70/129 | 2.1 |
+| Photonics and Nanostructures-Fundamentals and Applications | 1569-4410 | 1569-4429 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q3 | 47.6 | 248/472 | 3.5 |
+| Photonics and Nanostructures-Fundamentals and Applications | 1569-4410 | 1569-4429 | NANOSCIENCE &amp; NANOTECHNOLOGY | SCIE | Q3 | 40.9 | 88/148 | 3.5 |
+| Photonics and Nanostructures-Fundamentals and Applications | 1569-4410 | 1569-4429 | OPTICS | SCIE | Q2 | 66.3 | 44/129 | 3.5 |
+| Photonics and Nanostructures-Fundamentals and Applications | 1569-4410 | 1569-4429 | PHYSICS, APPLIED | SCIE | Q2 | 61.0 | 75/191 | 3.5 |
+| Photonics Letters of Poland | 2080-2242 | 2080-2242 | OPTICS | ESCI | Q4 | 10.5 | 116/129 | 0.8 |
+| Photonics Research | 2327-9125 | 2327-9125 | OPTICS | SCIE | Q1 | 88.0 | 16/129 | 7.1 |
+| PhotoniX | N/A | 2662-1991 | OPTICS | SCIE | Q1 | 94.2 | 8/129 | 18.0 |
+| PHOTOSYNTHESIS RESEARCH | 0166-8595 | 1573-5079 | PLANT SCIENCES | SCIE | Q2 | 74.9 | 72/285 | 3.8 |
+| PHOTOSYNTHETICA | 0300-3604 | 1573-9058 | PLANT SCIENCES | SCIE | Q2 | 50.7 | 141/285 | 2.0 |
+| PHRONESIS-A JOURNAL FOR ANCIENT PHILOSOPHY | 0031-8868 | 1568-5284 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.5 |
+| Phronimon | 1561-4018 | 2413-3086 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.8 |
+| PHYCOLOGIA | 0031-8884 | 2330-2968 | MARINE &amp; FRESHWATER BIOLOGY | SCIE | Q2 | 54.4 | 57/124 | 1.9 |
+| PHYCOLOGIA | 0031-8884 | 2330-2968 | PLANT SCIENCES | SCIE | Q3 | 49.3 | 145/285 | 1.9 |
+| PHYCOLOGICAL RESEARCH | 1322-0829 | 1440-1835 | MARINE &amp; FRESHWATER BIOLOGY | SCIE | Q3 | 44.0 | 70/124 | 1.5 |
+| Phycology | N/A | 2673-9410 | MARINE &amp; FRESHWATER BIOLOGY | ESCI | Q1 | 85.1 | 19/124 | 3.5 |
+| PHYLLOMEDUSA | 1519-1397 | 2316-9079 | ZOOLOGY | SCIE | Q4 | 19.4 | 148/183 | 0.7 |
+| Physchem | N/A | 2673-7167 | CHEMISTRY, PHYSICAL | ESCI | Q4 | 23.3 | 147/191 | 2.3 |
+| PHYSICA A-STATISTICAL MECHANICS AND ITS APPLICATIONS | 0378-4371 | 1873-2119 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q2 | 74.6 | 29/112 | 3.3 |
+| PHYSICA B-CONDENSED MATTER | 0921-4526 | 1873-2135 | PHYSICS, CONDENSED MATTER | SCIE | Q2 | 56.2 | 36/81 | 3.2 |
+| PHYSICA C-SUPERCONDUCTIVITY AND ITS APPLICATIONS | 0921-4534 | 1873-2143 | PHYSICS, APPLIED | SCIE | Q4 | 20.2 | 153/191 | 1.5 |
+| PHYSICA C-SUPERCONDUCTIVITY AND ITS APPLICATIONS | 0921-4534 | 1873-2143 | PHYSICS, CONDENSED MATTER | SCIE | Q4 | 24.1 | 62/81 | 1.5 |
+| PHYSICA D-NONLINEAR PHENOMENA | 0167-2789 | 1872-8022 | MATHEMATICS, APPLIED | SCIE | Q1 | 92.3 | 27/345 | 2.9 |
+| PHYSICA D-NONLINEAR PHENOMENA | 0167-2789 | 1872-8022 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q2 | 66.3 | 15/43 | 2.9 |
+| PHYSICA D-NONLINEAR PHENOMENA | 0167-2789 | 1872-8022 | PHYSICS, MATHEMATICAL | SCIE | Q1 | 86.1 | 9/61 | 2.9 |
+| PHYSICA D-NONLINEAR PHENOMENA | 0167-2789 | 1872-8022 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q2 | 71.0 | 33/112 | 2.9 |
+| PHYSICA E-LOW-DIMENSIONAL SYSTEMS &amp; NANOSTRUCTURES | 1386-9477 | 1873-1759 | NANOSCIENCE &amp; NANOTECHNOLOGY | SCIE | Q3 | 26.7 | 109/148 | 2.5 |
+| PHYSICA E-LOW-DIMENSIONAL SYSTEMS &amp; NANOSTRUCTURES | 1386-9477 | 1873-1759 | PHYSICS, CONDENSED MATTER | SCIE | Q3 | 45.1 | 45/81 | 2.5 |
+| Physica Medica-European Journal of Medical Physics | 1120-1797 | 1724-191X | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | SCIE | Q2 | 59.7 | 88/217 | 2.7 |
+| PHYSICA SCRIPTA | 0031-8949 | 1402-4896 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q2 | 63.8 | 41/112 | 2.6 |
+| PHYSICA STATUS SOLIDI A-APPLICATIONS AND MATERIALS SCIENCE | 1862-6300 | 1862-6319 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q4 | 22.8 | 365/472 | 2.0 |
+| PHYSICA STATUS SOLIDI A-APPLICATIONS AND MATERIALS SCIENCE | 1862-6300 | 1862-6319 | PHYSICS, APPLIED | SCIE | Q3 | 29.6 | 135/191 | 2.0 |
+| PHYSICA STATUS SOLIDI A-APPLICATIONS AND MATERIALS SCIENCE | 1862-6300 | 1862-6319 | PHYSICS, CONDENSED MATTER | SCIE | Q3 | 34.0 | 54/81 | 2.0 |
+| PHYSICA STATUS SOLIDI B-BASIC SOLID STATE PHYSICS | 0370-1972 | 1521-3951 | PHYSICS, CONDENSED MATTER | SCIE | Q3 | 26.5 | 60/81 | 1.7 |
+| Physica Status Solidi-Rapid Research Letters | 1862-6254 | 1862-6270 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q4 | 22.8 | 365/472 | 2.0 |
+| Physica Status Solidi-Rapid Research Letters | 1862-6254 | 1862-6270 | PHYSICS, APPLIED | SCIE | Q3 | 29.6 | 135/191 | 2.0 |
+| Physica Status Solidi-Rapid Research Letters | 1862-6254 | 1862-6270 | PHYSICS, CONDENSED MATTER | SCIE | Q3 | 34.0 | 54/81 | 2.0 |
+| PHYSICAL &amp; OCCUPATIONAL THERAPY IN GERIATRICS | 0270-3181 | 1541-3152 | REHABILITATION | ESCI | Q4 | 6.6 | 164/175 | 0.5 |
+| PHYSICAL &amp; OCCUPATIONAL THERAPY IN PEDIATRICS | 0194-2638 | 1541-3144 | PEDIATRICS | SCIE | Q3 | 41.3 | 112/190 | 1.4 |
+| PHYSICAL &amp; OCCUPATIONAL THERAPY IN PEDIATRICS | 0194-2638 | 1541-3144 | REHABILITATION | SCIE, SSCI | Q3 | 36.9 | 111/175 | 1.4 |
+| Physical Activity Review | 2300-5076 | 2300-5076 | SPORT SCIENCES | ESCI | Q2 | 65.1 | 48/136 | 2.6 |
+| Physical and Chemical Aspects of the Study of Clusters Nanostructures and Nanomaterials | 2226-4442 | 2658-4360 | NANOSCIENCE &amp; NANOTECHNOLOGY | ESCI | Q4 | 1.0 | 147/148 | 0.4 |
+| Physical and Chemical Aspects of the Study of Clusters Nanostructures and Nanomaterials | 2226-4442 | 2658-4360 | PHYSICS, ATOMIC, MOLECULAR &amp; CHEMICAL | ESCI | Q4 | 6.6 | 36/38 | 0.4 |
+| Physical and Chemical Aspects of the Study of Clusters Nanostructures and Nanomaterials | 2226-4442 | 2658-4360 | PHYSICS, CONDENSED MATTER | ESCI | Q4 | 3.1 | 79/81 | 0.4 |
+| Physical and Engineering Sciences in Medicine | 2662-4729 | 2662-4737 | ENGINEERING, BIOMEDICAL | SCIE | Q3 | 38.1 | 81/130 | 2.4 |
+| Physical and Engineering Sciences in Medicine | 2662-4729 | 2662-4737 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | SCIE | Q2 | 53.7 | 101/217 | 2.4 |
+| PHYSICAL BIOLOGY | 1478-3967 | 1478-3975 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q4 | 10.5 | 294/328 | 1.5 |
+| PHYSICAL BIOLOGY | 1478-3967 | 1478-3975 | BIOPHYSICS | SCIE | Q4 | 17.9 | 67/81 | 1.5 |
+| PHYSICAL CHEMISTRY CHEMICAL PHYSICS | 1463-9076 | 1463-9084 | CHEMISTRY, PHYSICAL | SCIE | Q3 | 39.0 | 117/191 | 3.0 |
+| PHYSICAL CHEMISTRY CHEMICAL PHYSICS | 1463-9076 | 1463-9084 | PHYSICS, ATOMIC, MOLECULAR &amp; CHEMICAL | SCIE | Q2 | 72.4 | 11/38 | 3.0 |
+| Physical Communication | 1874-4907 | 1874-4907 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | SCIE | Q3 | 31.0 | 255/369 | 1.9 |
+| Physical Communication | 1874-4907 | 1874-4907 | TELECOMMUNICATIONS | SCIE | Q4 | 24.8 | 96/127 | 1.9 |
+| Physical Culture and Sport Studies and Research | 2081-2221 | 1899-4849 | HOSPITALITY, LEISURE, SPORT &amp; TOURISM | ESCI | Q3 | 28.0 | 102/141 | 1.2 |
+| Physical Education and Sport Pedagogy | 1740-8989 | 1742-5786 | EDUCATION &amp; EDUCATIONAL RESEARCH | SSCI | Q1 | 83.5 | 126/760 | 3.0 |
+| Physical Education of Students | 2075-5279 | 2308-7250 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q3 | 37.4 | 476/760 | 1.0 |
+| Physical Educator-US | 0031-8981 | 2160-1682 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 24.1 | 577/760 | 0.6 |
+| PHYSICAL GEOGRAPHY | 0272-3646 | 1930-0557 | ENVIRONMENTAL SCIENCES | SCIE | Q4 | 18.1 | 324/395 | 1.8 |
+| PHYSICAL GEOGRAPHY | 0272-3646 | 1930-0557 | GEOGRAPHY, PHYSICAL | SCIE | Q3 | 31.7 | 49/71 | 1.8 |
+| PHYSICAL GEOGRAPHY | 0272-3646 | 1930-0557 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q3 | 36.9 | 164/259 | 1.8 |
+| PHYSICAL GEOGRAPHY | 0272-3646 | 1930-0557 | METEOROLOGY &amp; ATMOSPHERIC SCIENCES | SCIE | Q4 | 18.0 | 94/114 | 1.8 |
+| Physical Medicine and Rehabilitation Clinics of North America | 1047-9651 | 1558-1381 | REHABILITATION | SCIE | Q2 | 74.0 | 46/175 | 2.3 |
+| Physical Mesomechanics | 1029-9599 | 1990-5424 | MATERIALS SCIENCE, CHARACTERIZATION &amp; TESTING | SCIE | Q2 | 52.7 | 18/37 | 2.2 |
+| Physical Mesomechanics | 1029-9599 | 1990-5424 | MECHANICS | SCIE | Q3 | 43.3 | 98/172 | 2.2 |
+| Physical Oceanography | 0928-5105 | 1573-160X | OCEANOGRAPHY | ESCI | Q4 | 6.7 | 63/67 | 0.6 |
+| PHYSICAL REVIEW A | 2469-9926 | 2469-9934 | OPTICS | SCIE | Q2 | 57.8 | 55/129 | 3.0 |
+| PHYSICAL REVIEW A | 2469-9926 | 2469-9934 | PHYSICS, ATOMIC, MOLECULAR &amp; CHEMICAL | SCIE | Q2 | 72.4 | 11/38 | 3.0 |
+| Physical Review Accelerators and Beams | N/A | 2469-9888 | PHYSICS, NUCLEAR | SCIE | Q3 | 47.7 | 12/22 | 2.0 |
+| Physical Review Accelerators and Beams | N/A | 2469-9888 | PHYSICS, PARTICLES &amp; FIELDS | SCIE | Q3 | 37.1 | 20/31 | 2.0 |
+| Physical Review Applied | 2331-7019 | 2331-7019 | PHYSICS, APPLIED | SCIE | Q2 | 69.4 | 59/191 | 4.4 |
+| PHYSICAL REVIEW B | 2469-9950 | 2469-9969 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q2 | 51.4 | 230/472 | 3.9 |
+| PHYSICAL REVIEW B | 2469-9950 | 2469-9969 | PHYSICS, APPLIED | SCIE | Q2 | 65.2 | 67/191 | 3.9 |
+| PHYSICAL REVIEW B | 2469-9950 | 2469-9969 | PHYSICS, CONDENSED MATTER | SCIE | Q2 | 64.8 | 29/81 | 3.9 |
+| PHYSICAL REVIEW C | 2469-9985 | 2469-9993 | PHYSICS, NUCLEAR | SCIE | Q2 | 75.0 | 6/22 | 3.3 |
+| PHYSICAL REVIEW D | 2470-0010 | 2470-0029 | ASTRONOMY &amp; ASTROPHYSICS | SCIE | Q1 | 78.5 | 19/86 | 5.3 |
+| PHYSICAL REVIEW D | 2470-0010 | 2470-0029 | PHYSICS, PARTICLES &amp; FIELDS | SCIE | Q1 | 85.5 | 5/31 | 5.3 |
+| PHYSICAL REVIEW E | 2470-0045 | 2470-0053 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q2 | 52.3 | 21/43 | 2.5 |
+| PHYSICAL REVIEW E | 2470-0045 | 2470-0053 | PHYSICS, MATHEMATICAL | SCIE | Q1 | 81.1 | 12/61 | 2.5 |
+| Physical Review Fluids | 2469-990X | 2469-990X | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q2 | 68.6 | 14/43 | 3.0 |
+| PHYSICAL REVIEW LETTERS | 0031-9007 | 1079-7114 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q1 | 92.4 | 9/112 | 9.4 |
+| Physical Review Materials | 2475-9953 | 2475-9953 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q3 | 49.0 | 241/472 | 3.6 |
+| Physical Review Physics Education Research | 2469-9896 | 2469-9896 | EDUCATION &amp; EDUCATIONAL RESEARCH | SSCI | Q1 | 87.3 | 97/760 | 3.5 |
+| Physical Review Physics Education Research | 2469-9896 | 2469-9896 | EDUCATION, SCIENTIFIC DISCIPLINES | SCIE | Q1 | 81.5 | 17/89 | 3.5 |
+| Physical Review Research | N/A | 2643-1564 | PHYSICS, MULTIDISCIPLINARY | ESCI | Q1 | 78.1 | 25/112 | 4.0 |
+| Physical Review X | 2160-3308 | 2160-3308 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q1 | 96.0 | 5/112 | 16.8 |
+| Physical Therapy | 0031-9023 | 1538-6724 | ORTHOPEDICS | SCIE | Q1 | 81.3 | 28/147 | 3.3 |
+| Physical Therapy | 0031-9023 | 1538-6724 | REHABILITATION | SCIE | Q1 | 90.6 | 17/175 | 3.3 |
+| Physical Therapy in Sport | 1466-853X | N/A | REHABILITATION | SCIE | Q2 | 74.0 | 46/175 | 2.3 |
+| Physical Therapy in Sport | 1466-853X | N/A | SPORT SCIENCES | SCIE | Q2 | 57.0 | 59/136 | 2.3 |
+| Physical Therapy Reviews | 1083-3196 | 1743-288X | REHABILITATION | ESCI | Q3 | 46.0 | 95/175 | 1.6 |
+| PHYSICIAN AND SPORTSMEDICINE | 0091-3847 | 2326-3660 | ORTHOPEDICS | SCIE | Q3 | 39.8 | 89/147 | 1.6 |
+| PHYSICIAN AND SPORTSMEDICINE | 0091-3847 | 2326-3660 | PRIMARY HEALTH CARE | SCIE | Q3 | 32.8 | 20/29 | 1.6 |
+| PHYSICIAN AND SPORTSMEDICINE | 0091-3847 | 2326-3660 | SPORT SCIENCES | SCIE | Q3 | 37.9 | 85/136 | 1.6 |
+| Physician Assistant Clinics | 2405-7991 | 2405-7991 | MEDICINE, GENERAL &amp; INTERNAL | ESCI | Q4 | 13.2 | 292/336 | 0.2 |
+| Physicochemical Problems of Mineral Processing | 1643-1049 | 2084-4735 | CHEMISTRY, PHYSICAL | SCIE | Q4 | 8.6 | 175/191 | 1.5 |
+| Physicochemical Problems of Mineral Processing | 1643-1049 | 2084-4735 | MINING &amp; MINERAL PROCESSING | SCIE | Q3 | 41.4 | 21/35 | 1.5 |
+| Physics | N/A | 2624-8174 | PHYSICS, MULTIDISCIPLINARY | ESCI | Q3 | 42.4 | 65/112 | 1.4 |
+| Physics &amp; Imaging in Radiation Oncology | N/A | 2405-6316 | ONCOLOGY | ESCI | Q2 | 51.8 | 161/333 | 3.2 |
+| Physics &amp; Imaging in Radiation Oncology | N/A | 2405-6316 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | ESCI | Q2 | 70.7 | 64/217 | 3.2 |
+| Physics and Chemistry of Glasses-European Journal of Glass Science and Technology Part B | 1753-3562 | N/A | CHEMISTRY, PHYSICAL | SCIE | Q4 | 2.4 | 187/191 | 0.7 |
+| Physics and Chemistry of Glasses-European Journal of Glass Science and Technology Part B | 1753-3562 | N/A | MATERIALS SCIENCE, CERAMICS | SCIE | Q4 | 16.2 | 29/34 | 0.7 |
+| PHYSICS AND CHEMISTRY OF LIQUIDS | 0031-9104 | 1029-0451 | CHEMISTRY, PHYSICAL | SCIE | Q4 | 6.5 | 179/191 | 1.2 |
+| PHYSICS AND CHEMISTRY OF LIQUIDS | 0031-9104 | 1029-0451 | PHYSICS, CONDENSED MATTER | SCIE | Q4 | 16.7 | 68/81 | 1.2 |
+| PHYSICS AND CHEMISTRY OF MINERALS | 0342-1791 | 1432-2021 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q4 | 16.6 | 394/472 | 1.5 |
+| PHYSICS AND CHEMISTRY OF MINERALS | 0342-1791 | 1432-2021 | MINERALOGY | SCIE | Q3 | 45.0 | 17/30 | 1.5 |
+| Physics and Chemistry of Solid State | 1729-4428 | 2309-8589 | MATERIALS SCIENCE, MULTIDISCIPLINARY | ESCI | Q4 | 7.3 | 438/472 | 0.8 |
+| Physics and Chemistry of Solid State | 1729-4428 | 2309-8589 | NANOSCIENCE &amp; NANOTECHNOLOGY | ESCI | Q4 | 5.7 | 140/148 | 0.8 |
+| Physics and Chemistry of Solid State | 1729-4428 | 2309-8589 | PHYSICS, CONDENSED MATTER | ESCI | Q4 | 8.0 | 75/81 | 0.8 |
+| PHYSICS AND CHEMISTRY OF THE EARTH | 1474-7065 | 1873-5193 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q1 | 80.1 | 52/259 | 4.6 |
+| PHYSICS AND CHEMISTRY OF THE EARTH | 1474-7065 | 1873-5193 | METEOROLOGY &amp; ATMOSPHERIC SCIENCES | SCIE | Q2 | 75.0 | 29/114 | 4.6 |
+| PHYSICS AND CHEMISTRY OF THE EARTH | 1474-7065 | 1873-5193 | WATER RESOURCES | SCIE | Q1 | 77.7 | 30/132 | 4.6 |
+| PHYSICS ESSAYS | 0836-1398 | 2371-2236 | PHYSICS, MULTIDISCIPLINARY | ESCI | Q4 | 16.5 | 94/112 | 0.5 |
+| PHYSICS IN MEDICINE AND BIOLOGY | 0031-9155 | 1361-6560 | ENGINEERING, BIOMEDICAL | SCIE | Q2 | 51.2 | 64/130 | 3.1 |
+| PHYSICS IN MEDICINE AND BIOLOGY | 0031-9155 | 1361-6560 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | SCIE | Q2 | 68.0 | 70/217 | 3.1 |
+| PHYSICS IN PERSPECTIVE | 1422-6944 | 1422-6960 | HISTORY &amp; PHILOSOPHY OF SCIENCE | SCIE, SSCI | Q3 | 45.5 | 61/111 | 0.5 |
+| PHYSICS LETTERS A | 0375-9601 | 1873-2429 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q2 | 65.6 | 39/112 | 2.7 |
+| PHYSICS LETTERS B | 0370-2693 | 1873-2445 | ASTRONOMY &amp; ASTROPHYSICS | SCIE | Q1 | 76.2 | 21/86 | 5.0 |
+| PHYSICS LETTERS B | 0370-2693 | 1873-2445 | PHYSICS, NUCLEAR | SCIE | Q1 | 88.6 | 3/22 | 5.0 |
+| PHYSICS LETTERS B | 0370-2693 | 1873-2445 | PHYSICS, PARTICLES &amp; FIELDS | SCIE | Q1 | 82.3 | 6/31 | 5.0 |
+| PHYSICS OF ATOMIC NUCLEI | 1063-7788 | 1562-692X | PHYSICS, NUCLEAR | SCIE | Q4 | 11.4 | 20/22 | 0.5 |
+| PHYSICS OF ATOMIC NUCLEI | 1063-7788 | 1562-692X | PHYSICS, PARTICLES &amp; FIELDS | SCIE | Q4 | 8.1 | 29/31 | 0.5 |
+| PHYSICS OF FLUIDS | 1070-6631 | 1089-7666 | MECHANICS | SCIE | Q2 | 74.1 | 45/172 | 3.8 |
+| PHYSICS OF FLUIDS | 1070-6631 | 1089-7666 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q1 | 89.5 | 5/43 | 3.8 |
+| Physics of Life Reviews | 1571-0645 | 1873-1457 | BIOLOGY | SCIE | Q1 | 99.5 | 1/106 | 11.8 |
+| Physics of Life Reviews | 1571-0645 | 1873-1457 | BIOPHYSICS | SCIE | Q1 | 98.1 | 2/81 | 11.8 |
+| PHYSICS OF METALS AND METALLOGRAPHY | 0031-918X | 1555-6190 | METALLURGY &amp; METALLURGICAL ENGINEERING | SCIE | Q4 | 22.2 | 76/97 | 0.9 |
+| PHYSICS OF PARTICLES AND NUCLEI | 1063-7796 | 1531-8559 | PHYSICS, PARTICLES &amp; FIELDS | SCIE | Q4 | 8.1 | 29/31 | 0.5 |
+| Physics of Particles and Nuclei Letters | 1547-4771 | 1531-8567 | PHYSICS, PARTICLES &amp; FIELDS | ESCI | Q4 | 8.1 | 29/31 | 0.5 |
+| PHYSICS OF PLASMAS | 1070-664X | 1089-7674 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q2 | 52.3 | 21/43 | 2.5 |
+| Physics of the Dark Universe | N/A | 2212-6864 | ASTRONOMY &amp; ASTROPHYSICS | SCIE | Q1 | 87.8 | 11/86 | 7.4 |
+| PHYSICS OF THE EARTH AND PLANETARY INTERIORS | 0031-9201 | 1872-7395 | GEOCHEMISTRY &amp; GEOPHYSICS | SCIE | Q2 | 51.0 | 51/103 | 2.1 |
+| PHYSICS OF THE SOLID STATE | 1063-7834 | 1090-6460 | PHYSICS, CONDENSED MATTER | SCIE | Q3 | 42.6 | 47/81 | 2.4 |
+| Physics of Wave Phenomena | 1541-308X | 1934-807X | PHYSICS, MULTIDISCIPLINARY | SCIE | Q3 | 37.1 | 71/112 | 1.1 |
+| Physics Open | 2666-0326 | 2666-0326 | PHYSICS, MULTIDISCIPLINARY | ESCI | Q2 | 54.9 | 51/112 | 2.1 |
+| PHYSICS REPORTS-REVIEW SECTION OF PHYSICS LETTERS | 0370-1573 | 1873-6270 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q1 | 97.8 | 3/112 | 27.5 |
+| PHYSICS TEACHER | 0031-921X | 1943-4928 | EDUCATION, SCIENTIFIC DISCIPLINES | SCIE | Q3 | 26.4 | 66/89 | 0.8 |
+| PHYSICS TEACHER | 0031-921X | 1943-4928 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q4 | 22.8 | 87/112 | 0.8 |
+| PHYSICS TODAY | 0031-9228 | 1945-0699 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q2 | 62.9 | 42/112 | 2.5 |
+| PHYSICS-USPEKHI | 1063-7869 | 1468-4780 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q2 | 52.2 | 54/112 | 2.0 |
+| PHYSIKALISCHE MEDIZIN REHABILITATIONSMEDIZIN KURORTMEDIZIN | 0940-6689 | 1439-085X | REHABILITATION | SCIE | Q4 | 12.9 | 153/175 | 0.7 |
+| PHYSIKALISCHE MEDIZIN REHABILITATIONSMEDIZIN KURORTMEDIZIN | 0940-6689 | 1439-085X | SPORT SCIENCES | SCIE | Q4 | 12.1 | 120/136 | 0.7 |
+| Physio-Geo | 1958-573X | 1958-573X | GEOSCIENCES, MULTIDISCIPLINARY | ESCI | Q4 | 6.0 | 244/259 | 0.4 |
+| Physiologia | N/A | 2673-9488 | PHYSIOLOGY | ESCI | Q3 | 30.9 | 62/89 | 2.1 |
+| PHYSIOLOGIA PLANTARUM | 0031-9317 | 1399-3054 | PLANT SCIENCES | SCIE | Q1 | 77.4 | 65/285 | 4.0 |
+| PHYSIOLOGICAL AND BIOCHEMICAL ZOOLOGY | 1522-2152 | 1537-5293 | PHYSIOLOGY | SCIE | Q4 | 10.7 | 80/89 | 1.4 |
+| PHYSIOLOGICAL AND BIOCHEMICAL ZOOLOGY | 1522-2152 | 1537-5293 | ZOOLOGY | SCIE | Q2 | 59.8 | 74/183 | 1.4 |
+| PHYSIOLOGICAL AND MOLECULAR PLANT PATHOLOGY | 0885-5765 | 0885-5765 | PLANT SCIENCES | SCIE | Q2 | 73.5 | 76/285 | 3.6 |
+| PHYSIOLOGICAL ENTOMOLOGY | 0307-6962 | 1365-3032 | ENTOMOLOGY | SCIE | Q2 | 67.7 | 36/110 | 1.8 |
+| Physiological Genomics | 1094-8341 | 1531-2267 | CELL BIOLOGY | SCIE | Q4 | 23.9 | 158/207 | 2.5 |
+| Physiological Genomics | 1094-8341 | 1531-2267 | GENETICS &amp; HEREDITY | SCIE | Q3 | 46.6 | 103/192 | 2.5 |
+| Physiological Genomics | 1094-8341 | 1531-2267 | PHYSIOLOGY | SCIE | Q3 | 46.6 | 48/89 | 2.5 |
+| PHYSIOLOGICAL MEASUREMENT | 0967-3334 | 1361-6579 | BIOPHYSICS | SCIE | Q3 | 42.6 | 47/81 | 2.5 |
+| PHYSIOLOGICAL MEASUREMENT | 0967-3334 | 1361-6579 | ENGINEERING, BIOMEDICAL | SCIE | Q3 | 38.8 | 80/130 | 2.5 |
+| PHYSIOLOGICAL MEASUREMENT | 0967-3334 | 1361-6579 | PHYSIOLOGY | SCIE | Q3 | 46.6 | 48/89 | 2.5 |
+| Physiological Reports | 2051-817X | 2051-817X | PHYSIOLOGY | ESCI | Q3 | 30.9 | 62/89 | 2.1 |
+| PHYSIOLOGICAL RESEARCH | 0862-8408 | 1802-9973 | PHYSIOLOGY | SCIE | Q2 | 55.6 | 40/89 | 2.8 |
+| Physiological Reviews | 0031-9333 | 1522-1210 | PHYSIOLOGY | SCIE | Q1 | 99.4 | 1/89 | 35.7 |
+| PHYSIOLOGY | 1548-9213 | 1548-9221 | PHYSIOLOGY | SCIE | Q1 | 97.2 | 3/89 | 14.6 |
+| PHYSIOLOGY &amp; BEHAVIOR | 0031-9384 | 1873-507X | BEHAVIORAL SCIENCES | SCIE | Q2 | 67.5 | 19/57 | 2.7 |
+| PHYSIOLOGY &amp; BEHAVIOR | 0031-9384 | 1873-507X | PSYCHOLOGY, BIOLOGICAL | SSCI | Q2 | 55.9 | 8/17 | 2.7 |
+| PHYSIOLOGY AND MOLECULAR BIOLOGY OF PLANTS | 0971-5894 | 0974-0430 | PLANT SCIENCES | SCIE | Q2 | 73.5 | 76/285 | 3.6 |
+| Physiology and Pharmacology | 2476-5236 | 2476-5244 | PHYSIOLOGY | ESCI | Q4 | 3.9 | 86/89 | 0.5 |
+| Physiology International | 2498-602X | 2498-602X | PHYSIOLOGY | SCIE | Q4 | 23.0 | 69/89 | 1.9 |
+| Physioscience | 1860-3092 | 1860-3351 | REHABILITATION | ESCI | Q4 | 6.6 | 164/175 | 0.5 |
+| Physiotherapy | 0031-9406 | 1873-1465 | REHABILITATION | SCIE | Q1 | 89.4 | 19/175 | 3.1 |
+| Physiotherapy Canada | 0300-0508 | 1708-8313 | REHABILITATION | SCIE | Q4 | 22.0 | 137/175 | 1.0 |
+| Physiotherapy Practice and Research | 2213-0683 | 2213-0691 | REHABILITATION | ESCI | Q4 | 12.9 | 153/175 | 0.7 |
+| Physiotherapy Research International | 1358-2267 | 1471-2865 | REHABILITATION | ESCI | Q2 | 50.6 | 87/175 | 1.7 |
+| PHYSIOTHERAPY THEORY AND PRACTICE | 0959-3985 | 1532-5040 | REHABILITATION | SCIE | Q3 | 46.0 | 95/175 | 1.6 |
+| Phytobiomes Journal | N/A | 2471-2906 | MICROBIOLOGY | SCIE | Q3 | 37.4 | 105/167 | 2.8 |
+| Phytobiomes Journal | N/A | 2471-2906 | PLANT SCIENCES | SCIE | Q2 | 64.0 | 103/285 | 2.8 |
+| PHYTOCHEMICAL ANALYSIS | 0958-0344 | 1099-1565 | BIOCHEMICAL RESEARCH METHODS | SCIE | Q2 | 54.7 | 39/85 | 2.9 |
+| PHYTOCHEMICAL ANALYSIS | 0958-0344 | 1099-1565 | CHEMISTRY, ANALYTICAL | SCIE | Q3 | 49.5 | 56/110 | 2.9 |
+| PHYTOCHEMICAL ANALYSIS | 0958-0344 | 1099-1565 | PLANT SCIENCES | SCIE | Q2 | 65.1 | 100/285 | 2.9 |
+| PHYTOCHEMISTRY | 0031-9422 | 1873-3700 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q3 | 47.1 | 174/328 | 3.4 |
+| PHYTOCHEMISTRY | 0031-9422 | 1873-3700 | PLANT SCIENCES | SCIE | Q2 | 70.7 | 84/285 | 3.4 |
+| Phytochemistry Letters | 1874-3900 | 1876-7486 | CHEMISTRY, MEDICINAL | SCIE | Q4 | 20.1 | 58/72 | 1.7 |
+| Phytochemistry Letters | 1874-3900 | 1876-7486 | PLANT SCIENCES | SCIE | Q3 | 43.0 | 163/285 | 1.7 |
+| PHYTOCHEMISTRY REVIEWS | 1568-7767 | 1572-980X | PLANT SCIENCES | SCIE | Q1 | 90.7 | 27/285 | 6.3 |
+| PHYTOCOENOLOGIA | 0340-269X | 2363-7153 | ECOLOGY | SCIE | Q4 | 14.9 | 175/205 | 0.9 |
+| PHYTOCOENOLOGIA | 0340-269X | 2363-7153 | PLANT SCIENCES | SCIE | Q4 | 18.8 | 232/285 | 0.9 |
+| PhytoFrontiers | N/A | 2690-5442 | PLANT SCIENCES | ESCI | Q3 | 32.1 | 194/285 | 1.3 |
+| PhytoKeys | 1314-2011 | 1314-2003 | PLANT SCIENCES | SCIE | Q3 | 38.1 | 177/285 | 1.6 |
+| PHYTOMEDICINE | 0944-7113 | 1618-095X | CHEMISTRY, MEDICINAL | SCIE | Q1 | 96.5 | 3/72 | 11.3 |
+| PHYTOMEDICINE | 0944-7113 | 1618-095X | INTEGRATIVE &amp; COMPLEMENTARY MEDICINE | SCIE | Q1 | 99.0 | 1/48 | 11.3 |
+| PHYTOMEDICINE | 0944-7113 | 1618-095X | PHARMACOLOGY &amp; PHARMACY | SCIE | Q1 | 96.2 | 14/356 | 11.3 |
+| PHYTOMEDICINE | 0944-7113 | 1618-095X | PLANT SCIENCES | SCIE | Q1 | 96.7 | 10/285 | 11.3 |
+| PHYTON-INTERNATIONAL JOURNAL OF EXPERIMENTAL BOTANY | 0031-9457 | 1851-5657 | PLANT SCIENCES | SCIE | Q2 | 50.7 | 141/285 | 2.0 |
+| PHYTOPARASITICA | 0334-2123 | 1876-7184 | AGRONOMY | SCIE | Q3 | 45.5 | 73/133 | 1.6 |
+| PHYTOPARASITICA | 0334-2123 | 1876-7184 | ENTOMOLOGY | SCIE | Q2 | 56.8 | 48/110 | 1.6 |
+| PHYTOPARASITICA | 0334-2123 | 1876-7184 | PLANT SCIENCES | SCIE | Q3 | 38.1 | 177/285 | 1.6 |
+| PHYTOPATHOLOGIA MEDITERRANEA | 0031-9465 | 1593-2095 | AGRONOMY | SCIE | Q3 | 45.5 | 73/133 | 1.6 |
+| PHYTOPATHOLOGIA MEDITERRANEA | 0031-9465 | 1593-2095 | PLANT SCIENCES | SCIE | Q3 | 38.1 | 177/285 | 1.6 |
+| PHYTOPATHOLOGY | 0031-949X | 1943-7684 | PLANT SCIENCES | SCIE | Q2 | 70.7 | 84/285 | 3.4 |
+| Phytopathology Research | 2096-5362 | 2524-4167 | PLANT SCIENCES | SCIE | Q1 | 81.2 | 54/285 | 4.3 |
+| PHYTOPROTECTION | 0031-9511 | 1710-1603 | PLANT SCIENCES | SCIE | Q4 | 13.5 | 247/285 | 0.7 |
+| Phytotaxa | 1179-3155 | 1179-3163 | PLANT SCIENCES | SCIE | Q3 | 29.6 | 201/285 | 1.2 |
+| PHYTOTHERAPY RESEARCH | 0951-418X | 1099-1573 | CHEMISTRY, MEDICINAL | SCIE | Q1 | 91.0 | 7/72 | 8.1 |
+| PHYTOTHERAPY RESEARCH | 0951-418X | 1099-1573 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q1 | 94.0 | 22/356 | 8.1 |
+| Pielegniarstwo Chirurgiczne i Angiologiczne-Surgical and Vascular Nursing | 1897-3116 | 2084-9850 | NURSING | ESCI | Q4 | 3.4 | 188/194 | 0.2 |
+| Pielegniarstwo XXI Wieku-Nursing in the 21 Century | 1730-1912 | 2450-646X | NURSING | ESCI | Q4 | 8.0 | 179/194 | 0.5 |
+| Pigment &amp; Resin Technology | 0369-9420 | 1758-6941 | CHEMISTRY, APPLIED | SCIE | Q4 | 25.3 | 58/77 | 1.5 |
+| Pigment &amp; Resin Technology | 0369-9420 | 1758-6941 | ENGINEERING, CHEMICAL | SCIE | Q4 | 23.8 | 140/183 | 1.5 |
+| Pigment &amp; Resin Technology | 0369-9420 | 1758-6941 | MATERIALS SCIENCE, COATINGS &amp; FILMS | SCIE | Q4 | 22.0 | 20/25 | 1.5 |
+| Pigment Cell &amp; Melanoma Research | 1755-1471 | 1755-148X | CELL BIOLOGY | SCIE | Q3 | 43.2 | 118/207 | 3.5 |
+| Pigment Cell &amp; Melanoma Research | 1755-1471 | 1755-148X | DERMATOLOGY | SCIE | Q1 | 78.3 | 22/99 | 3.5 |
+| Pigment Cell &amp; Melanoma Research | 1755-1471 | 1755-148X | ONCOLOGY | SCIE | Q2 | 57.5 | 142/333 | 3.5 |
+| Pilot and Feasibility Studies | N/A | 2055-5784 | MEDICINE, RESEARCH &amp; EXPERIMENTAL | ESCI | Q3 | 36.9 | 121/191 | 2.1 |
+| Pituitary | 1386-341X | 1573-7403 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q2 | 61.4 | 77/198 | 3.8 |
+| Pixel-Bit- Revista de Medios y Educacion | 1133-8482 | 2171-7966 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q2 | 71.8 | 215/760 | 2.2 |
+| Place Branding and Public Diplomacy | 1751-8040 | 1751-8059 | HOSPITALITY, LEISURE, SPORT &amp; TOURISM | ESCI | Q3 | 42.2 | 82/141 | 1.9 |
+| PLACENTA | 0143-4004 | 1532-3102 | DEVELOPMENTAL BIOLOGY | SCIE | Q2 | 73.1 | 11/39 | 3.1 |
+| PLACENTA | 0143-4004 | 1532-3102 | OBSTETRICS &amp; GYNECOLOGY | SCIE | Q1 | 77.3 | 33/143 | 3.1 |
+| PLACENTA | 0143-4004 | 1532-3102 | REPRODUCTIVE BIOLOGY | SCIE | Q2 | 67.0 | 15/44 | 3.1 |
+| Plainsong &amp; Medieval Music | 0961-1371 | 1474-0087 | MEDIEVAL &amp; RENAISSANCE STUDIES | AHCI | N/A | N/A | N/A | 0.2 |
+| Plainsong &amp; Medieval Music | 0961-1371 | 1474-0087 | MUSIC | AHCI | N/A | N/A | N/A | 0.2 |
+| PLANETARY AND SPACE SCIENCE | 0032-0633 | 1873-5088 | ASTRONOMY &amp; ASTROPHYSICS | SCIE | Q3 | 40.1 | 52/86 | 1.9 |
+| Planetary Science Journal | N/A | 2632-3338 | ASTRONOMY &amp; ASTROPHYSICS | ESCI | Q2 | 71.5 | 25/86 | 3.9 |
+| Plankton &amp; Benthos Research | 1880-8247 | 1882-627X | MARINE &amp; FRESHWATER BIOLOGY | SCIE | Q4 | 14.1 | 107/124 | 0.7 |
+| Plankton &amp; Benthos Research | 1880-8247 | 1882-627X | OCEANOGRAPHY | SCIE | Q4 | 9.7 | 61/67 | 0.7 |
+| Planlama-Planning | 1300-7319 | 1300-7319 | REGIONAL &amp; URBAN PLANNING | ESCI | Q4 | 0.9 | 58/58 | 0.3 |
+| Planning Perspectives | 0266-5433 | 1466-4518 | ARCHITECTURE | AHCI | N/A | N/A | N/A | 1.2 |
+| Planning Perspectives | 0266-5433 | 1466-4518 | HISTORY | AHCI | Q1 | 96.7 | 19/553 | 1.2 |
+| Planning Perspectives | 0266-5433 | 1466-4518 | HISTORY OF SOCIAL SCIENCES | SSCI | Q1 | 83.3 | 8/45 | 1.2 |
+| Planning Practice and Research | 0269-7459 | 1360-0583 | REGIONAL &amp; URBAN PLANNING | ESCI | Q4 | 19.8 | 47/58 | 1.6 |
+| Planning Theory | 1473-0952 | 1741-3052 | REGIONAL &amp; URBAN PLANNING | SSCI | Q2 | 64.7 | 21/58 | 3.3 |
+| Planning Theory &amp; Practice | 1464-9357 | 1470-000X | REGIONAL &amp; URBAN PLANNING | SSCI | Q1 | 78.4 | 13/58 | 4.3 |
+| Planning Theory &amp; Practice | 1464-9357 | 1470-000X | URBAN STUDIES | SSCI | Q1 | 86.6 | 12/86 | 4.3 |
+| PLANT AND CELL PHYSIOLOGY | 0032-0781 | 1471-9053 | CELL BIOLOGY | SCIE | Q2 | 58.7 | 86/207 | 4.7 |
+| PLANT AND CELL PHYSIOLOGY | 0032-0781 | 1471-9053 | PLANT SCIENCES | SCIE | Q1 | 84.0 | 46/285 | 4.7 |
+| Plant and Fungal Systematics | 2544-7459 | 2657-5000 | MYCOLOGY | ESCI | Q4 | 1.5 | 33/33 | 1.1 |
+| Plant and Fungal Systematics | 2544-7459 | 2657-5000 | PLANT SCIENCES | ESCI | Q3 | 26.5 | 210/285 | 1.1 |
+| PLANT AND SOIL | 0032-079X | 1573-5036 | AGRONOMY | SCIE | Q1 | 89.1 | 15/133 | 4.8 |
+| PLANT AND SOIL | 0032-079X | 1573-5036 | PLANT SCIENCES | SCIE | Q1 | 84.7 | 44/285 | 4.8 |
+| PLANT AND SOIL | 0032-079X | 1573-5036 | SOIL SCIENCE | SCIE | Q1 | 76.0 | 12/48 | 4.8 |
+| PLANT BIOLOGY | 1435-8603 | 1438-8677 | PLANT SCIENCES | SCIE | Q2 | 70.7 | 84/285 | 3.4 |
+| PLANT BIOSYSTEMS | 1126-3504 | 1724-5575 | PLANT SCIENCES | SCIE | Q3 | 46.8 | 152/285 | 1.8 |
+| Plant Biotechnology | 1342-4580 | N/A | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q4 | 11.4 | 160/180 | 1.4 |
+| Plant Biotechnology | 1342-4580 | N/A | PLANT SCIENCES | SCIE | Q3 | 34.2 | 188/285 | 1.4 |
+| PLANT BIOTECHNOLOGY JOURNAL | 1467-7644 | 1467-7652 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q1 | 96.4 | 7/180 | 12.8 |
+| PLANT BIOTECHNOLOGY JOURNAL | 1467-7644 | 1467-7652 | PLANT SCIENCES | SCIE | Q1 | 97.4 | 8/285 | 12.8 |
+| Plant Biotechnology Reports | 1863-5466 | 1863-5474 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q4 | 16.9 | 150/180 | 1.8 |
+| Plant Biotechnology Reports | 1863-5466 | 1863-5474 | PLANT SCIENCES | SCIE | Q3 | 46.8 | 152/285 | 1.8 |
+| PLANT BREEDING | 0179-9541 | 1439-0523 | AGRONOMY | SCIE | Q2 | 50.8 | 66/133 | 1.7 |
+| PLANT BREEDING | 0179-9541 | 1439-0523 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q4 | 15.3 | 153/180 | 1.7 |
+| PLANT BREEDING | 0179-9541 | 1439-0523 | PLANT SCIENCES | SCIE | Q3 | 43.0 | 163/285 | 1.7 |
+| PLANT CELL | 1040-4651 | 1532-298X | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q1 | 94.1 | 20/328 | 13.5 |
+| PLANT CELL | 1040-4651 | 1532-298X | CELL BIOLOGY | SCIE | Q1 | 89.1 | 23/207 | 13.5 |
+| PLANT CELL | 1040-4651 | 1532-298X | PLANT SCIENCES | SCIE | Q1 | 98.1 | 6/285 | 13.5 |
+| PLANT CELL AND ENVIRONMENT | 0140-7791 | 1365-3040 | PLANT SCIENCES | SCIE | Q1 | 92.1 | 23/285 | 6.9 |
+| PLANT CELL REPORTS | 0721-7714 | 1432-203X | PLANT SCIENCES | SCIE | Q1 | 87.2 | 37/285 | 5.3 |
+| PLANT CELL TISSUE AND ORGAN CULTURE | 0167-6857 | 1573-5044 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q3 | 41.4 | 106/180 | 2.8 |
+| PLANT CELL TISSUE AND ORGAN CULTURE | 0167-6857 | 1573-5044 | PLANT SCIENCES | SCIE | Q2 | 64.0 | 103/285 | 2.8 |
+| Plant Communications | 2590-3462 | 2590-3462 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q1 | 94.7 | 18/328 | 13.7 |
+| Plant Communications | 2590-3462 | 2590-3462 | PLANT SCIENCES | SCIE | Q1 | 98.4 | 5/285 | 13.7 |
+| Plant Direct | N/A | 2475-4455 | PLANT SCIENCES | SCIE | Q2 | 64.0 | 103/285 | 2.8 |
+| PLANT DISEASE | 0191-2917 | 1943-7692 | PLANT SCIENCES | SCIE | Q2 | 64.0 | 103/285 | 2.8 |
+| Plant Diversity | 2096-2703 | 2468-2659 | PLANT SCIENCES | SCIE | Q1 | 88.6 | 33/285 | 5.9 |
+| PLANT ECOLOGY | 1385-0237 | 1573-5052 | ECOLOGY | SCIE | Q3 | 34.4 | 135/205 | 1.8 |
+| PLANT ECOLOGY | 1385-0237 | 1573-5052 | FORESTRY | SCIE | Q2 | 51.6 | 45/92 | 1.8 |
+| PLANT ECOLOGY | 1385-0237 | 1573-5052 | PLANT SCIENCES | SCIE | Q3 | 46.8 | 152/285 | 1.8 |
+| Plant Ecology &amp; Diversity | 1755-0874 | 1755-1668 | PLANT SCIENCES | SCIE | Q3 | 46.8 | 152/285 | 1.8 |
+| Plant Ecology and Evolution | 2032-3913 | 2032-3921 | PLANT SCIENCES | SCIE | Q3 | 36.0 | 183/285 | 1.5 |
+| PLANT FOODS FOR HUMAN NUTRITION | 0921-9668 | 1573-9104 | CHEMISTRY, APPLIED | SCIE | Q2 | 61.7 | 30/77 | 3.6 |
+| PLANT FOODS FOR HUMAN NUTRITION | 0921-9668 | 1573-9104 | FOOD SCIENCE &amp; TECHNOLOGY | SCIE | Q2 | 55.3 | 84/187 | 3.6 |
+| PLANT FOODS FOR HUMAN NUTRITION | 0921-9668 | 1573-9104 | NUTRITION &amp; DIETETICS | SCIE | Q2 | 61.0 | 45/114 | 3.6 |
+| PLANT FOODS FOR HUMAN NUTRITION | 0921-9668 | 1573-9104 | PLANT SCIENCES | SCIE | Q2 | 73.5 | 76/285 | 3.6 |
+| Plant Gene | 2352-4073 | 2352-4073 | GENETICS &amp; HEREDITY | ESCI | Q3 | 40.9 | 114/192 | 2.3 |
+| Plant Gene | 2352-4073 | 2352-4073 | PLANT SCIENCES | ESCI | Q2 | 57.4 | 122/285 | 2.3 |
+| Plant Genetic Resources-Characterization and Utilization | 1479-2621 | 1479-263X | PLANT SCIENCES | SCIE | Q4 | 23.0 | 220/285 | 1.0 |
+| Plant Genome | N/A | 1940-3372 | GENETICS &amp; HEREDITY | SCIE | Q1 | 77.9 | 43/192 | 4.3 |
+| Plant Genome | N/A | 1940-3372 | PLANT SCIENCES | SCIE | Q1 | 81.2 | 54/285 | 4.3 |
+| PLANT GROWTH REGULATION | 0167-6903 | 1573-5087 | PLANT SCIENCES | SCIE | Q1 | 77.4 | 65/285 | 4.0 |
+| Plant Health Progress | 1535-1025 | 1535-1025 | PLANT SCIENCES | ESCI | Q3 | 29.6 | 201/285 | 1.2 |
+| PLANT JOURNAL | 0960-7412 | 1365-313X | PLANT SCIENCES | SCIE | Q1 | 89.6 | 30/285 | 6.2 |
+| Plant Methods | N/A | 1746-4811 | BIOCHEMICAL RESEARCH METHODS | SCIE | Q1 | 86.5 | 12/85 | 5.2 |
+| Plant Methods | N/A | 1746-4811 | PLANT SCIENCES | SCIE | Q1 | 86.5 | 39/285 | 5.2 |
+| PLANT MOLECULAR BIOLOGY | 0167-4412 | 1573-5028 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 53.5 | 153/328 | 3.7 |
+| PLANT MOLECULAR BIOLOGY | 0167-4412 | 1573-5028 | PLANT SCIENCES | SCIE | Q2 | 74.6 | 73/285 | 3.7 |
+| PLANT MOLECULAR BIOLOGY REPORTER | 0735-9640 | 1572-9818 | BIOCHEMICAL RESEARCH METHODS | SCIE | Q3 | 26.5 | 63/85 | 2.0 |
+| PLANT MOLECULAR BIOLOGY REPORTER | 0735-9640 | 1572-9818 | PLANT SCIENCES | SCIE | Q2 | 50.7 | 141/285 | 2.0 |
+| Plant Nano Biology | N/A | 2773-1111 | NANOSCIENCE &amp; NANOTECHNOLOGY | ESCI | Q1 | 81.4 | 28/148 | 9.1 |
+| Plant Nano Biology | N/A | 2773-1111 | PLANT SCIENCES | ESCI | Q1 | 95.6 | 13/285 | 9.1 |
+| PLANT PATHOLOGY | 0032-0862 | 1365-3059 | AGRONOMY | SCIE | Q2 | 74.1 | 35/133 | 2.8 |
+| PLANT PATHOLOGY | 0032-0862 | 1365-3059 | PLANT SCIENCES | SCIE | Q2 | 64.0 | 103/285 | 2.8 |
+| Plant Pathology Journal | 1598-2254 | 2093-9280 | PLANT SCIENCES | SCIE | Q2 | 60.2 | 114/285 | 2.6 |
+| Plant Phenome Journal | N/A | 2578-2703 | PLANT SCIENCES | ESCI | Q1 | 81.2 | 54/285 | 4.3 |
+| Plant Phenomics | 2643-6515 | 2643-6515 | AGRONOMY | SCIE | Q1 | 98.9 | 2/133 | 8.2 |
+| Plant Phenomics | 2643-6515 | 2643-6515 | PLANT SCIENCES | SCIE | Q1 | 94.6 | 16/285 | 8.2 |
+| Plant Phenomics | 2643-6515 | 2643-6515 | REMOTE SENSING | SCIE | Q1 | 90.2 | 7/66 | 8.2 |
+| PLANT PHYSIOLOGY | 0032-0889 | 1532-2548 | PLANT SCIENCES | SCIE | Q1 | 94.6 | 16/285 | 8.2 |
+| PLANT PHYSIOLOGY AND BIOCHEMISTRY | 0981-9428 | 1873-2690 | PLANT SCIENCES | SCIE | Q1 | 89.6 | 30/285 | 6.2 |
+| Plant Physiology Reports | 2662-253X | 2662-2548 | PLANT SCIENCES | ESCI | Q2 | 60.2 | 114/285 | 2.6 |
+| PLANT PRODUCTION SCIENCE | 1343-943X | 1349-1008 | AGRONOMY | SCIE | Q2 | 61.3 | 52/133 | 2.1 |
+| PLANT PROTECTION SCIENCE | 1212-2580 | 1805-9341 | AGRONOMY | SCIE | Q3 | 31.2 | 92/133 | 1.0 |
+| PLANT PROTECTION SCIENCE | 1212-2580 | 1805-9341 | PLANT SCIENCES | SCIE | Q4 | 23.0 | 220/285 | 1.0 |
+| Plant Reproduction | 2194-7953 | 2194-7961 | PLANT SCIENCES | SCIE | Q2 | 60.2 | 114/285 | 2.6 |
+| Plant Reproduction | 2194-7953 | 2194-7961 | REPRODUCTIVE BIOLOGY | SCIE | Q2 | 53.4 | 21/44 | 2.6 |
+| Plant Root | 1881-6754 | 1881-6754 | PLANT SCIENCES | ESCI | Q4 | 6.8 | 266/285 | 0.5 |
+| PLANT SCIENCE | 0168-9452 | 1873-2259 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 70.6 | 97/328 | 4.6 |
+| PLANT SCIENCE | 0168-9452 | 1873-2259 | PLANT SCIENCES | SCIE | Q1 | 83.3 | 48/285 | 4.6 |
+| Plant Science Today | 2348-1900 | 2348-1900 | PLANT SCIENCES | ESCI | Q4 | 16.3 | 239/285 | 0.8 |
+| Plant Signaling &amp; Behavior | 1559-2316 | 1559-2324 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 60.5 | 130/328 | 4.1 |
+| Plant Signaling &amp; Behavior | 1559-2316 | 1559-2324 | PLANT SCIENCES | SCIE | Q1 | 78.8 | 61/285 | 4.1 |
+| PLANT SOIL AND ENVIRONMENT | 1214-1178 | 1805-9368 | AGRONOMY | SCIE | Q2 | 68.0 | 43/133 | 2.5 |
+| PLANT SPECIES BIOLOGY | 0913-557X | 1442-1984 | ECOLOGY | SCIE | Q4 | 19.8 | 165/205 | 1.2 |
+| PLANT SPECIES BIOLOGY | 0913-557X | 1442-1984 | PLANT SCIENCES | SCIE | Q3 | 29.6 | 201/285 | 1.2 |
+| Plant Stress | 2667-064X | 2667-064X | PLANT SCIENCES | ESCI | Q1 | 93.9 | 18/285 | 8.1 |
+| PLANT SYSTEMATICS AND EVOLUTION | 0378-2697 | 1615-6110 | EVOLUTIONARY BIOLOGY | SCIE | Q4 | 19.4 | 44/54 | 1.7 |
+| PLANT SYSTEMATICS AND EVOLUTION | 0378-2697 | 1615-6110 | PLANT SCIENCES | SCIE | Q3 | 43.0 | 163/285 | 1.7 |
+| PLANTA | 0032-0935 | 1432-2048 | PLANT SCIENCES | SCIE | Q1 | 82.3 | 51/285 | 4.4 |
+| PLANTA MEDICA | 0032-0943 | 1439-0221 | CHEMISTRY, MEDICINAL | SCIE | Q4 | 24.3 | 55/72 | 2.1 |
+| PLANTA MEDICA | 0032-0943 | 1439-0221 | INTEGRATIVE &amp; COMPLEMENTARY MEDICINE | SCIE | Q2 | 51.0 | 24/48 | 2.1 |
+| PLANTA MEDICA | 0032-0943 | 1439-0221 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q3 | 32.7 | 240/356 | 2.1 |
+| PLANTA MEDICA | 0032-0943 | 1439-0221 | PLANT SCIENCES | SCIE | Q2 | 54.2 | 131/285 | 2.1 |
+| Plants People Planet | N/A | 2572-2611 | BIODIVERSITY CONSERVATION | SCIE | Q1 | 81.2 | 15/77 | 4.0 |
+| Plants People Planet | N/A | 2572-2611 | ECOLOGY | SCIE | Q1 | 77.8 | 46/205 | 4.0 |
+| Plants People Planet | N/A | 2572-2611 | PLANT SCIENCES | SCIE | Q1 | 77.4 | 65/285 | 4.0 |
+| Plants-Basel | 2223-7747 | 2223-7747 | PLANT SCIENCES | SCIE | Q1 | 84.0 | 46/285 | 4.7 |
+| PlantEnvironment Interactions | 2575-6265 | 2575-6265 | PLANT SCIENCES | ESCI | Q3 | 49.3 | 145/285 | 1.9 |
+| Plaridel | 1656-2534 | 1656-2534 | COMMUNICATION | ESCI | Q4 | 18.3 | 186/227 | 0.4 |
+| Plasma | 2571-6182 | 2571-6182 | PHYSICS, FLUIDS &amp; PLASMAS | ESCI | Q2 | 70.9 | 13/43 | 3.1 |
+| Plasma and Fusion Research | 1880-6821 | 1880-6821 | PHYSICS, FLUIDS &amp; PLASMAS | ESCI | Q4 | 1.2 | 43/43 | 0.5 |
+| PLASMA CHEMISTRY AND PLASMA PROCESSING | 0272-4324 | 1572-8986 | ENGINEERING, CHEMICAL | SCIE | Q2 | 51.1 | 90/183 | 3.5 |
+| PLASMA CHEMISTRY AND PLASMA PROCESSING | 0272-4324 | 1572-8986 | PHYSICS, APPLIED | SCIE | Q2 | 61.0 | 75/191 | 3.5 |
+| PLASMA CHEMISTRY AND PLASMA PROCESSING | 0272-4324 | 1572-8986 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q1 | 84.9 | 7/43 | 3.5 |
+| PLASMA PHYSICS AND CONTROLLED FUSION | 0741-3335 | 1361-6587 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q2 | 61.6 | 17/43 | 2.8 |
+| PLASMA PHYSICS REPORTS | 1063-780X | 1562-6938 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q4 | 17.4 | 36/43 | 1.0 |
+| Plasma Processes and Polymers | 1612-8850 | 1612-8869 | PHYSICS, APPLIED | SCIE | Q2 | 55.2 | 86/191 | 3.2 |
+| Plasma Processes and Polymers | 1612-8850 | 1612-8869 | PHYSICS, CONDENSED MATTER | SCIE | Q2 | 56.2 | 36/81 | 3.2 |
+| Plasma Processes and Polymers | 1612-8850 | 1612-8869 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q2 | 75.6 | 11/43 | 3.2 |
+| Plasma Processes and Polymers | 1612-8850 | 1612-8869 | POLYMER SCIENCE | SCIE | Q2 | 50.5 | 48/96 | 3.2 |
+| PLASMA SCIENCE &amp; TECHNOLOGY | 1009-0630 | 2058-6272 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q3 | 33.7 | 29/43 | 1.7 |
+| PLASMA SOURCES SCIENCE &amp; TECHNOLOGY | 0963-0252 | 1361-6595 | PHYSICS, FLUIDS &amp; PLASMAS | SCIE | Q1 | 84.9 | 7/43 | 3.5 |
+| Plasmatology | 2634-8535 | 2634-8535 | HEMATOLOGY | ESCI | Q4 | 8.3 | 95/103 | 0.6 |
+| PLASMID | 0147-619X | 1095-9890 | GENETICS &amp; HEREDITY | SCIE | Q3 | 40.9 | 114/192 | 2.3 |
+| PLASMID | 0147-619X | 1095-9890 | MICROBIOLOGY | SCIE | Q3 | 26.0 | 124/167 | 2.3 |
+| Plasmonics | 1557-1955 | 1557-1963 | CHEMISTRY, PHYSICAL | SCIE | Q2 | 65.7 | 66/191 | 5.6 |
+| Plasmonics | 1557-1955 | 1557-1963 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q2 | 66.6 | 158/472 | 5.6 |
+| Plasmonics | 1557-1955 | 1557-1963 | NANOSCIENCE &amp; NANOTECHNOLOGY | SCIE | Q2 | 59.8 | 60/148 | 5.6 |
+| Plastic and Aesthetic Research | 2347-9264 | 2349-6150 | SURGERY | ESCI | Q2 | 67.4 | 105/321 | 2.3 |
+| PLASTIC AND RECONSTRUCTIVE SURGERY | 0032-1052 | 1529-4242 | SURGERY | SCIE | Q1 | 86.8 | 43/321 | 3.6 |
+| Plastic and Reconstructive Surgery-Global Open | 2169-7574 | 2169-7574 | SURGERY | ESCI | Q2 | 55.0 | 145/321 | 1.9 |
+| Plastic Surgery | 2292-5503 | 2292-5511 | SURGERY | SCIE | Q3 | 31.9 | 219/321 | 1.2 |
+| PLASTICS RUBBER AND COMPOSITES | 1465-8011 | 1743-2898 | MATERIALS SCIENCE, COMPOSITES | SCIE | Q4 | 15.7 | 30/35 | 1.4 |
+| PLASTICS RUBBER AND COMPOSITES | 1465-8011 | 1743-2898 | POLYMER SCIENCE | SCIE | Q4 | 15.1 | 82/96 | 1.4 |
+| PLATELETS | 0953-7104 | 1369-1635 | CELL BIOLOGY | SCIE | Q3 | 37.0 | 131/207 | 3.1 |
+| PLATELETS | 0953-7104 | 1369-1635 | HEMATOLOGY | SCIE | Q2 | 64.6 | 37/103 | 3.1 |
+| Plato Journal | 2079-7567 | 2183-4105 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.1 |
+| Pleura and Peritoneum | 2364-7671 | 2364-768X | ONCOLOGY | ESCI | Q4 | 25.1 | 250/333 | 2.0 |
+| Pleura and Peritoneum | 2364-7671 | 2364-768X | SURGERY | ESCI | Q2 | 57.5 | 137/321 | 2.0 |
+| PLOS BIOLOGY | 1544-9173 | 1545-7885 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q1 | 85.2 | 49/328 | 6.9 |
+| PLOS BIOLOGY | 1544-9173 | 1545-7885 | BIOLOGY | SCIE | Q1 | 94.8 | 6/106 | 6.9 |
+| PLOS Climate | N/A | 2767-3200 | ENVIRONMENTAL SCIENCES | ESCI | Q2 | 74.8 | 100/395 | 5.6 |
+| PLOS Climate | N/A | 2767-3200 | ENVIRONMENTAL STUDIES | ESCI | Q1 | 80.9 | 39/202 | 5.6 |
+| PLoS Computational Biology | 1553-734X | 1553-7358 | BIOCHEMICAL RESEARCH METHODS | SCIE | Q2 | 68.8 | 27/85 | 3.7 |
+| PLoS Computational Biology | 1553-734X | 1553-7358 | MATHEMATICAL &amp; COMPUTATIONAL BIOLOGY | SCIE | Q1 | 82.8 | 12/67 | 3.7 |
+| PLOS Digital Health | N/A | 2767-3170 | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q1 | 95.6 | 9/194 | 7.7 |
+| PLOS Digital Health | N/A | 2767-3170 | MEDICAL INFORMATICS | ESCI | Q1 | 88.0 | 7/54 | 7.7 |
+| PLoS Genetics | 1553-7404 | 1553-7404 | GENETICS &amp; HEREDITY | SCIE | Q2 | 70.6 | 57/192 | 3.9 |
+| PLOS Global Public Health | N/A | 2767-3375 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q2 | 66.5 | 149/443 | 2.8 |
+| PLOS MEDICINE | 1549-1277 | 1549-1676 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q1 | 95.4 | 16/336 | 9.9 |
+| PLoS Neglected Tropical Diseases | 1935-2735 | 1935-2735 | PARASITOLOGY | SCIE | Q1 | 86.2 | 7/47 | 3.6 |
+| PLoS Neglected Tropical Diseases | 1935-2735 | 1935-2735 | TROPICAL MEDICINE | SCIE | Q1 | 83.3 | 5/27 | 3.6 |
+| PLoS One | N/A | 1932-6203 | MULTIDISCIPLINARY SCIENCES | SCIE | Q2 | 66.1 | 48/140 | 2.8 |
+| PLoS Pathogens | 1553-7366 | 1553-7374 | MICROBIOLOGY | SCIE | Q2 | 71.0 | 49/167 | 4.9 |
+| PLoS Pathogens | 1553-7366 | 1553-7374 | PARASITOLOGY | SCIE | Q1 | 92.6 | 4/47 | 4.9 |
+| PLoS Pathogens | 1553-7366 | 1553-7374 | VIROLOGY | SCIE | Q1 | 89.8 | 5/44 | 4.9 |
+| PLOS Sustainability and Transformation | N/A | 2767-3197 | ENVIRONMENTAL SCIENCES | ESCI | Q2 | 58.6 | 164/395 | 4.2 |
+| PLOS Sustainability and Transformation | N/A | 2767-3197 | ENVIRONMENTAL STUDIES | ESCI | Q2 | 67.1 | 67/202 | 4.2 |
+| PLOS Water | N/A | 2767-3219 | ENVIRONMENTAL SCIENCES | ESCI | Q3 | 38.4 | 244/395 | 2.8 |
+| PLOS Water | N/A | 2767-3219 | WATER RESOURCES | ESCI | Q2 | 52.7 | 63/132 | 2.8 |
+| PLOUGHSHARES | 0048-4474 | 2162-0903 | LITERARY REVIEWS | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| Plura-Revista de Estudos de Religiao | 2179-0019 | 2179-0019 | RELIGION | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| Pluralist | 1930-7365 | N/A | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.2 |
+| PM&amp;R | 1934-1482 | 1934-1563 | REHABILITATION | SCIE | Q2 | 60.9 | 69/175 | 2.0 |
+| PM&amp;R | 1934-1482 | 1934-1563 | SPORT SCIENCES | SCIE | Q3 | 48.9 | 70/136 | 2.0 |
+| PMLA-PUBLICATIONS OF THE MODERN LANGUAGE ASSOCIATION OF AMERICA | 0030-8129 | 1938-1530 | LITERATURE | AHCI | N/A | N/A | N/A | 0.7 |
+| PNA-Revista de Investigacion en Didactica de la Matematica | 1886-1350 | 1887-3987 | EDUCATION, SCIENTIFIC DISCIPLINES | ESCI | Q4 | 10.7 | 80/89 | 0.4 |
+| PNAS Nexus | N/A | 2752-6542 | MULTIDISCIPLINARY SCIENCES | ESCI | Q1 | 83.9 | 23/140 | 4.8 |
+| PNAS Nexus | N/A | 2752-6542 | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q1 | 96.9 | 9/275 | 4.8 |
+| Pneuma | 0272-0965 | 1570-0747 | RELIGION | ESCI | N/A | N/A | N/A | 0.2 |
+| PNEUMOLOGIE | 0934-8387 | 1438-8790 | RESPIRATORY SYSTEM | ESCI | Q4 | 18.2 | 88/107 | 1.0 |
+| Pneumon | 1105-848X | 1791-4914 | RESPIRATORY SYSTEM | ESCI | Q4 | 9.8 | 97/107 | 0.6 |
+| Pneumonia | 2200-6133 | 2200-6133 | RESPIRATORY SYSTEM | ESCI | Q2 | 74.3 | 28/107 | 3.8 |
+| Poblacion y Salud en Mesoamerica | 1659-0201 | 1659-0201 | DEMOGRAPHY | ESCI | Q4 | 14.7 | 44/51 | 0.4 |
+| Podium-Sport Leisure and Tourism Review | 2316-932X | 2316-932X | HOSPITALITY, LEISURE, SPORT &amp; TOURISM | ESCI | Q4 | 12.4 | 124/141 | 0.5 |
+| Poe Studies-History Theory Interpretation | 1947-4644 | 1754-6095 | LITERATURE, AMERICAN | AHCI | N/A | N/A | N/A | 0.3 |
+| POETICA-ZEITSCHRIFT FUR SPRACH-UND LITERATURWISSENSCHAFT | 0303-4178 | 2589-0530 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 0.1 |
+| POETICA-ZEITSCHRIFT FUR SPRACH-UND LITERATURWISSENSCHAFT | 0303-4178 | 2589-0530 | LITERATURE | AHCI | N/A | N/A | N/A | 0.1 |
+| POETICS | 0304-422X | 1872-7514 | LITERATURE | AHCI | N/A | N/A | N/A | 2.6 |
+| POETICS | 0304-422X | 1872-7514 | SOCIOLOGY | SSCI | Q1 | 79.1 | 47/222 | 2.6 |
+| POETICS TODAY | 0333-5372 | N/A | LITERATURE | AHCI | N/A | N/A | N/A | 0.5 |
+| POETRY REVIEW | 0032-2156 | 0032-2156 | POETRY | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| POETRY WALES | 0032-2202 | N/A | POETRY | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| POLAR BIOLOGY | 0722-4060 | 1432-2056 | BIODIVERSITY CONSERVATION | SCIE | Q3 | 31.8 | 53/77 | 1.4 |
+| POLAR BIOLOGY | 0722-4060 | 1432-2056 | ECOLOGY | SCIE | Q4 | 25.1 | 154/205 | 1.4 |
+| Polar Geography | 1088-937X | 1939-0513 | GEOGRAPHY, PHYSICAL | ESCI | Q3 | 28.9 | 51/71 | 1.7 |
+| Polar Journal | 2154-896X | 2154-8978 | AREA STUDIES | ESCI | Q1 | 86.1 | 26/184 | 1.8 |
+| Polar Journal | 2154-896X | 2154-8978 | ENVIRONMENTAL STUDIES | ESCI | Q4 | 25.0 | 152/202 | 1.8 |
+| Polar Journal | 2154-896X | 2154-8978 | GEOGRAPHY | ESCI | Q2 | 59.5 | 71/174 | 1.8 |
+| Polar Journal | 2154-896X | 2154-8978 | INTERNATIONAL RELATIONS | ESCI | Q2 | 59.2 | 71/173 | 1.8 |
+| POLAR RECORD | 0032-2474 | 1475-3057 | ECOLOGY | SCIE | Q3 | 30.0 | 144/205 | 1.6 |
+| POLAR RECORD | 0032-2474 | 1475-3057 | ENVIRONMENTAL SCIENCES | SCIE | Q4 | 13.8 | 341/395 | 1.6 |
+| POLAR RESEARCH | 0800-0395 | 1751-8369 | ECOLOGY | SCIE | Q4 | 19.8 | 165/205 | 1.2 |
+| POLAR RESEARCH | 0800-0395 | 1751-8369 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q4 | 23.4 | 199/259 | 1.2 |
+| POLAR RESEARCH | 0800-0395 | 1751-8369 | OCEANOGRAPHY | SCIE | Q4 | 17.2 | 56/67 | 1.2 |
+| Polar Science | 1873-9652 | 1876-4428 | ECOLOGY | SCIE | Q3 | 32.0 | 140/205 | 1.7 |
+| Polar Science | 1873-9652 | 1876-4428 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q3 | 34.2 | 171/259 | 1.7 |
+| Polar-Political and Legal Anthropology Review | 1081-6976 | 1555-2934 | ANTHROPOLOGY | SSCI | Q1 | 81.5 | 27/143 | 1.9 |
+| Police Practice and Research | 1561-4263 | 1477-271X | CRIMINOLOGY &amp; PENOLOGY | ESCI | Q1 | 76.5 | 27/113 | 2.0 |
+| Police Quarterly | 1098-6111 | 1552-745X | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q1 | 90.7 | 11/113 | 2.7 |
+| Policija i Sigurnost-Police and Security | 1330-0229 | 1848-428X | CRIMINOLOGY &amp; PENOLOGY | ESCI | Q4 | 4.9 | 108/113 | 0.2 |
+| Policing &amp; Society | 1043-9463 | 1477-2728 | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q1 | 79.2 | 24/113 | 2.1 |
+| Policing-A Journal of Policy and Practice | 1752-4512 | 1752-4520 | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q2 | 63.3 | 42/113 | 1.8 |
+| POLICING-AN INTERNATIONAL JOURNAL OF POLICE STRATEGIES &amp; MANAGEMENT | 1363-951X | 1758-695X | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q2 | 56.2 | 50/113 | 1.6 |
+| Policy &amp; Practice-A Development Education Review | 1748-135X | 2053-4272 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 16.8 | 633/760 | 0.4 |
+| Policy and Internet | 1944-2866 | 1944-2866 | COMMUNICATION | SSCI | Q1 | 88.3 | 27/227 | 3.6 |
+| Policy and Internet | 1944-2866 | 1944-2866 | POLITICAL SCIENCE | SSCI | Q1 | 87.8 | 41/332 | 3.6 |
+| POLICY AND POLITICS | 0305-5736 | 1470-8442 | POLITICAL SCIENCE | SSCI | Q1 | 86.6 | 45/332 | 3.5 |
+| POLICY AND POLITICS | 0305-5736 | 1470-8442 | PUBLIC ADMINISTRATION | SSCI | Q1 | 77.8 | 22/97 | 3.5 |
+| Policy and Society | 1449-4035 | 1839-3373 | POLITICAL SCIENCE | SSCI | Q1 | 98.9 | 4/332 | 6.2 |
+| Policy and Society | 1449-4035 | 1839-3373 | PUBLIC ADMINISTRATION | SSCI | Q1 | 98.5 | 2/97 | 6.2 |
+| Policy Design and Practice | N/A | 2574-1292 | PUBLIC ADMINISTRATION | ESCI | Q1 | 86.1 | 14/97 | 4.3 |
+| Policy Futures in Education | 1478-2103 | 1478-2103 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q2 | 69.1 | 235/760 | 2.1 |
+| Policy Insights from the Behavioral and Brain Sciences | 2372-7322 | 2372-7330 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q1 | 87.7 | 94/760 | 3.6 |
+| Policy Insights from the Behavioral and Brain Sciences | 2372-7322 | 2372-7330 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q1 | 82.2 | 40/222 | 3.6 |
+| Policy Politics &amp; Nursing Practice | 1527-1544 | 1552-7468 | HEALTH POLICY &amp; SERVICES | ESCI | Q2 | 72.4 | 35/125 | 3.0 |
+| Policy Politics &amp; Nursing Practice | 1527-1544 | 1552-7468 | NURSING | ESCI | Q1 | 84.3 | 31/194 | 3.0 |
+| Policy Reviews in Higher Education | 2332-2969 | 2332-2950 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q2 | 64.8 | 268/760 | 1.9 |
+| POLICY SCIENCES | 0032-2687 | 1573-0891 | PUBLIC ADMINISTRATION | SSCI | Q1 | 88.1 | 12/97 | 4.5 |
+| POLICY SCIENCES | 0032-2687 | 1573-0891 | SOCIAL SCIENCES, INTERDISCIPLINARY | SSCI | Q1 | 95.5 | 13/275 | 4.5 |
+| Policy Studies | 0144-2872 | 1470-1006 | POLITICAL SCIENCE | SSCI | Q1 | 81.5 | 62/332 | 3.1 |
+| Policy Studies | 0144-2872 | 1470-1006 | PUBLIC ADMINISTRATION | SSCI | Q2 | 72.7 | 27/97 | 3.1 |
+| POLICY STUDIES JOURNAL | 0190-292X | 1541-0072 | POLITICAL SCIENCE | SSCI | Q1 | 92.0 | 27/332 | 4.2 |
+| POLICY STUDIES JOURNAL | 0190-292X | 1541-0072 | PUBLIC ADMINISTRATION | SSCI | Q1 | 85.1 | 15/97 | 4.2 |
+| Polimeros-Ciencia e Tecnologia | 0104-1428 | 1678-5169 | POLYMER SCIENCE | SCIE | Q4 | 18.2 | 79/96 | 1.6 |
+| POLIMERY | 0032-2725 | 2957-0263 | POLYMER SCIENCE | SCIE | Q4 | 8.9 | 88/96 | 1.1 |
+| POLIS | 0142-257X | 2051-2996 | CLASSICS | AHCI | N/A | N/A | N/A | 0.2 |
+| Polis-Politicheskiye Issledovaniya | 1026-9487 | 1684-0070 | POLITICAL SCIENCE | ESCI | Q4 | 20.9 | 263/332 | 0.5 |
+| Polish Archaeology in the Mediterranean | 1234-5415 | 2083-537X | ARCHAEOLOGY | ESCI | N/A | N/A | N/A | 0.4 |
+| Polish Archives of Internal Medicine-Polskie Archiwum Medycyny Wewnetrznej | 0032-3772 | 1897-9483 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q1 | 86.5 | 46/336 | 4.8 |
+| Polish Heart Journal-Kardiologia Polska | 0022-9032 | 1897-4279 | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | SCIE | Q1 | 87.6 | 30/237 | 7.4 |
+| Polish Hyperbaric Research | 1734-7009 | 2084-0535 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q4 | 1.9 | 435/443 | 0.2 |
+| Polish Journal of Chemical Technology | 1509-8117 | 1899-4741 | CHEMISTRY, APPLIED | SCIE | Q4 | 20.1 | 62/77 | 1.4 |
+| Polish Journal of Chemical Technology | 1509-8117 | 1899-4741 | ENGINEERING, CHEMICAL | SCIE | Q4 | 21.6 | 144/183 | 1.4 |
+| POLISH JOURNAL OF ECOLOGY | 1505-2249 | N/A | ECOLOGY | SCIE | Q4 | 3.2 | 199/205 | 0.3 |
+| POLISH JOURNAL OF ENVIRONMENTAL STUDIES | 1230-1485 | 2083-5906 | ENVIRONMENTAL SCIENCES | SCIE | Q4 | 13.8 | 341/395 | 1.6 |
+| POLISH JOURNAL OF FOOD AND NUTRITION SCIENCES | 1230-0322 | 2083-6007 | FOOD SCIENCE &amp; TECHNOLOGY | SCIE | Q3 | 36.6 | 119/187 | 2.4 |
+| Polish Journal of Management Studies | 2081-7452 | 2081-7452 | MANAGEMENT | ESCI | Q4 | 16.8 | 355/426 | 1.1 |
+| Polish Journal of Medical Physics and Engineering | 1898-0309 | 1898-0309 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | ESCI | Q4 | 10.8 | 194/217 | 0.8 |
+| Polish Journal of Microbiology | 1733-1331 | 2544-4646 | MICROBIOLOGY | SCIE | Q4 | 13.5 | 145/167 | 1.7 |
+| Polish Journal of Otolaryngology | 0030-6657 | 2300-8423 | OTORHINOLARYNGOLOGY | ESCI | Q4 | 21.6 | 53/67 | 0.8 |
+| POLISH JOURNAL OF PATHOLOGY | 1233-9687 | 1233-9687 | PATHOLOGY | SCIE | Q4 | 12.9 | 78/89 | 0.8 |
+| Polish Journal of Radiology | 0137-7183 | 1899-0967 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | ESCI | Q3 | 32.5 | 147/217 | 1.6 |
+| Polish Journal of Surgery | 0032-373X | 2299-2847 | SURGERY | ESCI | Q3 | 27.6 | 233/321 | 1.0 |
+| POLISH JOURNAL OF VETERINARY SCIENCES | 1505-1773 | 2300-2557 | VETERINARY SCIENCES | SCIE | Q3 | 46.8 | 91/170 | 1.4 |
+| Polish Maritime Research | 1233-2585 | 2083-7429 | ENGINEERING, MARINE | SCIE | Q2 | 63.5 | 10/26 | 2.4 |
+| POLISH POLAR RESEARCH | 0138-0338 | 2081-8262 | ECOLOGY | SCIE | Q4 | 14.9 | 175/205 | 0.9 |
+| POLISH POLAR RESEARCH | 0138-0338 | 2081-8262 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q4 | 16.8 | 216/259 | 0.9 |
+| POLISH REVIEW | 0032-2970 | 2330-0841 | CULTURAL STUDIES | ESCI | Q4 | 8.3 | 61/66 | 0.1 |
+| POLISH REVIEW | 0032-2970 | 2330-0841 | HUMANITIES, MULTIDISCIPLINARY | ESCI | N/A | N/A | N/A | 0.1 |
+| Polish Sociological Review | 1231-1413 | 1231-1413 | SOCIOLOGY | SSCI | Q4 | 16.0 | 187/222 | 0.4 |
+| Polish Yearbook of International Law | 0554-498X | 0554-498X | LAW | ESCI | Q4 | 13.9 | 382/443 | 0.1 |
+| Politeia-Journal of Political Theory Political Philosophy and Sociology of Politics | 2078-5089 | 2587-5914 | POLITICAL SCIENCE | ESCI | Q4 | 15.2 | 282/332 | 0.3 |
+| Politica &amp; Societa | 2240-7901 | 2240-7901 | POLITICAL SCIENCE | ESCI | Q4 | 6.8 | 310/332 | 0.1 |
+| Politica Economica | 1120-9496 | 1973-8218 | ECONOMICS | ESCI | Q4 | 0.9 | 621/626 | &lt;0.1 |
+| POLITICA Y GOBIERNO | 1665-2037 | N/A | POLITICAL SCIENCE | SSCI | Q4 | 11.3 | 295/332 | 0.2 |
+| Politica y Sociedad | 1130-8001 | 1988-3129 | POLITICAL SCIENCE | ESCI | Q4 | 15.2 | 282/332 | 0.3 |
+| POLITICAL ANALYSIS | 1047-1987 | 1476-4989 | POLITICAL SCIENCE | SSCI | Q1 | 99.5 | 2/332 | 7.7 |
+| POLITICAL ANALYSIS | 1047-1987 | 1476-4989 | SOCIAL SCIENCES, MATHEMATICAL METHODS | SSCI | Q1 | 99.3 | 1/70 | 7.7 |
+| POLITICAL BEHAVIOR | 0190-9320 | 1573-6687 | POLITICAL SCIENCE | SSCI | Q1 | 86.6 | 45/332 | 3.5 |
+| POLITICAL COMMUNICATION | 1058-4609 | 1091-7675 | COMMUNICATION | SSCI | Q1 | 97.1 | 7/227 | 5.9 |
+| POLITICAL COMMUNICATION | 1058-4609 | 1091-7675 | POLITICAL SCIENCE | SSCI | Q1 | 98.6 | 5/332 | 5.9 |
+| POLITICAL GEOGRAPHY | 0962-6298 | 1873-5096 | GEOGRAPHY | SSCI | Q1 | 91.1 | 16/174 | 4.6 |
+| POLITICAL GEOGRAPHY | 0962-6298 | 1873-5096 | POLITICAL SCIENCE | SSCI | Q1 | 94.1 | 20/332 | 4.6 |
+| POLITICAL PSYCHOLOGY | 0162-895X | 1467-9221 | POLITICAL SCIENCE | SSCI | Q1 | 83.0 | 57/332 | 3.2 |
+| POLITICAL PSYCHOLOGY | 0162-895X | 1467-9221 | PSYCHOLOGY, SOCIAL | SSCI | Q2 | 74.7 | 20/77 | 3.2 |
+| POLITICAL QUARTERLY | 0032-3179 | 1467-923X | POLITICAL SCIENCE | SSCI | Q2 | 54.4 | 152/332 | 1.6 |
+| Political Research Exchange | N/A | 2474-736X | POLITICAL SCIENCE | ESCI | Q2 | 70.6 | 98/332 | 2.2 |
+| POLITICAL RESEARCH QUARTERLY | 1065-9129 | 1938-274X | POLITICAL SCIENCE | SSCI | Q2 | 64.3 | 119/332 | 1.9 |
+| POLITICAL SCIENCE | 0032-3187 | 2041-0611 | POLITICAL SCIENCE | SSCI | Q2 | 61.0 | 130/332 | 1.8 |
+| POLITICAL SCIENCE QUARTERLY | 0032-3195 | 1538-165X | POLITICAL SCIENCE | SSCI | Q3 | 39.9 | 200/332 | 1.1 |
+| Political Science Research and Methods | 2049-8470 | 2049-8489 | POLITICAL SCIENCE | SSCI | Q1 | 77.0 | 77/332 | 2.5 |
+| POLITICAL STUDIES | 0032-3217 | 1467-9248 | INTERNATIONAL RELATIONS | SSCI | Q1 | 80.6 | 34/173 | 2.8 |
+| POLITICAL STUDIES | 0032-3217 | 1467-9248 | POLITICAL SCIENCE | SSCI | Q1 | 79.1 | 70/332 | 2.8 |
+| Political Studies Review | 1478-9299 | 1478-9302 | POLITICAL SCIENCE | SSCI | Q2 | 70.6 | 98/332 | 2.2 |
+| Political Theology | 1462-317X | 1743-1719 | RELIGION | ESCI | N/A | N/A | N/A | 0.3 |
+| POLITICAL THEORY | 0090-5917 | 1552-7476 | POLITICAL SCIENCE | SSCI | Q2 | 57.4 | 142/332 | 1.7 |
+| POLITICKA EKONOMIE | 0032-3233 | 2336-8225 | ECONOMICS | SSCI | Q3 | 46.2 | 337/626 | 1.4 |
+| POLITICKA EKONOMIE | 0032-3233 | 2336-8225 | POLITICAL SCIENCE | SSCI | Q3 | 48.6 | 171/332 | 1.4 |
+| Politicka Misao-Croatian Political Science Review | 0032-3241 | 1846-8721 | POLITICAL SCIENCE | ESCI | Q4 | 15.2 | 282/332 | 0.3 |
+| Politicke Vedy | 1335-2741 | 1338-5623 | POLITICAL SCIENCE | ESCI | Q4 | 11.3 | 295/332 | 0.2 |
+| Politics | 0263-3957 | 1467-9256 | INTERNATIONAL RELATIONS | SSCI | Q1 | 83.5 | 29/173 | 3.0 |
+| Politics | 0263-3957 | 1467-9256 | POLITICAL SCIENCE | SSCI | Q1 | 81.2 | 63/332 | 3.0 |
+| Politics &amp; Gender | 1743-923X | 1743-9248 | POLITICAL SCIENCE | SSCI | Q1 | 92.3 | 26/332 | 4.3 |
+| Politics &amp; Gender | 1743-923X | 1743-9248 | WOMENS STUDIES | SSCI | Q1 | 99.3 | 1/71 | 4.3 |
+| Politics &amp; Policy | 1555-5623 | 1747-1346 | POLITICAL SCIENCE | ESCI | Q2 | 70.6 | 98/332 | 2.2 |
+| POLITICS &amp; SOCIETY | 0032-3292 | 1552-7514 | POLITICAL SCIENCE | SSCI | Q1 | 83.0 | 57/332 | 3.2 |
+| POLITICS &amp; SOCIETY | 0032-3292 | 1552-7514 | SOCIAL ISSUES | SSCI | Q1 | 85.4 | 11/72 | 3.2 |
+| POLITICS &amp; SOCIETY | 0032-3292 | 1552-7514 | SOCIOLOGY | SSCI | Q1 | 90.8 | 21/222 | 3.2 |
+| Politics and Governance | 2183-2463 | 2183-2463 | POLITICAL SCIENCE | SSCI | Q1 | 77.0 | 77/332 | 2.5 |
+| Politics and Religion | 1755-0483 | 1755-0491 | POLITICAL SCIENCE | SSCI | Q2 | 51.1 | 163/332 | 1.5 |
+| Politics and Religion | 1755-0483 | 1755-0491 | RELIGION | AHCI | N/A | N/A | N/A | 1.5 |
+| Politics and Religion Journal | 1820-6581 | 1820-659X | RELIGION | ESCI | N/A | N/A | N/A | 0.5 |
+| Politics Groups and Identities | 2156-5503 | 2156-5511 | POLITICAL SCIENCE | SSCI | Q3 | 45.9 | 180/332 | 1.3 |
+| Politics Philosophy &amp; Economics | 1470-594X | 1741-3060 | ETHICS | SSCI | Q2 | 63.5 | 29/78 | 1.9 |
+| Politics Philosophy &amp; Economics | 1470-594X | 1741-3060 | POLITICAL SCIENCE | SSCI | Q2 | 64.3 | 119/332 | 1.9 |
+| Politics Religion &amp; Ideology | 2156-7689 | 2156-7697 | HISTORY | AHCI, SSCI | Q1 | 87.4 | 70/553 | 0.7 |
+| Politics Religion &amp; Ideology | 2156-7689 | 2156-7697 | POLITICAL SCIENCE | SSCI | Q3 | 27.9 | 240/332 | 0.7 |
+| Politics Religion &amp; Ideology | 2156-7689 | 2156-7697 | RELIGION | AHCI | N/A | N/A | N/A | 0.7 |
+| Politikon | 0258-9346 | 1470-1014 | POLITICAL SCIENCE | SSCI | Q3 | 39.9 | 200/332 | 1.1 |
+| Politique Europeenne | 1623-6297 | 2105-2875 | POLITICAL SCIENCE | ESCI | Q4 | 11.3 | 295/332 | 0.2 |
+| POLITISCHE VIERTELJAHRESSCHRIFT | 0032-3470 | 1862-2860 | POLITICAL SCIENCE | SSCI | Q1 | 77.0 | 77/332 | 2.5 |
+| Politix | 0295-2319 | 1953-8286 | POLITICAL SCIENCE | SSCI | Q4 | 11.3 | 295/332 | 0.2 |
+| Politologicky Casopis-Czech Journal of Political Science | 1211-3247 | 1805-9503 | POLITICAL SCIENCE | ESCI | Q3 | 25.8 | 247/332 | 0.6 |
+| Politologija | 1392-1681 | 2424-6034 | POLITICAL SCIENCE | ESCI | Q4 | 6.8 | 310/332 | 0.1 |
+| POLITY | 0032-3497 | 1744-1684 | POLITICAL SCIENCE | SSCI | Q3 | 37.2 | 209/332 | 1.0 |
+| Polityka Energetyczna-Energy Policy Journal | 1429-6675 | 2720-569X | ENERGY &amp; FUELS | ESCI | Q4 | 10.2 | 172/191 | 1.3 |
+| Poljoprivreda | 1330-7142 | 1848-8080 | AGRICULTURAL ECONOMICS &amp; POLICY | ESCI | Q3 | 27.8 | 33/45 | 1.2 |
+| Pollutants | N/A | 2673-4672 | ENVIRONMENTAL SCIENCES | ESCI | Q2 | 51.8 | 191/395 | 3.7 |
+| Pollution | 2383-451X | 2383-4501 | ENVIRONMENTAL SCIENCES | ESCI | Q4 | 8.5 | 362/395 | 1.1 |
+| POLYCYCLIC AROMATIC COMPOUNDS | 1040-6638 | 1563-5333 | CHEMISTRY, ORGANIC | SCIE | Q2 | 71.6 | 17/58 | 2.8 |
+| POLYHEDRON | 0277-5387 | 1873-3719 | CHEMISTRY, INORGANIC &amp; NUCLEAR | SCIE | Q2 | 56.7 | 20/45 | 2.8 |
+| POLYHEDRON | 0277-5387 | 1873-3719 | CRYSTALLOGRAPHY | SCIE | Q2 | 69.4 | 10/31 | 2.8 |
+| POLYMER | 0032-3861 | 1873-2291 | POLYMER SCIENCE | SCIE | Q1 | 75.5 | 24/96 | 5.1 |
+| POLYMER BULLETIN | 0170-0839 | 1436-2449 | POLYMER SCIENCE | SCIE | Q2 | 68.2 | 31/96 | 4.2 |
+| Polymer Chemistry | 1759-9954 | 1759-9962 | POLYMER SCIENCE | SCIE | Q2 | 60.9 | 38/96 | 3.9 |
+| POLYMER COMPOSITES | 0272-8397 | 1548-0569 | MATERIALS SCIENCE, COMPOSITES | SCIE | Q2 | 70.0 | 11/35 | 4.9 |
+| POLYMER COMPOSITES | 0272-8397 | 1548-0569 | POLYMER SCIENCE | SCIE | Q2 | 73.4 | 26/96 | 4.9 |
+| POLYMER DEGRADATION AND STABILITY | 0141-3910 | 1873-2321 | POLYMER SCIENCE | SCIE | Q1 | 93.2 | 7/96 | 8.1 |
+| POLYMER ENGINEERING AND SCIENCE | 0032-3888 | 1548-2634 | ENGINEERING, CHEMICAL | SCIE | Q2 | 53.3 | 86/183 | 3.6 |
+| POLYMER ENGINEERING AND SCIENCE | 0032-3888 | 1548-2634 | POLYMER SCIENCE | SCIE | Q2 | 55.7 | 43/96 | 3.6 |
+| POLYMER INTERNATIONAL | 0959-8103 | 1097-0126 | POLYMER SCIENCE | SCIE | Q3 | 44.3 | 54/96 | 3.0 |
+| POLYMER JOURNAL | 0032-3896 | 1349-0540 | POLYMER SCIENCE | SCIE | Q3 | 47.4 | 51/96 | 3.1 |
+| Polymer Reviews | 1558-3724 | 1558-3716 | POLYMER SCIENCE | SCIE | Q1 | 96.4 | 4/96 | 10.5 |
+| POLYMER SCIENCE SERIES A | 0965-545X | 1555-6107 | POLYMER SCIENCE | SCIE | Q4 | 12.0 | 85/96 | 1.2 |
+| POLYMER SCIENCE SERIES B | 1560-0904 | 1555-6123 | POLYMER SCIENCE | SCIE | Q4 | 4.7 | 92/96 | 0.9 |
+| POLYMER SCIENCE SERIES C | 1811-2382 | 1555-614X | POLYMER SCIENCE | SCIE | Q4 | 8.9 | 88/96 | 1.1 |
+| POLYMER TESTING | 0142-9418 | 1873-2348 | MATERIALS SCIENCE, CHARACTERIZATION &amp; TESTING | SCIE | Q1 | 95.9 | 2/37 | 6.4 |
+| POLYMER TESTING | 0142-9418 | 1873-2348 | POLYMER SCIENCE | SCIE | Q1 | 88.0 | 12/96 | 6.4 |
+| POLYMER-KOREA | 0379-153X | 2234-8077 | POLYMER SCIENCE | SCIE | Q4 | 6.8 | 90/96 | 1.0 |
+| Polymer-Plastics Technology and Materials | 2574-0881 | 2574-089X | POLYMER SCIENCE | SCIE | Q2 | 54.7 | 44/96 | 3.5 |
+| Polymers | N/A | 2073-4360 | POLYMER SCIENCE | SCIE | Q1 | 81.8 | 18/96 | 5.8 |
+| POLYMERS &amp; POLYMER COMPOSITES | 0967-3911 | 1478-2391 | MATERIALS SCIENCE, CHARACTERIZATION &amp; TESTING | SCIE | Q2 | 55.4 | 17/37 | 2.3 |
+| POLYMERS &amp; POLYMER COMPOSITES | 0967-3911 | 1478-2391 | MATERIALS SCIENCE, COMPOSITES | SCIE | Q3 | 30.0 | 25/35 | 2.3 |
+| POLYMERS &amp; POLYMER COMPOSITES | 0967-3911 | 1478-2391 | POLYMER SCIENCE | SCIE | Q3 | 31.8 | 66/96 | 2.3 |
+| POLYMERS FOR ADVANCED TECHNOLOGIES | 1042-7147 | 1099-1581 | POLYMER SCIENCE | SCIE | Q2 | 58.9 | 40/96 | 3.8 |
+| Polyoxometalates | 2957-9821 | 2957-9503 | CHEMISTRY, INORGANIC &amp; NUCLEAR | ESCI | Q1 | 94.4 | 3/45 | 10.4 |
+| Polysaccharides | N/A | 2673-4176 | POLYMER SCIENCE | ESCI | Q2 | 64.1 | 35/96 | 4.1 |
+| Pomorstvo-Scientific Journal of Maritime Research | 1332-0718 | 1846-8438 | ENGINEERING, MARINE | ESCI | Q4 | 25.0 | 20/26 | 1.1 |
+| Pomorstvo-Scientific Journal of Maritime Research | 1332-0718 | 1846-8438 | TRANSPORTATION | ESCI | Q4 | 12.9 | 58/66 | 1.1 |
+| PONTE | 0032-423X | N/A | LITERARY REVIEWS | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| Popular Communication | 1540-5702 | 1540-5710 | COMMUNICATION | ESCI | Q3 | 29.7 | 160/227 | 0.7 |
+| Popular Music | 0261-1430 | 1474-0095 | MUSIC | AHCI | N/A | N/A | N/A | 0.3 |
+| POPULAR MUSIC AND SOCIETY | 0300-7766 | 1740-1712 | MUSIC | AHCI | N/A | N/A | N/A | 0.8 |
+| POPULATION | 0032-4663 | 1957-7966 | DEMOGRAPHY | SSCI | Q3 | 40.2 | 31/51 | 1.3 |
+| POPULATION AND DEVELOPMENT REVIEW | 0098-7921 | 1728-4457 | DEMOGRAPHY | SSCI | Q1 | 99.0 | 1/51 | 4.0 |
+| POPULATION AND DEVELOPMENT REVIEW | 0098-7921 | 1728-4457 | SOCIOLOGY | SSCI | Q1 | 95.7 | 10/222 | 4.0 |
+| POPULATION AND ENVIRONMENT | 0199-0039 | 1573-7810 | DEMOGRAPHY | SSCI | Q2 | 69.6 | 16/51 | 2.4 |
+| POPULATION AND ENVIRONMENT | 0199-0039 | 1573-7810 | ENVIRONMENTAL STUDIES | SSCI | Q3 | 36.9 | 128/202 | 2.4 |
+| POPULATION ECOLOGY | 1438-3896 | 1438-390X | ECOLOGY | SCIE | Q3 | 30.0 | 144/205 | 1.6 |
+| Population Health Management | 1942-7891 | 1942-7905 | HEALTH CARE SCIENCES &amp; SERVICES | SCIE | Q3 | 39.9 | 117/194 | 2.1 |
+| Population Health Metrics | 1478-7954 | 1478-7954 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SSCI | Q2 | 74.6 | 113/443 | 3.3 |
+| POPULATION RESEARCH AND POLICY REVIEW | 0167-5923 | 1573-7829 | DEMOGRAPHY | SSCI | Q2 | 57.8 | 22/51 | 2.1 |
+| Population Review | 1549-0955 | 1549-0955 | DEMOGRAPHY | ESCI | Q4 | 4.9 | 49/51 | 0.2 |
+| Population Space and Place | 1544-8444 | 1544-8452 | DEMOGRAPHY | SSCI | Q2 | 69.6 | 16/51 | 2.4 |
+| Population Space and Place | 1544-8444 | 1544-8452 | GEOGRAPHY | SSCI | Q2 | 70.4 | 52/174 | 2.4 |
+| POPULATION STUDIES-A JOURNAL OF DEMOGRAPHY | 0032-4728 | 1477-4747 | DEMOGRAPHY | SSCI | Q2 | 69.6 | 16/51 | 2.4 |
+| Populism | 2588-8064 | 2588-8072 | POLITICAL SCIENCE | ESCI | Q2 | 51.1 | 163/332 | 1.5 |
+| Porcine Health Management | N/A | 2055-5660 | VETERINARY SCIENCES | SCIE | Q1 | 91.5 | 15/170 | 3.2 |
+| Porta Linguarum | 1697-7467 | N/A | EDUCATION &amp; EDUCATIONAL RESEARCH | SSCI | Q2 | 71.8 | 215/760 | 2.2 |
+| Porta Linguarum | 1697-7467 | N/A | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 2.2 |
+| Porta Linguarum | 1697-7467 | N/A | LINGUISTICS | SSCI | Q1 | 78.7 | 67/312 | 2.2 |
+| Portal Hypertension &amp; Cirrhosis | 2770-5838 | 2770-5846 | GASTROENTEROLOGY &amp; HEPATOLOGY | ESCI | Q4 | 16.0 | 129/153 | 1.3 |
+| Portal Hypertension &amp; Cirrhosis | 2770-5838 | 2770-5846 | PERIPHERAL VASCULAR DISEASE | ESCI | Q4 | 24.5 | 76/100 | 1.3 |
+| Portal-Godisnjak Hrvatskog Restauratorskog Zavoda | 1847-9464 | 1848-6681 | ART | ESCI | N/A | N/A | N/A | &lt;0.1 |
+| PORTAL-LIBRARIES AND THE ACADEMY | 1531-2542 | 1530-7131 | INFORMATION SCIENCE &amp; LIBRARY SCIENCE | SSCI | Q3 | 42.7 | 99/172 | 1.2 |
+| Portes-Revista Mexicana de Estudios sobre la Cuenca del Pacifico | 1870-6800 | 1870-6800 | ECONOMICS | ESCI | Q4 | 0.9 | 621/626 | &lt;0.1 |
+| Portugaliae Electrochimica Acta | 0872-1904 | 0872-1904 | ELECTROCHEMISTRY | ESCI | Q4 | 10.2 | 40/44 | 1.1 |
+| Portugaliae Mathematica | 0032-5155 | 1662-2758 | MATHEMATICS | SCIE | Q3 | 47.5 | 259/492 | 0.7 |
+| Portugaliae Mathematica | 0032-5155 | 1662-2758 | MATHEMATICS, APPLIED | SCIE | Q4 | 22.8 | 267/345 | 0.7 |
+| Portuguese Economic Journal | 1617-982X | 1617-9838 | ECONOMICS | SSCI | Q3 | 36.5 | 398/626 | 1.1 |
+| Portuguese Journal of Public Health | 2504-3137 | 2504-3145 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q4 | 12.1 | 390/443 | 0.9 |
+| PORTUGUESE STUDIES | 0267-5315 | 2222-4270 | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | 0.1 |
+| POSITIF | 0048-4911 | N/A | FILM, RADIO, TELEVISION | AHCI | N/A | N/A | N/A | 3.0 |
+| Positions-Asia Critique | 1067-9847 | 1527-8271 | ASIAN STUDIES | AHCI | N/A | N/A | N/A | 0.7 |
+| POSITIVITY | 1385-1292 | 1572-9281 | MATHEMATICS | SCIE | Q2 | 73.7 | 130/492 | 1.1 |
+| POST-COMMUNIST ECONOMIES | 1463-1377 | 1465-3958 | ECONOMICS | SSCI | Q3 | 44.0 | 351/626 | 1.3 |
+| Post-Medieval Archaeology | 0079-4236 | 1745-8137 | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 0.5 |
+| POST-SOVIET AFFAIRS | 1060-586X | 1938-2855 | AREA STUDIES | SSCI | Q1 | 98.6 | 3/184 | 3.9 |
+| POST-SOVIET AFFAIRS | 1060-586X | 1938-2855 | ECONOMICS | SSCI | Q1 | 85.7 | 90/626 | 3.9 |
+| POST-SOVIET AFFAIRS | 1060-586X | 1938-2855 | POLITICAL SCIENCE | SSCI | Q1 | 90.5 | 32/332 | 3.9 |
+| Postcolonial Studies | 1368-8790 | 1466-1888 | CULTURAL STUDIES | AHCI, SSCI | Q2 | 62.9 | 25/66 | 0.8 |
+| Postcolonial Studies | 1368-8790 | 1466-1888 | HISTORY | AHCI, SSCI | Q1 | 90.9 | 51/553 | 0.8 |
+| POSTEPY BIOLOGII KOMORKI | 0324-833X | 2080-2218 | CELL BIOLOGY | SCIE | Q4 | 0.2 | 207/207 | &lt;0.1 |
+| Postepy Dermatologii i Alergologii | 1642-395X | 2299-0046 | ALLERGY | SCIE | Q3 | 33.8 | 27/40 | 1.8 |
+| Postepy Dermatologii i Alergologii | 1642-395X | 2299-0046 | DERMATOLOGY | SCIE | Q3 | 38.9 | 61/99 | 1.8 |
+| Postepy Higieny I Medycyny Doswiadczalnej | 0032-5449 | 1732-2693 | MEDICINE, RESEARCH &amp; EXPERIMENTAL | SCIE | Q4 | 6.0 | 180/191 | 0.4 |
+| Postepy Psychiatrii i Neurologii | 1230-2813 | 1230-2813 | PSYCHIATRY | ESCI | Q3 | 25.4 | 219/293 | 1.5 |
+| Postepy w Chirurgii Glowy i Szyi-Advances in Head and Neck Surgery | 1643-9279 | 2084-9842 | SURGERY | ESCI | Q4 | 0.8 | 319/321 | &lt;0.1 |
+| Postepy w Kardiologii Interwencyjnej | 1734-9338 | 1897-4295 | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | SCIE | Q3 | 39.9 | 143/237 | 2.0 |
+| POSTGRADUATE MEDICAL JOURNAL | 0032-5473 | 1469-0756 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q1 | 81.1 | 64/336 | 3.6 |
+| POSTGRADUATE MEDICINE | 0032-5481 | 1941-9260 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q2 | 74.9 | 85/336 | 2.7 |
+| POSTHARVEST BIOLOGY AND TECHNOLOGY | 0925-5214 | 1873-2356 | AGRONOMY | SCIE | Q1 | 95.1 | 7/133 | 7.3 |
+| POSTHARVEST BIOLOGY AND TECHNOLOGY | 0925-5214 | 1873-2356 | FOOD SCIENCE &amp; TECHNOLOGY | SCIE | Q1 | 89.0 | 21/187 | 7.3 |
+| POSTHARVEST BIOLOGY AND TECHNOLOGY | 0925-5214 | 1873-2356 | HORTICULTURE | SCIE | Q1 | 94.4 | 3/45 | 7.3 |
+| Postmedieval-A Journal of Medieval Cultural Studies | 2040-5960 | 2040-5979 | CULTURAL STUDIES | AHCI, SSCI | Q3 | 46.2 | 36/66 | 0.5 |
+| Postmedieval-A Journal of Medieval Cultural Studies | 2040-5960 | 2040-5979 | MEDIEVAL &amp; RENAISSANCE STUDIES | AHCI | N/A | N/A | N/A | 0.5 |
+| POSTMODERN CULTURE | 1053-1920 | N/A | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | 0.2 |
+| POTATO RESEARCH | 0014-3065 | 1871-4528 | AGRONOMY | SCIE | Q1 | 83.1 | 23/133 | 3.4 |
+| POTENTIAL ANALYSIS | 0926-2601 | 1572-929X | MATHEMATICS | SCIE | Q1 | 80.8 | 95/492 | 1.3 |
+| Potestas | 1888-9867 | 2340-499X | ART | ESCI | N/A | N/A | N/A | 0.1 |
+| Potestas | 1888-9867 | 2340-499X | HISTORY | ESCI | Q3 | 30.1 | 387/553 | 0.1 |
+| Potestas | 1888-9867 | 2340-499X | HUMANITIES, MULTIDISCIPLINARY | ESCI | N/A | N/A | N/A | 0.1 |
+| Poultry | N/A | 2674-1164 | AGRICULTURE, DAIRY &amp; ANIMAL SCIENCE | ESCI | Q2 | 73.0 | 24/87 | 2.5 |
+| POULTRY SCIENCE | 0032-5791 | 1525-3171 | AGRICULTURE, DAIRY &amp; ANIMAL SCIENCE | SCIE | Q1 | 92.5 | 7/87 | 4.5 |
+| Poultry Science Journal | 2345-6604 | 2345-6566 | AGRICULTURE, DAIRY &amp; ANIMAL SCIENCE | ESCI | Q3 | 27.0 | 64/87 | 1.0 |
+| Poverty &amp; Public Policy | 1944-2858 | 1944-2858 | SOCIAL WORK | ESCI | Q3 | 41.9 | 58/99 | 1.1 |
+| POWDER DIFFRACTION | 0885-7156 | 1945-7413 | MATERIALS SCIENCE, CHARACTERIZATION &amp; TESTING | SCIE | Q2 | 60.8 | 15/37 | 2.5 |
+| POWDER METALLURGY | 0032-5899 | 1743-2901 | METALLURGY &amp; METALLURGICAL ENGINEERING | SCIE | Q3 | 36.6 | 62/97 | 1.6 |
+| POWDER METALLURGY AND METAL CERAMICS | 1068-1302 | 1573-9066 | MATERIALS SCIENCE, CERAMICS | SCIE | Q4 | 19.1 | 28/34 | 0.8 |
+| POWDER METALLURGY AND METAL CERAMICS | 1068-1302 | 1573-9066 | METALLURGY &amp; METALLURGICAL ENGINEERING | SCIE | Q4 | 17.0 | 81/97 | 0.8 |
+| POWDER TECHNOLOGY | 0032-5910 | 1873-328X | ENGINEERING, CHEMICAL | SCIE | Q2 | 71.9 | 52/183 | 5.5 |
+| Power and Education | N/A | 1757-7438 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q2 | 50.1 | 380/760 | 1.4 |
+| Power Electronic Devices and Components | N/A | 2772-3704 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | ESCI | Q3 | 31.0 | 255/369 | 1.9 |
+| Power Electronics and Drives | 2451-0262 | 2543-4292 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | ESCI | Q3 | 25.6 | 275/369 | 1.7 |
+| Poznan Studies in Contemporary Linguistics | 0137-2459 | 1897-7499 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 0.4 |
+| Poznan Studies in Contemporary Linguistics | 0137-2459 | 1897-7499 | LINGUISTICS | SSCI | Q4 | 18.8 | 254/312 | 0.4 |
+| PPAR Research | 1687-4757 | 1687-4765 | MEDICINE, RESEARCH &amp; EXPERIMENTAL | SCIE | Q2 | 55.2 | 86/191 | 3.3 |
+| Prace Filologiczne-Literaturoznawstwo | 2084-6045 | 2658-2503 | LITERARY THEORY &amp; CRITICISM | ESCI | N/A | N/A | N/A | 0.1 |
+| Prace Filologiczne-Literaturoznawstwo | 2084-6045 | 2658-2503 | LITERATURE, SLAVIC | ESCI | N/A | N/A | N/A | 0.1 |
+| Prace Komisji Geografii Przemyslu Polskiego Towarzystwa Geograficznego-Studies of the Industrial Geography Commission of the Polish Geographical Society | 2080-1653 | 2449-903X | GEOGRAPHY | ESCI | Q4 | 22.7 | 135/174 | 0.5 |
+| Practical Diabetes | 2047-2897 | 2047-2900 | ENDOCRINOLOGY &amp; METABOLISM | ESCI | Q4 | 8.3 | 182/198 | 0.7 |
+| PRACTICAL GASTROENTEROLOGY | 0277-4208 | 0277-4208 | GASTROENTEROLOGY &amp; HEPATOLOGY | ESCI | Q4 | 1.0 | 152/153 | 0.1 |
+| Practical Laboratory Medicine | N/A | 2352-5517 | MEDICAL LABORATORY TECHNOLOGY | ESCI | Q3 | 40.9 | 20/33 | 1.8 |
+| PRACTICAL NEUROLOGY | 1474-7758 | 1474-7766 | CLINICAL NEUROLOGY | ESCI | Q3 | 45.8 | 161/296 | 2.5 |
+| Practical Radiation Oncology | 1879-8500 | 1879-8500 | ONCOLOGY | SCIE | Q2 | 64.1 | 120/333 | 3.9 |
+| Practical Radiation Oncology | 1879-8500 | 1879-8500 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | SCIE | Q1 | 79.0 | 46/217 | 3.9 |
+| Practical Theology | 1756-073X | 1756-0748 | RELIGION | ESCI | N/A | N/A | N/A | 0.4 |
+| Practice Periodical on Structural Design and Construction | 1084-0680 | 1943-5576 | ENGINEERING, CIVIL | ESCI | Q3 | 40.2 | 116/193 | 2.0 |
+| Praehistorische Zeitschrift | 0079-4848 | 1613-0804 | ANTHROPOLOGY | SSCI | Q4 | 22.0 | 112/143 | 0.4 |
+| Praehistorische Zeitschrift | 0079-4848 | 1613-0804 | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 0.4 |
+| Pragmatic and Observational Research | 1179-7266 | 1179-7266 | MEDICINE, GENERAL &amp; INTERNAL | ESCI | Q1 | 77.8 | 75/336 | 2.9 |
+| Pragmatics | 1018-2101 | 2406-4238 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 0.5 |
+| Pragmatics | 1018-2101 | 2406-4238 | LINGUISTICS | SSCI | Q3 | 26.1 | 231/312 | 0.5 |
+| Pragmatics &amp; Cognition | 0929-0907 | 1569-9943 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 1.0 |
+| Pragmatics &amp; Cognition | 0929-0907 | 1569-9943 | LINGUISTICS | SSCI | Q3 | 46.0 | 169/312 | 1.0 |
+| Pragmatics and Society | 1878-9714 | 1878-9722 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 0.5 |
+| Pragmatics and Society | 1878-9714 | 1878-9722 | LINGUISTICS | SSCI | Q3 | 26.1 | 231/312 | 0.5 |
+| Prague Economic Papers | 1210-0455 | 2336-730X | ECONOMICS | SSCI | Q3 | 26.3 | 462/626 | 0.8 |
+| Praktische Metallographie-Practical Metallography | 0032-678X | 2195-8599 | METALLURGY &amp; METALLURGICAL ENGINEERING | SCIE | Q4 | 22.2 | 76/97 | 0.9 |
+| PRAMANA-JOURNAL OF PHYSICS | 0304-4289 | 0973-7111 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q2 | 60.3 | 45/112 | 2.3 |
+| Pratiques Psychologiques | 1269-1763 | N/A | PSYCHOLOGY | SCIE | Q4 | 10.2 | 84/93 | 0.5 |
+| Pratiques Psychologiques | 1269-1763 | N/A | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q4 | 16.0 | 187/222 | 0.5 |
+| Pravention und Gesundheitsforderung | 1861-6755 | 1861-6763 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q4 | 4.2 | 425/443 | 0.4 |
+| Pravni Vjesnik | 0352-5317 | 1849-0840 | LAW | ESCI | Q4 | 13.9 | 382/443 | 0.1 |
+| Pravni zapisi | 2217-2815 | 2406-1387 | LAW | ESCI | Q3 | 29.0 | 315/443 | 0.3 |
+| Pravo-Zhurnal Vysshei Shkoly Ekonomiki | 2072-8166 | 2072-8166 | LAW | ESCI | Q4 | 13.9 | 382/443 | 0.1 |
+| Pravoprimenenie-Law Enforcement Review | 2542-1514 | 2658-4050 | LAW | ESCI | Q4 | 22.7 | 343/443 | 0.2 |
+| Prawne Problemy Gornictwa i Ochrony Srodowiska | 2451-3431 | 2451-3431 | ENVIRONMENTAL STUDIES | ESCI | Q4 | 3.2 | 196/202 | 0.2 |
+| Prawne Problemy Gornictwa i Ochrony Srodowiska | 2451-3431 | 2451-3431 | LAW | ESCI | Q4 | 22.7 | 343/443 | 0.2 |
+| Praxis &amp; Saber | 2216-0159 | 2462-8603 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 13.9 | 655/760 | 0.3 |
+| PRAXIS DER KINDERPSYCHOLOGIE UND KINDERPSYCHIATRIE | 0032-7034 | 2196-8225 | PSYCHIATRY | SSCI | Q4 | 4.3 | 281/293 | 0.3 |
+| PRAXIS DER KINDERPSYCHOLOGIE UND KINDERPSYCHIATRIE | 0032-7034 | 2196-8225 | PSYCHOLOGY, DEVELOPMENTAL | SSCI | Q4 | 2.6 | 93/95 | 0.3 |
+| Praxis-Colombia | 1657-4915 | 2389-7856 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 16.8 | 633/760 | 0.4 |
+| PRECAMBRIAN RESEARCH | 0301-9268 | 1872-7433 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q2 | 57.3 | 111/259 | 2.7 |
+| Precedente | 1657-6535 | 1657-6535 | LAW | ESCI | Q4 | 13.9 | 382/443 | 0.1 |
+| PRECISION AGRICULTURE | 1385-2256 | 1573-1618 | AGRICULTURE, MULTIDISCIPLINARY | SCIE | Q1 | 91.1 | 9/95 | 7.6 |
+| Precision and Future Medicine | 2508-7940 | 2508-7959 | MEDICINE, GENERAL &amp; INTERNAL | ESCI | Q3 | 28.4 | 241/336 | 0.5 |
+| Precision Chemistry | N/A | 2771-9316 | CHEMISTRY, MULTIDISCIPLINARY | ESCI | Q1 | 78.6 | 54/250 | 7.7 |
+| Precision Clinical Medicine | 2096-5303 | 2516-1571 | MEDICINE, RESEARCH &amp; EXPERIMENTAL | ESCI | Q1 | 79.8 | 39/191 | 6.4 |
+| PRECISION ENGINEERING-JOURNAL OF THE INTERNATIONAL SOCIETIES FOR PRECISION ENGINEERING AND NANOTECHNOLOGY | 0141-6359 | 1873-2372 | ENGINEERING, MANUFACTURING | SCIE | Q2 | 65.5 | 25/71 | 4.5 |
+| PRECISION ENGINEERING-JOURNAL OF THE INTERNATIONAL SOCIETIES FOR PRECISION ENGINEERING AND NANOTECHNOLOGY | 0141-6359 | 1873-2372 | ENGINEERING, MULTIDISCIPLINARY | SCIE | Q1 | 82.3 | 32/178 | 4.5 |
+| PRECISION ENGINEERING-JOURNAL OF THE INTERNATIONAL SOCIETIES FOR PRECISION ENGINEERING AND NANOTECHNOLOGY | 0141-6359 | 1873-2372 | INSTRUMENTS &amp; INSTRUMENTATION | SCIE | Q1 | 75.9 | 20/81 | 4.5 |
+| PRECISION ENGINEERING-JOURNAL OF THE INTERNATIONAL SOCIETIES FOR PRECISION ENGINEERING AND NANOTECHNOLOGY | 0141-6359 | 1873-2372 | NANOSCIENCE &amp; NANOTECHNOLOGY | SCIE | Q2 | 51.0 | 73/148 | 4.5 |
+| Precision Medical Sciences | 2642-2514 | 2642-2514 | MEDICINE, RESEARCH &amp; EXPERIMENTAL | ESCI | Q4 | 9.2 | 174/191 | 0.6 |
+| Precision Radiation Oncology | 2398-7324 | 2398-7324 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | ESCI | Q1 | 76.7 | 51/217 | 3.6 |
+| Pregnancy Hypertension-An International Journal of Womens Cardiovascular Health | 2210-7789 | 2210-7789 | OBSTETRICS &amp; GYNECOLOGY | SCIE | Q3 | 45.8 | 78/143 | 2.0 |
+| Pregnancy Hypertension-An International Journal of Womens Cardiovascular Health | 2210-7789 | 2210-7789 | PERIPHERAL VASCULAR DISEASE | SCIE | Q3 | 37.5 | 63/100 | 2.0 |
+| Prehospital and Disaster Medicine | 1049-023X | 1945-1938 | EMERGENCY MEDICINE | SCIE | Q1 | 86.4 | 8/55 | 4.1 |
+| Prehospital Emergency Care | 1090-3127 | 1545-0066 | EMERGENCY MEDICINE | SCIE | Q2 | 59.1 | 23/55 | 2.0 |
+| Prehospital Emergency Care | 1090-3127 | 1545-0066 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q3 | 44.6 | 246/443 | 2.0 |
+| PRENATAL DIAGNOSIS | 0197-3851 | 1097-0223 | GENETICS &amp; HEREDITY | SCIE | Q2 | 61.7 | 74/192 | 3.1 |
+| PRENATAL DIAGNOSIS | 0197-3851 | 1097-0223 | OBSTETRICS &amp; GYNECOLOGY | SCIE | Q1 | 77.3 | 33/143 | 3.1 |
+| PREPARATIVE BIOCHEMISTRY &amp; BIOTECHNOLOGY | 1082-6068 | 1532-2297 | BIOCHEMICAL RESEARCH METHODS | SCIE | Q3 | 34.7 | 56/85 | 2.2 |
+| PREPARATIVE BIOCHEMISTRY &amp; BIOTECHNOLOGY | 1082-6068 | 1532-2297 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q4 | 21.5 | 258/328 | 2.2 |
+| PREPARATIVE BIOCHEMISTRY &amp; BIOTECHNOLOGY | 1082-6068 | 1532-2297 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q3 | 29.7 | 127/180 | 2.2 |
+| PRESENCE-Virtual and Augmented Reality | 1054-7460 | 1531-3263 | COMPUTER SCIENCE, CYBERNETICS | SCIE | Q4 | 25.0 | 26/34 | 1.5 |
+| PRESENCE-Virtual and Augmented Reality | 1054-7460 | 1531-3263 | COMPUTER SCIENCE, SOFTWARE ENGINEERING | SCIE | Q3 | 25.4 | 96/128 | 1.5 |
+| Present Environment and Sustainable Development | 1843-5971 | 2284-7820 | GEOGRAPHY | ESCI | Q3 | 30.7 | 121/174 | 0.7 |
+| Presente y Pasado-Revista de Historia | 1316-1369 | 2343-5682 | HISTORY | ESCI | Q4 | 10.9 | 493/553 | &lt;0.1 |
+| PRESERVATION | 1090-9931 | N/A | HISTORY | AHCI | Q4 | 10.9 | 493/553 | &lt;0.1 |
+| Presidential Studies Quarterly | 0360-4918 | 1741-5705 | POLITICAL SCIENCE | SSCI | Q3 | 45.9 | 180/332 | 1.3 |
+| PRESLIA | 0032-7786 | 2570-950X | PLANT SCIENCES | SCIE | Q2 | 68.9 | 89/285 | 3.3 |
+| Presse Medicale | 0755-4982 | 2213-0276 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q1 | 87.1 | 44/336 | 5.0 |
+| Preternature-Critical and Historical Studies on the Preternatural | 2161-2196 | 2161-2188 | HUMANITIES, MULTIDISCIPLINARY | ESCI | N/A | N/A | N/A | 0.1 |
+| Preventing Chronic Disease | 1545-1151 | 1545-1151 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE, SSCI | Q1 | 91.1 | 40/443 | 5.6 |
+| Preventing School Failure | 1045-988X | 1940-4387 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q3 | 37.4 | 476/760 | 1.0 |
+| PREVENTION SCIENCE | 1389-4986 | 1573-6695 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SSCI | Q2 | 58.1 | 186/443 | 2.5 |
+| Preventive Medicine | 0091-7435 | 1096-0260 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q1 | 79.9 | 68/336 | 3.2 |
+| Preventive Medicine | 0091-7435 | 1096-0260 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q2 | 73.0 | 120/443 | 3.2 |
+| Preventive Medicine Reports | N/A | 2211-3355 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q2 | 66.5 | 149/443 | 2.8 |
+| Preventive Nutrition and Food Science | 2287-1098 | 2287-8602 | FOOD SCIENCE &amp; TECHNOLOGY | ESCI | Q3 | 42.5 | 108/187 | 2.8 |
+| Preventive Nutrition and Food Science | 2287-1098 | 2287-8602 | NUTRITION &amp; DIETETICS | ESCI | Q3 | 44.3 | 64/114 | 2.8 |
+| PREVENTIVE VETERINARY MEDICINE | 0167-5877 | 1873-1716 | VETERINARY SCIENCES | SCIE | Q1 | 86.2 | 24/170 | 2.8 |
+| Prikladnaya Diskretnaya Matematika | 2071-0410 | 2311-2263 | MATHEMATICS, APPLIED | ESCI | Q4 | 0.7 | 343/345 | 0.1 |
+| Prilozi Instituta za Arheologiju u Zagrebu | 1330-0644 | 1848-6371 | ARCHAEOLOGY | ESCI | N/A | N/A | N/A | 0.1 |
+| PRIMARY CARE | 0095-4543 | 1558-299X | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q1 | 84.4 | 53/336 | 4.1 |
+| PRIMARY CARE | 0095-4543 | 1558-299X | PRIMARY HEALTH CARE | SCIE | Q1 | 84.5 | 5/29 | 4.1 |
+| Primary Care Diabetes | 1751-9918 | 1878-0210 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q3 | 28.5 | 142/198 | 2.3 |
+| Primary Care Diabetes | 1751-9918 | 1878-0210 | PRIMARY HEALTH CARE | SCIE | Q2 | 60.3 | 12/29 | 2.3 |
+| Primary Health Care Research &amp; Development | 1463-4236 | 1477-1128 | PRIMARY HEALTH CARE | SCIE | Q2 | 53.4 | 14/29 | 2.0 |
+| PRIMATES | 0032-8332 | 1610-7365 | ZOOLOGY | SCIE | Q2 | 64.8 | 65/183 | 1.5 |
+| Primenjena Psihologija | 1821-0147 | 2334-7287 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 20.0 | 178/222 | 0.6 |
+| Primerjalna Knjizevnost | 0351-1189 | 0351-1189 | LITERATURE, SLAVIC | AHCI | N/A | N/A | N/A | 0.2 |
+| PRINT QUARTERLY | 0265-8305 | N/A | ART | AHCI | N/A | N/A | N/A | 0.3 |
+| Prion | 1933-6896 | 1933-690X | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q4 | 13.0 | 286/328 | 1.7 |
+| Prism-Theory and Modern Chinese Literature | 2578-3491 | 2578-3505 | ASIAN STUDIES | ESCI | N/A | N/A | N/A | 0.2 |
+| Prism-Theory and Modern Chinese Literature | 2578-3491 | 2578-3505 | LITERATURE | ESCI | N/A | N/A | N/A | 0.2 |
+| Prisma Social | 1989-3469 | 1989-3469 | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q3 | 38.4 | 170/275 | 0.7 |
+| PRISON JOURNAL | 0032-8855 | 1552-7522 | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q3 | 26.1 | 84/113 | 1.0 |
+| PROBABILISTIC ENGINEERING MECHANICS | 0266-8920 | 1878-4275 | ENGINEERING, MECHANICAL | SCIE | Q1 | 79.1 | 39/184 | 4.1 |
+| PROBABILISTIC ENGINEERING MECHANICS | 0266-8920 | 1878-4275 | MECHANICS | SCIE | Q1 | 78.8 | 37/172 | 4.1 |
+| PROBABILISTIC ENGINEERING MECHANICS | 0266-8920 | 1878-4275 | STATISTICS &amp; PROBABILITY | SCIE | Q1 | 95.6 | 8/170 | 4.1 |
+| Probability and Mathematical Statistics-Poland | 0208-4147 | N/A | STATISTICS &amp; PROBABILITY | SCIE | Q4 | 0.9 | 169/170 | 0.1 |
+| PROBABILITY IN THE ENGINEERING AND INFORMATIONAL SCIENCES | 0269-9648 | 1469-8951 | ENGINEERING, INDUSTRIAL | SCIE | Q4 | 16.7 | 58/69 | 1.1 |
+| PROBABILITY IN THE ENGINEERING AND INFORMATIONAL SCIENCES | 0269-9648 | 1469-8951 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q4 | 11.5 | 97/109 | 1.1 |
+| PROBABILITY IN THE ENGINEERING AND INFORMATIONAL SCIENCES | 0269-9648 | 1469-8951 | STATISTICS &amp; PROBABILITY | SCIE | Q3 | 41.5 | 100/170 | 1.1 |
+| Probability Surveys | 1549-5787 | 1549-5787 | STATISTICS &amp; PROBABILITY | ESCI | Q2 | 71.5 | 49/170 | 1.8 |
+| PROBABILITY THEORY AND RELATED FIELDS | 0178-8051 | 1432-2064 | STATISTICS &amp; PROBABILITY | SCIE | Q1 | 75.6 | 42/170 | 1.9 |
+| Probability Uncertainty and Quantitative Risk | 2095-9672 | 2367-0126 | STATISTICS &amp; PROBABILITY | ESCI | Q3 | 25.6 | 127/170 | 0.8 |
+| PROBATION JOURNAL | 0264-5505 | 1741-3079 | CRIMINOLOGY &amp; PENOLOGY | ESCI | Q1 | 76.5 | 27/113 | 2.0 |
+| Probiotics and Antimicrobial Proteins | 1867-1306 | 1867-1314 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q1 | 76.9 | 42/180 | 5.3 |
+| Probiotics and Antimicrobial Proteins | 1867-1306 | 1867-1314 | MICROBIOLOGY | SCIE | Q1 | 75.7 | 41/167 | 5.3 |
+| PROBLEMAS DEL DESARROLLO | 2007-8951 | 2007-8951 | DEVELOPMENT STUDIES | ESCI | Q4 | 2.3 | 65/66 | 0.3 |
+| PROBLEMAS DEL DESARROLLO | 2007-8951 | 2007-8951 | ECONOMICS | ESCI | Q4 | 7.3 | 581/626 | 0.3 |
+| Problemele Energeticii Regionale | 1857-0070 | 1857-0070 | ENERGY &amp; FUELS | ESCI | Q4 | 0.8 | 190/191 | 0.2 |
+| Problemos | 1392-1126 | 2424-6158 | PHILOSOPHY | AHCI | N/A | N/A | N/A | 0.3 |
+| Problems of Atomic Science and Technology | 1562-6016 | 1562-6016 | PHYSICS, NUCLEAR | ESCI | Q4 | 11.4 | 20/22 | 0.5 |
+| Problems of Education in the 21st Century | 1822-7864 | 2538-7111 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 24.1 | 577/760 | 0.6 |
+| Problems of Information Transmission | 0032-9460 | 1608-3253 | COMPUTER SCIENCE, THEORY &amp; METHODS | SCIE | Q4 | 23.6 | 112/146 | 0.9 |
+| Problems of Information Transmission | 0032-9460 | 1608-3253 | MATHEMATICS, APPLIED | SCIE | Q3 | 34.9 | 225/345 | 0.9 |
+| PROBLEMS OF POST-COMMUNISM | 1075-8216 | 1557-783X | POLITICAL SCIENCE | SSCI | Q1 | 77.0 | 77/332 | 2.5 |
+| Problemy Analiza-Issues of Analysis | 2306-3424 | 2306-3432 | MATHEMATICS | ESCI | Q1 | 80.8 | 95/492 | 1.3 |
+| Problemy Ekorozwoju | 1895-6912 | 2080-1971 | ENVIRONMENTAL STUDIES | SSCI | Q4 | 17.6 | 167/202 | 1.4 |
+| Problemy Istoricheskoi Poetiki | 1026-9479 | 2411-4642 | LITERARY THEORY &amp; CRITICISM | ESCI | N/A | N/A | N/A | 0.3 |
+| Problemy Muzykalnoi Nauki-Music Scholarship | 2782-358X | 2782-3598 | MUSIC | ESCI | N/A | N/A | N/A | 0.1 |
+| PROBUS | 0921-4771 | 1613-4079 | LANGUAGE &amp; LINGUISTICS | AHCI | N/A | N/A | N/A | 1.0 |
+| PROBUS | 0921-4771 | 1613-4079 | LINGUISTICS | SSCI | Q3 | 46.0 | 169/312 | 1.0 |
+| Proceedings of Singapore Healthcare | 2010-1058 | 2059-2329 | MEDICINE, GENERAL &amp; INTERNAL | ESCI | Q3 | 28.4 | 241/336 | 0.5 |
+| Proceedings of the ACM on Computer Graphics and Interactive Techniques | N/A | 2577-6193 | COMPUTER SCIENCE, SOFTWARE ENGINEERING | ESCI | Q2 | 59.8 | 52/128 | 3.1 |
+| Proceedings of the ACM on Human Computer Interaction | N/A | 2573-0142 | COMPUTER SCIENCE, CYBERNETICS | ESCI | Q1 | 77.9 | 8/34 | 4.9 |
+| Proceedings of the ACM on Human Computer Interaction | N/A | 2573-0142 | COMPUTER SCIENCE, INFORMATION SYSTEMS | ESCI | Q2 | 71.2 | 77/266 | 4.9 |
+| Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies-IMWUT | N/A | 2474-9567 | COMPUTER SCIENCE, INFORMATION SYSTEMS | ESCI | Q1 | 84.0 | 43/266 | 6.2 |
+| Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies-IMWUT | N/A | 2474-9567 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | ESCI | Q1 | 85.2 | 55/369 | 6.2 |
+| Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies-IMWUT | N/A | 2474-9567 | TELECOMMUNICATIONS | ESCI | Q1 | 80.7 | 25/127 | 6.2 |
+| Proceedings of the ACM on Measurement and Analysis of Computing Systems | N/A | 2476-1249 | COMPUTER SCIENCE, HARDWARE &amp; ARCHITECTURE | ESCI | Q2 | 55.8 | 27/60 | 3.4 |
+| Proceedings of the ACM on Measurement and Analysis of Computing Systems | N/A | 2476-1249 | COMPUTER SCIENCE, INFORMATION SYSTEMS | ESCI | Q2 | 53.6 | 124/266 | 3.4 |
+| Proceedings of the ACM on Programming Languages-PACMPL | N/A | 2475-1421 | COMPUTER SCIENCE, SOFTWARE ENGINEERING | ESCI | Q2 | 63.7 | 47/128 | 3.3 |
+| PROCEEDINGS OF THE AMERICAN MATHEMATICAL SOCIETY | 0002-9939 | 1088-6826 | MATHEMATICS | SCIE | Q2 | 63.7 | 179/492 | 0.9 |
+| PROCEEDINGS OF THE AMERICAN MATHEMATICAL SOCIETY | 0002-9939 | 1088-6826 | MATHEMATICS, APPLIED | SCIE | Q3 | 34.9 | 225/345 | 0.9 |
+| Proceedings of the American Mathematical Society Series B | N/A | 2330-1511 | MATHEMATICS | ESCI | Q2 | 73.7 | 130/492 | 1.1 |
+| Proceedings of the American Mathematical Society Series B | N/A | 2330-1511 | MATHEMATICS, APPLIED | ESCI | Q3 | 45.4 | 189/345 | 1.1 |
+| PROCEEDINGS OF THE AMERICAN PHILOSOPHICAL SOCIETY | 0003-049X | 2326-9243 | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | 0.3 |
+| PROCEEDINGS OF THE COMBUSTION INSTITUTE | 1540-7489 | 1873-2704 | ENERGY &amp; FUELS | SCIE | Q3 | 45.8 | 104/191 | 4.6 |
+| PROCEEDINGS OF THE COMBUSTION INSTITUTE | 1540-7489 | 1873-2704 | ENGINEERING, CHEMICAL | SCIE | Q2 | 64.8 | 65/183 | 4.6 |
+| PROCEEDINGS OF THE COMBUSTION INSTITUTE | 1540-7489 | 1873-2704 | ENGINEERING, MECHANICAL | SCIE | Q1 | 80.2 | 37/184 | 4.6 |
+| PROCEEDINGS OF THE COMBUSTION INSTITUTE | 1540-7489 | 1873-2704 | THERMODYNAMICS | SCIE | Q1 | 77.6 | 18/78 | 4.6 |
+| PROCEEDINGS OF THE EDINBURGH MATHEMATICAL SOCIETY | 0013-0915 | 1464-3839 | MATHEMATICS | SCIE | Q2 | 56.4 | 215/492 | 0.8 |
+| PROCEEDINGS OF THE ENTOMOLOGICAL SOCIETY OF WASHINGTON | 0013-8797 | 0013-8797 | ENTOMOLOGY | SCIE | Q4 | 10.5 | 99/110 | 0.5 |
+| Proceedings of the Estonian Academy of Sciences | 1736-6046 | 1736-7530 | MULTIDISCIPLINARY SCIENCES | SCIE | Q3 | 28.2 | 101/140 | 0.8 |
+| PROCEEDINGS OF THE GEOLOGISTS ASSOCIATION | 0016-7878 | N/A | GEOLOGY | SCIE | Q2 | 54.9 | 28/61 | 1.2 |
+| PROCEEDINGS OF THE GEOLOGISTS ASSOCIATION | 0016-7878 | N/A | PALEONTOLOGY | SCIE | Q3 | 30.2 | 41/58 | 1.2 |
+| PROCEEDINGS OF THE IEEE | 0018-9219 | 1558-2256 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | SCIE | Q1 | 99.3 | 3/369 | 30.9 |
+| PROCEEDINGS OF THE INDIAN ACADEMY OF SCIENCES-MATHEMATICAL SCIENCES | 0253-4142 | 0973-7685 | MATHEMATICS | SCIE | Q3 | 47.5 | 259/492 | 0.7 |
+| Proceedings of the Indian National Science Academy | 0370-0046 | 2454-9983 | MULTIDISCIPLINARY SCIENCES | ESCI | Q3 | 43.9 | 79/140 | 1.3 |
+| Proceedings of the Institute of Mathematics and Mechanics | 2409-4986 | 2409-4994 | MATHEMATICS | ESCI | Q4 | 17.4 | 407/492 | 0.4 |
+| Proceedings of the Institution of Civil Engineers-Bridge Engineering | 1478-4637 | 1751-7664 | ENGINEERING, CIVIL | ESCI | Q4 | 21.5 | 152/193 | 1.0 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-CIVIL ENGINEERING | 0965-089X | 1751-7672 | ENGINEERING, CIVIL | SCIE | Q4 | 11.7 | 171/193 | 0.6 |
+| Proceedings of the Institution of Civil Engineers-Construction Materials | 1747-650X | 1747-6518 | CONSTRUCTION &amp; BUILDING TECHNOLOGY | ESCI | Q2 | 51.4 | 51/104 | 2.5 |
+| Proceedings of the Institution of Civil Engineers-Energy | 1751-4223 | 1751-4231 | ENERGY &amp; FUELS | SCIE | Q4 | 11.3 | 170/191 | 1.4 |
+| Proceedings of the Institution of Civil Engineers-Engineering and Computational Mechanics | 1755-0777 | 1755-0785 | ENGINEERING, CIVIL | ESCI | Q4 | 6.0 | 182/193 | 0.4 |
+| Proceedings of the Institution of Civil Engineers-Engineering History and Heritage | 1757-9430 | 1757-9449 | ENGINEERING, CIVIL | ESCI | Q4 | 3.4 | 187/193 | 0.2 |
+| Proceedings of the Institution of Civil Engineers-Engineering Sustainability | 1478-4629 | 1751-7680 | ENGINEERING, CIVIL | SCIE | Q3 | 50.0 | 97/193 | 2.5 |
+| Proceedings of the Institution of Civil Engineers-Engineering Sustainability | 1478-4629 | 1751-7680 | GREEN &amp; SUSTAINABLE SCIENCE &amp; TECHNOLOGY | SCIE | Q4 | 17.1 | 95/114 | 2.5 |
+| Proceedings of the Institution of Civil Engineers-Forensic Engineering | 2043-9903 | 2043-9911 | ENGINEERING, CIVIL | ESCI | Q4 | 6.0 | 182/193 | 0.4 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-GEOTECHNICAL ENGINEERING | 1353-2618 | 1751-8563 | ENGINEERING, GEOLOGICAL | SCIE | Q3 | 36.0 | 44/68 | 1.8 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-GEOTECHNICAL ENGINEERING | 1353-2618 | 1751-8563 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q3 | 36.9 | 164/259 | 1.8 |
+| Proceedings of the Institution of Civil Engineers-Ground Improvement | 1755-0750 | 1755-0769 | ENGINEERING, GEOLOGICAL | ESCI | Q3 | 25.7 | 51/68 | 1.3 |
+| Proceedings of the Institution of Civil Engineers-Management Procurement and Law | 1751-4304 | 1751-4312 | MANAGEMENT | ESCI | Q4 | 21.7 | 334/426 | 1.3 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-MUNICIPAL ENGINEER | 0965-0903 | 1751-7699 | ENGINEERING, CIVIL | SCIE | Q4 | 25.1 | 145/193 | 1.2 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-STRUCTURES AND BUILDINGS | 0965-0911 | 1751-7702 | CONSTRUCTION &amp; BUILDING TECHNOLOGY | SCIE | Q4 | 23.6 | 80/104 | 1.2 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-STRUCTURES AND BUILDINGS | 0965-0911 | 1751-7702 | ENGINEERING, CIVIL | SCIE | Q4 | 25.1 | 145/193 | 1.2 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-TRANSPORT | 0965-092X | 1751-7710 | ENGINEERING, CIVIL | SCIE | Q3 | 40.2 | 116/193 | 2.0 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-TRANSPORT | 0965-092X | 1751-7710 | TRANSPORTATION SCIENCE &amp; TECHNOLOGY | SCIE | Q3 | 30.6 | 56/80 | 2.0 |
+| Proceedings of the Institution of Civil Engineers-Urban Design and Planning | 1755-0793 | 1755-0807 | URBAN STUDIES | ESCI | Q2 | 54.1 | 40/86 | 2.2 |
+| Proceedings of the Institution of Civil Engineers-Waste and Resource Management | 1747-6526 | 1747-6534 | ENGINEERING, ENVIRONMENTAL | ESCI | Q4 | 10.8 | 79/88 | 1.0 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-WATER MANAGEMENT | 1741-7589 | 1751-7729 | ENGINEERING, CIVIL | SCIE | Q4 | 21.5 | 152/193 | 1.0 |
+| PROCEEDINGS OF THE INSTITUTION OF CIVIL ENGINEERS-WATER MANAGEMENT | 1741-7589 | 1751-7729 | WATER RESOURCES | SCIE | Q4 | 11.7 | 117/132 | 1.0 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART A-JOURNAL OF POWER AND ENERGY | 0957-6509 | 2041-2967 | ENGINEERING, MECHANICAL | SCIE | Q3 | 26.9 | 135/184 | 1.5 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART A-JOURNAL OF POWER AND ENERGY | 0957-6509 | 2041-2967 | THERMODYNAMICS | SCIE | Q3 | 27.6 | 57/78 | 1.5 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART B-JOURNAL OF ENGINEERING MANUFACTURE | 0954-4054 | 2041-2975 | ENGINEERING, MANUFACTURING | SCIE | Q4 | 17.6 | 59/71 | 2.1 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART B-JOURNAL OF ENGINEERING MANUFACTURE | 0954-4054 | 2041-2975 | ENGINEERING, MECHANICAL | SCIE | Q3 | 44.3 | 103/184 | 2.1 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART C-JOURNAL OF MECHANICAL ENGINEERING SCIENCE | 0954-4062 | 2041-2983 | ENGINEERING, MECHANICAL | SCIE | Q3 | 35.1 | 120/184 | 1.8 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART D-JOURNAL OF AUTOMOBILE ENGINEERING | 0954-4070 | 2041-2991 | ENGINEERING, MECHANICAL | SCIE | Q3 | 30.7 | 128/184 | 1.7 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART D-JOURNAL OF AUTOMOBILE ENGINEERING | 0954-4070 | 2041-2991 | TRANSPORTATION SCIENCE &amp; TECHNOLOGY | SCIE | Q4 | 24.4 | 61/80 | 1.7 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART E-JOURNAL OF PROCESS MECHANICAL ENGINEERING | 0954-4089 | 2041-3009 | ENGINEERING, MECHANICAL | SCIE | Q3 | 39.4 | 112/184 | 2.0 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART F-JOURNAL OF RAIL AND RAPID TRANSIT | 0954-4097 | 2041-3017 | ENGINEERING, CIVIL | SCIE | Q3 | 38.6 | 119/193 | 1.9 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART F-JOURNAL OF RAIL AND RAPID TRANSIT | 0954-4097 | 2041-3017 | ENGINEERING, MECHANICAL | SCIE | Q3 | 37.2 | 116/184 | 1.9 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART F-JOURNAL OF RAIL AND RAPID TRANSIT | 0954-4097 | 2041-3017 | TRANSPORTATION SCIENCE &amp; TECHNOLOGY | SCIE | Q3 | 29.4 | 57/80 | 1.9 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART G-JOURNAL OF AEROSPACE ENGINEERING | 0954-4100 | 2041-3025 | ENGINEERING, AEROSPACE | SCIE | Q3 | 26.3 | 44/59 | 1.2 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART G-JOURNAL OF AEROSPACE ENGINEERING | 0954-4100 | 2041-3025 | ENGINEERING, MECHANICAL | SCIE | Q4 | 20.4 | 147/184 | 1.2 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART H-JOURNAL OF ENGINEERING IN MEDICINE | 0954-4119 | 2041-3033 | ENGINEERING, BIOMEDICAL | SCIE | Q4 | 23.5 | 100/130 | 1.8 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART I-JOURNAL OF SYSTEMS AND CONTROL ENGINEERING | 0959-6518 | 2041-3041 | AUTOMATION &amp; CONTROL SYSTEMS | SCIE | Q3 | 32.4 | 60/88 | 1.6 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART J-JOURNAL OF ENGINEERING TRIBOLOGY | 1350-6501 | 2041-305X | ENGINEERING, MECHANICAL | SCIE | Q3 | 48.6 | 95/184 | 2.2 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART K-JOURNAL OF MULTI-BODY DYNAMICS | 1464-4193 | 2041-3068 | ENGINEERING, MECHANICAL | SCIE | Q3 | 44.3 | 103/184 | 2.1 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART K-JOURNAL OF MULTI-BODY DYNAMICS | 1464-4193 | 2041-3068 | MECHANICS | SCIE | Q3 | 39.2 | 105/172 | 2.1 |
+| PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART L-JOURNAL OF MATERIALS-DESIGN AND APPLICATIONS | 1464-4207 | 2041-3076 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q3 | 26.4 | 348/472 | 2.2 |
+| Proceedings of the Institution of Mechanical Engineers Part M-Journal of Engineering for the Maritime Environment | 1475-0902 | 2041-3084 | ENGINEERING, MARINE | SCIE | Q2 | 55.8 | 12/26 | 1.8 |
+| Proceedings of the Institution of Mechanical Engineers Part N-Journal of Nanomaterials Nanoengineering and Nanosystems | 2397-7914 | 2397-7922 | NANOSCIENCE &amp; NANOTECHNOLOGY | ESCI | Q3 | 48.3 | 77/148 | 4.4 |
+| Proceedings of the Institution of Mechanical Engineers Part O-Journal of Risk and Reliability | 1748-006X | 1748-0078 | ENGINEERING, INDUSTRIAL | SCIE | Q4 | 23.9 | 53/69 | 1.8 |
+| Proceedings of the Institution of Mechanical Engineers Part O-Journal of Risk and Reliability | 1748-006X | 1748-0078 | ENGINEERING, MULTIDISCIPLINARY | SCIE | Q2 | 52.5 | 85/178 | 1.8 |
+| Proceedings of the Institution of Mechanical Engineers Part O-Journal of Risk and Reliability | 1748-006X | 1748-0078 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q3 | 35.3 | 71/109 | 1.8 |
+| Proceedings of the Institution of Mechanical Engineers Part P-Journal of Sports Engineering and Technology | 1754-3371 | 1754-338X | ENGINEERING, MECHANICAL | SCIE | Q4 | 20.4 | 147/184 | 1.2 |
+| Proceedings of the Institution of Mechanical Engineers Part P-Journal of Sports Engineering and Technology | 1754-3371 | 1754-338X | SPORT SCIENCES | SCIE | Q4 | 21.7 | 107/136 | 1.2 |
+| PROCEEDINGS OF THE JAPAN ACADEMY SERIES A-MATHEMATICAL SCIENCES | 0386-2194 | N/A | MATHEMATICS | SCIE | Q4 | 17.4 | 407/492 | 0.4 |
+| PROCEEDINGS OF THE JAPAN ACADEMY SERIES B-PHYSICAL AND BIOLOGICAL SCIENCES | 0386-2208 | 1349-2896 | MULTIDISCIPLINARY SCIENCES | SCIE | Q2 | 68.9 | 44/140 | 2.9 |
+| PROCEEDINGS OF THE LINNEAN SOCIETY OF NEW SOUTH WALES | 0370-047X | N/A | BIODIVERSITY CONSERVATION | SCIE | Q4 | 11.0 | 69/77 | 0.6 |
+| PROCEEDINGS OF THE LINNEAN SOCIETY OF NEW SOUTH WALES | 0370-047X | N/A | ECOLOGY | SCIE | Q4 | 9.5 | 186/205 | 0.6 |
+| PROCEEDINGS OF THE LONDON MATHEMATICAL SOCIETY | 0024-6115 | 1460-244X | MATHEMATICS | SCIE | Q1 | 91.8 | 41/492 | 1.9 |
+| PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES INDIA SECTION A-PHYSICAL SCIENCES | 0369-8203 | 2250-1762 | MULTIDISCIPLINARY SCIENCES | SCIE | Q3 | 43.9 | 79/140 | 1.3 |
+| Proceedings of the National Academy of Sciences of Belarus-Agrarian Series | 1817-7204 | 1817-7239 | AGRICULTURE, MULTIDISCIPLINARY | ESCI | Q4 | 6.8 | 89/95 | 0.2 |
+| PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA | 0027-8424 | 1091-6490 | MULTIDISCIPLINARY SCIENCES | SCIE | Q1 | 90.4 | 14/140 | 9.5 |
+| PROCEEDINGS OF THE NUTRITION SOCIETY | 0029-6651 | 1475-2719 | NUTRITION &amp; DIETETICS | SCIE | Q1 | 89.9 | 12/114 | 7.1 |
+| Proceedings of the Romanian Academy Series A-Mathematics Physics Technical Sciences Information Science | 1454-9069 | 1454-9069 | MULTIDISCIPLINARY SCIENCES | SCIE | Q4 | 20.4 | 112/140 | 0.5 |
+| PROCEEDINGS OF THE ROYAL IRISH ACADEMY SECTION C-ARCHAEOLOGY CELTIC STUDIES HISTORY LINGUISTICS LITERATURE | 0035-8991 | N/A | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| PROCEEDINGS OF THE ROYAL SOCIETY A-MATHEMATICAL PHYSICAL AND ENGINEERING SCIENCES | 1364-5021 | 1471-2946 | MULTIDISCIPLINARY SCIENCES | SCIE | Q2 | 65.4 | 49/140 | 2.7 |
+| PROCEEDINGS OF THE ROYAL SOCIETY B-BIOLOGICAL SCIENCES | 0962-8452 | 1471-2954 | BIOLOGY | SCIE | Q1 | 78.8 | 23/106 | 3.6 |
+| PROCEEDINGS OF THE ROYAL SOCIETY B-BIOLOGICAL SCIENCES | 0962-8452 | 1471-2954 | ECOLOGY | SCIE | Q2 | 72.4 | 57/205 | 3.6 |
+| PROCEEDINGS OF THE ROYAL SOCIETY B-BIOLOGICAL SCIENCES | 0962-8452 | 1471-2954 | EVOLUTIONARY BIOLOGY | SCIE | Q1 | 76.9 | 13/54 | 3.6 |
+| PROCEEDINGS OF THE ROYAL SOCIETY OF EDINBURGH SECTION A-MATHEMATICS | 0308-2105 | 1473-7124 | MATHEMATICS | SCIE | Q2 | 63.7 | 179/492 | 0.9 |
+| PROCEEDINGS OF THE ROYAL SOCIETY OF EDINBURGH SECTION A-MATHEMATICS | 0308-2105 | 1473-7124 | MATHEMATICS, APPLIED | SCIE | Q3 | 34.9 | 225/345 | 0.9 |
+| Proceedings of the Steklov Institute of Mathematics | 0081-5438 | 1531-8605 | MATHEMATICS | SCIE | Q3 | 36.5 | 313/492 | 0.6 |
+| Proceedings of the Steklov Institute of Mathematics | 0081-5438 | 1531-8605 | MATHEMATICS, APPLIED | SCIE | Q4 | 16.7 | 288/345 | 0.6 |
+| Proceedings of the Tula States University-Sciences of Earth | 2218-5194 | 2218-5194 | GEOSCIENCES, MULTIDISCIPLINARY | ESCI | Q4 | 0.6 | 258/259 | 0.1 |
+| Proceedings of the VLDB Endowment | 2150-8097 | 2150-8097 | COMPUTER SCIENCE, INFORMATION SYSTEMS | SCIE | Q2 | 58.8 | 110/266 | 3.8 |
+| Proceedings of the VLDB Endowment | 2150-8097 | 2150-8097 | COMPUTER SCIENCE, THEORY &amp; METHODS | SCIE | Q2 | 73.6 | 39/146 | 3.8 |
+| PROCEEDINGS OF THE YORKSHIRE GEOLOGICAL SOCIETY | 0044-0604 | 2041-4811 | GEOLOGY | SCIE | Q4 | 13.9 | 53/61 | 0.5 |
+| PROCESAMIENTO DEL LENGUAJE NATURAL | 1135-5948 | 1989-7553 | COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE | ESCI | Q4 | 10.2 | 189/210 | 0.9 |
+| PROCESAMIENTO DEL LENGUAJE NATURAL | 1135-5948 | 1989-7553 | LINGUISTICS | ESCI | Q3 | 42.8 | 179/312 | 0.9 |
+| Procesos Historicos-Revista Semestral de Historia Arte y Ciencias Sociales | 1690-4818 | 1690-4818 | HISTORY | ESCI | Q4 | 10.9 | 493/553 | &lt;0.1 |
+| Procesos-Revista Ecuatoriana de Historia | 1390-0099 | 2588-0780 | HISTORY | ESCI | Q4 | 10.9 | 493/553 | &lt;0.1 |
+| PROCESS BIOCHEMISTRY | 1359-5113 | 1873-3298 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 65.1 | 115/328 | 4.4 |
+| PROCESS BIOCHEMISTRY | 1359-5113 | 1873-3298 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q2 | 67.5 | 59/180 | 4.4 |
+| PROCESS BIOCHEMISTRY | 1359-5113 | 1873-3298 | ENGINEERING, CHEMICAL | SCIE | Q2 | 63.1 | 68/183 | 4.4 |
+| Process Integration and Optimization for Sustainability | 2509-4238 | 2509-4246 | ENERGY &amp; FUELS | ESCI | Q3 | 26.4 | 141/191 | 2.8 |
+| Process Integration and Optimization for Sustainability | 2509-4238 | 2509-4246 | ENGINEERING, CHEMICAL | ESCI | Q3 | 43.4 | 104/183 | 2.8 |
+| Process Integration and Optimization for Sustainability | 2509-4238 | 2509-4246 | ENGINEERING, ENVIRONMENTAL | ESCI | Q3 | 33.5 | 59/88 | 2.8 |
+| Process Integration and Optimization for Sustainability | 2509-4238 | 2509-4246 | ENVIRONMENTAL SCIENCES | ESCI | Q3 | 38.4 | 244/395 | 2.8 |
+| Process Integration and Optimization for Sustainability | 2509-4238 | 2509-4246 | GREEN &amp; SUSTAINABLE SCIENCE &amp; TECHNOLOGY | ESCI | Q4 | 20.6 | 91/114 | 2.8 |
+| PROCESS SAFETY AND ENVIRONMENTAL PROTECTION | 0957-5820 | 1744-3598 | ENGINEERING, CHEMICAL | SCIE | Q1 | 83.9 | 30/183 | 7.9 |
+| PROCESS SAFETY AND ENVIRONMENTAL PROTECTION | 0957-5820 | 1744-3598 | ENGINEERING, ENVIRONMENTAL | SCIE | Q1 | 82.4 | 16/88 | 7.9 |
+| PROCESS SAFETY PROGRESS | 1066-8527 | 1547-5913 | ENGINEERING, CHEMICAL | SCIE | Q4 | 17.8 | 151/183 | 1.2 |
+| Processes | N/A | 2227-9717 | ENGINEERING, CHEMICAL | SCIE | Q3 | 48.4 | 95/183 | 3.4 |
+| Processes of Petrochemistry and Oil Refining | 1726-4685 | 2519-2876 | ENGINEERING, CHEMICAL | ESCI | Q4 | 14.5 | 157/183 | 1.1 |
+| Processing and Application of Ceramics | 1820-6131 | 2406-1034 | MATERIALS SCIENCE, CERAMICS | SCIE | Q3 | 33.8 | 23/34 | 1.2 |
+| Production and Manufacturing Research-An Open Access Journal | N/A | 2169-3277 | ENGINEERING, INDUSTRIAL | ESCI | Q2 | 61.6 | 27/69 | 3.8 |
+| PRODUCTION AND OPERATIONS MANAGEMENT | 1059-1478 | 1937-5956 | ENGINEERING, MANUFACTURING | SCIE | Q2 | 62.7 | 27/71 | 4.4 |
+| PRODUCTION AND OPERATIONS MANAGEMENT | 1059-1478 | 1937-5956 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q1 | 76.6 | 26/109 | 4.4 |
+| Production Engineering Archives | 2353-5156 | 2353-7779 | ENGINEERING, INDUSTRIAL | ESCI | Q3 | 32.6 | 47/69 | 2.2 |
+| Production Engineering Archives | 2353-5156 | 2353-7779 | MATERIALS SCIENCE, MULTIDISCIPLINARY | ESCI | Q3 | 26.4 | 348/472 | 2.2 |
+| Production Engineering-Research and Development | 0944-6524 | 1863-7353 | ENGINEERING, MANUFACTURING | ESCI | Q4 | 16.2 | 60/71 | 1.9 |
+| PRODUCTION PLANNING &amp; CONTROL | 0953-7287 | 1366-5871 | ENGINEERING, INDUSTRIAL | SCIE | Q1 | 80.4 | 14/69 | 6.5 |
+| PRODUCTION PLANNING &amp; CONTROL | 0953-7287 | 1366-5871 | ENGINEERING, MANUFACTURING | SCIE | Q1 | 79.6 | 15/71 | 6.5 |
+| PRODUCTION PLANNING &amp; CONTROL | 0953-7287 | 1366-5871 | OPERATIONS RESEARCH &amp; MANAGEMENT SCIENCE | SCIE | Q1 | 85.8 | 16/109 | 6.5 |
+| Profesorado-Revista de Curriculum y Formacion de Profesorado | 1138-414X | 1989-6395 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q3 | 40.1 | 456/760 | 1.1 |
+| Professional Case Management | 1932-8087 | 1932-8095 | HEALTH CARE SCIENCES &amp; SERVICES | ESCI | Q4 | 14.2 | 167/194 | 1.2 |
+| Professional Development in Education | 1941-5257 | 1941-5265 | EDUCATION &amp; EDUCATIONAL RESEARCH | SSCI | Q1 | 82.3 | 135/760 | 2.9 |
+| PROFESSIONAL GEOGRAPHER | 0033-0124 | 1467-9272 | GEOGRAPHY | SSCI | Q2 | 59.5 | 71/174 | 1.8 |
+| PROFESSIONAL PSYCHOLOGY-RESEARCH AND PRACTICE | 0735-7028 | 1939-1323 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 54.7 | 101/222 | 1.8 |
+| Profile-Issues in Teachers Professional Development | 1657-0790 | 2256-5760 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q3 | 37.4 | 476/760 | 1.0 |
+| PROGRAMMING AND COMPUTER SOFTWARE | 0361-7688 | 1608-3261 | COMPUTER SCIENCE, SOFTWARE ENGINEERING | SCIE | Q4 | 3.5 | 124/128 | 0.6 |
+| PROGRES EN UROLOGIE | 1166-7087 | 2405-5131 | UROLOGY &amp; NEPHROLOGY | SCIE | Q4 | 25.0 | 101/134 | 1.2 |
+| Progress in Additive Manufacturing | 2363-9512 | 2363-9520 | ENGINEERING, MANUFACTURING | ESCI | Q2 | 72.5 | 20/71 | 5.2 |
+| Progress in Additive Manufacturing | 2363-9512 | 2363-9520 | MATERIALS SCIENCE, MULTIDISCIPLINARY | ESCI | Q2 | 65.1 | 165/472 | 5.2 |
+| PROGRESS IN AEROSPACE SCIENCES | 0376-0421 | 1873-1724 | ENGINEERING, AEROSPACE | SCIE | Q1 | 99.2 | 1/59 | 24.2 |
+| Progress in Artificial Intelligence | 2192-6352 | 2192-6360 | COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE | ESCI | Q3 | 46.0 | 114/210 | 3.1 |
+| PROGRESS IN BIOCHEMISTRY AND BIOPHYSICS | 1000-3282 | 1000-3282 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q4 | 0.5 | 327/328 | 0.3 |
+| PROGRESS IN BIOCHEMISTRY AND BIOPHYSICS | 1000-3282 | 1000-3282 | BIOPHYSICS | SCIE | Q4 | 0.6 | 81/81 | 0.3 |
+| Progress in Biomaterials | 2194-0509 | 2194-0517 | ENGINEERING, BIOMEDICAL | SCIE | Q4 | 10.4 | 117/130 | 1.2 |
+| Progress in Biomaterials | 2194-0509 | 2194-0517 | MATERIALS SCIENCE, BIOMATERIALS | SCIE | Q4 | 4.3 | 56/58 | 1.2 |
+| Progress in Biomedical Engineering | N/A | 2516-1091 | ENGINEERING, BIOMEDICAL | ESCI | Q1 | 87.3 | 17/130 | 8.5 |
+| PROGRESS IN BIOPHYSICS &amp; MOLECULAR BIOLOGY | 0079-6107 | 1873-1732 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 68.8 | 103/328 | 4.5 |
+| PROGRESS IN BIOPHYSICS &amp; MOLECULAR BIOLOGY | 0079-6107 | 1873-1732 | BIOPHYSICS | SCIE | Q1 | 84.6 | 13/81 | 4.5 |
+| PROGRESS IN CARDIOVASCULAR DISEASES | 0033-0620 | 1873-1740 | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | SCIE | Q1 | 93.9 | 15/237 | 10.6 |
+| PROGRESS IN CHEMISTRY | 1005-281X | 1005-281X | CHEMISTRY, MULTIDISCIPLINARY | SCIE | Q3 | 28.6 | 179/250 | 1.5 |
+| Progress in Community Health Partnerships-Research Education and Action | 1557-0541 | 1557-055X | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SSCI | Q4 | 12.1 | 390/443 | 0.9 |
+| PROGRESS IN COMPUTATIONAL FLUID DYNAMICS | 1468-4349 | 1741-5233 | MECHANICS | SCIE | Q4 | 10.2 | 155/172 | 0.7 |
+| PROGRESS IN COMPUTATIONAL FLUID DYNAMICS | 1468-4349 | 1741-5233 | THERMODYNAMICS | SCIE | Q4 | 8.3 | 72/78 | 0.7 |
+| PROGRESS IN CRYSTAL GROWTH AND CHARACTERIZATION OF MATERIALS | 0960-8974 | 1878-4208 | CRYSTALLOGRAPHY | SCIE | Q1 | 95.2 | 2/31 | 5.6 |
+| PROGRESS IN CRYSTAL GROWTH AND CHARACTERIZATION OF MATERIALS | 0960-8974 | 1878-4208 | MATERIALS SCIENCE, CHARACTERIZATION &amp; TESTING | SCIE | Q1 | 87.8 | 5/37 | 5.6 |
+| Progress in Development Studies | 1464-9934 | 1477-027X | DEVELOPMENT STUDIES | SSCI | Q3 | 31.1 | 46/66 | 1.5 |
+| Progress in Disaster Science | 2590-0617 | 2590-0617 | ENVIRONMENTAL SCIENCES | ESCI | Q2 | 55.8 | 175/395 | 4.0 |
+| Progress in Disaster Science | 2590-0617 | 2590-0617 | ENVIRONMENTAL STUDIES | ESCI | Q2 | 64.6 | 72/202 | 4.0 |
+| Progress in Disaster Science | 2590-0617 | 2590-0617 | GEOSCIENCES, MULTIDISCIPLINARY | ESCI | Q2 | 73.9 | 68/259 | 4.0 |
+| Progress in Disaster Science | 2590-0617 | 2590-0617 | METEOROLOGY &amp; ATMOSPHERIC SCIENCES | ESCI | Q2 | 67.1 | 38/114 | 4.0 |
+| Progress in Disaster Science | 2590-0617 | 2590-0617 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q1 | 82.3 | 79/443 | 4.0 |
+| Progress in Earth and Planetary Science | 2197-4284 | 2197-4284 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q2 | 70.1 | 78/259 | 3.6 |
+| Progress in Electromagnetics Research Letters | 1937-6480 | 1937-6480 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | ESCI | Q4 | 5.3 | 350/369 | 0.6 |
+| Progress in Electromagnetics Research M | N/A | 1937-8726 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | ESCI | Q4 | 14.8 | 315/369 | 1.1 |
+| Progress in Electromagnetics Research-PIER | 1070-4698 | 1559-8985 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | SCIE | Q1 | 87.1 | 48/369 | 6.7 |
+| Progress in Electromagnetics Research-PIER | 1070-4698 | 1559-8985 | PHYSICS, APPLIED | SCIE | Q1 | 81.9 | 35/191 | 6.7 |
+| Progress in Electromagnetics Research-PIER | 1070-4698 | 1559-8985 | TELECOMMUNICATIONS | SCIE | Q1 | 83.9 | 21/127 | 6.7 |
+| Progress in Energy | N/A | 2516-1083 | ENERGY &amp; FUELS | ESCI | Q2 | 69.9 | 58/191 | 7.2 |
+| PROGRESS IN ENERGY AND COMBUSTION SCIENCE | 0360-1285 | 1873-216X | ENERGY &amp; FUELS | SCIE | Q1 | 99.2 | 2/191 | 41.3 |
+| PROGRESS IN ENERGY AND COMBUSTION SCIENCE | 0360-1285 | 1873-216X | ENGINEERING, CHEMICAL | SCIE | Q1 | 99.7 | 1/183 | 41.3 |
+| PROGRESS IN ENERGY AND COMBUSTION SCIENCE | 0360-1285 | 1873-216X | ENGINEERING, MECHANICAL | SCIE | Q1 | 99.7 | 1/184 | 41.3 |
+| PROGRESS IN ENERGY AND COMBUSTION SCIENCE | 0360-1285 | 1873-216X | THERMODYNAMICS | SCIE | Q1 | 99.4 | 1/78 | 41.3 |
+| PROGRESS IN HUMAN GEOGRAPHY | 0309-1325 | 1477-0288 | GEOGRAPHY | SSCI | Q1 | 96.3 | 7/174 | 7.0 |
+| PROGRESS IN LIPID RESEARCH | 0163-7827 | 1873-2194 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q1 | 97.7 | 8/328 | 18.1 |
+| PROGRESS IN LIPID RESEARCH | 0163-7827 | 1873-2194 | NUTRITION &amp; DIETETICS | SCIE | Q1 | 99.6 | 1/114 | 18.1 |
+| PROGRESS IN MATERIALS SCIENCE | 0079-6425 | 1873-2208 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q1 | 99.3 | 4/472 | 42.9 |
+| Progress in Natural Science-Materials International | 1002-0071 | 1745-5391 | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q1 | 76.4 | 112/472 | 7.4 |
+| PROGRESS IN NEURO-PSYCHOPHARMACOLOGY &amp; BIOLOGICAL PSYCHIATRY | 0278-5846 | 1878-4216 | CLINICAL NEUROLOGY | SCIE | Q1 | 79.6 | 61/296 | 4.2 |
+| PROGRESS IN NEURO-PSYCHOPHARMACOLOGY &amp; BIOLOGICAL PSYCHIATRY | 0278-5846 | 1878-4216 | NEUROSCIENCES | SCIE | Q2 | 68.9 | 103/330 | 4.2 |
+| PROGRESS IN NEURO-PSYCHOPHARMACOLOGY &amp; BIOLOGICAL PSYCHIATRY | 0278-5846 | 1878-4216 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q2 | 71.5 | 102/356 | 4.2 |
+| PROGRESS IN NEURO-PSYCHOPHARMACOLOGY &amp; BIOLOGICAL PSYCHIATRY | 0278-5846 | 1878-4216 | PSYCHIATRY | SCIE | Q1 | 79.0 | 62/293 | 4.2 |
+| PROGRESS IN NEUROBIOLOGY | 0301-0082 | 1873-5118 | NEUROSCIENCES | SCIE | Q1 | 75.6 | 81/330 | 4.6 |
+| Progress in Neurology and Psychiatry | 1367-7543 | 1931-227X | NEUROSCIENCES | ESCI | Q4 | 1.7 | 325/330 | 0.3 |
+| Progress in Nuclear Energy | 0149-1970 | 1878-4224 | NUCLEAR SCIENCE &amp; TECHNOLOGY | SCIE | Q1 | 89.3 | 5/42 | 3.2 |
+| PROGRESS IN NUCLEAR MAGNETIC RESONANCE SPECTROSCOPY | 0079-6565 | 1873-3301 | CHEMISTRY, PHYSICAL | SCIE | Q1 | 81.9 | 35/191 | 9.6 |
+| PROGRESS IN NUCLEAR MAGNETIC RESONANCE SPECTROSCOPY | 0079-6565 | 1873-3301 | PHYSICS, ATOMIC, MOLECULAR &amp; CHEMICAL | SCIE | Q1 | 98.7 | 1/38 | 9.6 |
+| PROGRESS IN NUCLEAR MAGNETIC RESONANCE SPECTROSCOPY | 0079-6565 | 1873-3301 | SPECTROSCOPY | SCIE | Q1 | 98.8 | 1/43 | 9.6 |
+| PROGRESS IN OCEANOGRAPHY | 0079-6611 | 1873-4472 | OCEANOGRAPHY | SCIE | Q1 | 88.8 | 8/67 | 3.9 |
+| PROGRESS IN ORGANIC COATINGS | 0300-9440 | 1873-331X | CHEMISTRY, APPLIED | SCIE | Q1 | 85.1 | 12/77 | 7.9 |
+| PROGRESS IN ORGANIC COATINGS | 0300-9440 | 1873-331X | MATERIALS SCIENCE, COATINGS &amp; FILMS | SCIE | Q1 | 94.0 | 2/25 | 7.9 |
+| Progress in Orthodontics | 2196-1042 | 2196-1042 | DENTISTRY, ORAL SURGERY &amp; MEDICINE | SCIE | Q1 | 96.1 | 7/165 | 6.3 |
+| PROGRESS IN PALLIATIVE CARE | 0969-9260 | 1743-291X | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q4 | 7.1 | 412/443 | 0.7 |
+| PROGRESS IN PARTICLE AND NUCLEAR PHYSICS | 0146-6410 | 1873-2224 | PHYSICS, NUCLEAR | SCIE | Q1 | 97.7 | 1/22 | 15.9 |
+| PROGRESS IN PARTICLE AND NUCLEAR PHYSICS | 0146-6410 | 1873-2224 | PHYSICS, PARTICLES &amp; FIELDS | SCIE | Q1 | 95.2 | 2/31 | 15.9 |
+| PROGRESS IN PEDIATRIC CARDIOLOGY | 1058-9813 | 1558-1519 | PEDIATRICS | ESCI | Q4 | 15.5 | 161/190 | 0.4 |
+| PROGRESS IN PHOTOVOLTAICS | 1062-7995 | 1099-159X | ENERGY &amp; FUELS | SCIE | Q1 | 83.0 | 33/191 | 10.2 |
+| PROGRESS IN PHOTOVOLTAICS | 1062-7995 | 1099-159X | MATERIALS SCIENCE, MULTIDISCIPLINARY | SCIE | Q1 | 84.6 | 73/472 | 10.2 |
+| PROGRESS IN PHOTOVOLTAICS | 1062-7995 | 1099-159X | PHYSICS, APPLIED | SCIE | Q1 | 89.8 | 20/191 | 10.2 |
+| Progress in Physical Geography-Earth and Environment | 0309-1333 | 1477-0296 | GEOGRAPHY, PHYSICAL | SCIE | Q2 | 72.5 | 20/71 | 3.5 |
+| Progress in Physical Geography-Earth and Environment | 0309-1333 | 1477-0296 | GEOSCIENCES, MULTIDISCIPLINARY | SCIE | Q2 | 68.9 | 81/259 | 3.5 |
+| PROGRESS IN PLANNING | 0305-9006 | 1873-4510 | ENVIRONMENTAL STUDIES | SSCI | Q1 | 89.9 | 21/202 | 8.3 |
+| PROGRESS IN PLANNING | 0305-9006 | 1873-4510 | REGIONAL &amp; URBAN PLANNING | SSCI | Q1 | 88.8 | 7/58 | 8.3 |
+| PROGRESS IN POLYMER SCIENCE | 0079-6700 | 1873-1619 | POLYMER SCIENCE | SCIE | Q1 | 99.5 | 1/96 | 32.8 |
+| PROGRESS IN QUANTUM ELECTRONICS | 0079-6727 | 1873-1627 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | SCIE | Q1 | 96.6 | 13/369 | 10.8 |
+| PROGRESS IN QUANTUM ELECTRONICS | 0079-6727 | 1873-1627 | OPTICS | SCIE | Q1 | 93.4 | 9/129 | 10.8 |
+| PROGRESS IN QUANTUM ELECTRONICS | 0079-6727 | 1873-1627 | PHYSICS, APPLIED | SCIE | Q1 | 91.4 | 17/191 | 10.8 |
+| PROGRESS IN QUANTUM ELECTRONICS | 0079-6727 | 1873-1627 | QUANTUM SCIENCE &amp; TECHNOLOGY | SCIE | Q1 | 94.6 | 2/28 | 10.8 |
+| PROGRESS IN REACTION KINETICS AND MECHANISM | 1468-6783 | 1471-406X | CHEMISTRY, PHYSICAL | SCIE | Q1 | 89.8 | 20/191 | 13.8 |
+| Progress in Rehabilitation Medicine | N/A | 2432-1354 | REHABILITATION | ESCI | Q3 | 31.1 | 121/175 | 1.3 |
+| PROGRESS IN RETINAL AND EYE RESEARCH | 1350-9462 | 1873-1635 | OPHTHALMOLOGY | SCIE | Q1 | 99.5 | 1/98 | 16.2 |
+| Progress in Rubber Plastics and Recycling Technology | 1477-7606 | 1478-2413 | MATERIALS SCIENCE, COMPOSITES | SCIE | Q4 | 24.3 | 27/35 | 2.1 |
+| Progress in Rubber Plastics and Recycling Technology | 1477-7606 | 1478-2413 | POLYMER SCIENCE | SCIE | Q3 | 28.6 | 69/96 | 2.1 |
+| PROGRESS IN SOLID STATE CHEMISTRY | 0079-6786 | 1873-1643 | CHEMISTRY, INORGANIC &amp; NUCLEAR | SCIE | Q1 | 92.2 | 4/45 | 9.7 |
+| Progress in Superconductivity and Cryogenics | 1229-3008 | 2287-6251 | PHYSICS, APPLIED | ESCI | Q4 | 0.8 | 190/191 | 0.2 |
+| PROGRESS IN SURFACE SCIENCE | 0079-6816 | 1878-4240 | CHEMISTRY, PHYSICAL | SCIE | Q2 | 71.5 | 55/191 | 6.5 |
+| PROGRESS IN SURFACE SCIENCE | 0079-6816 | 1878-4240 | PHYSICS, CONDENSED MATTER | SCIE | Q1 | 78.4 | 18/81 | 6.5 |
+| Progress in Transplantation | 1526-9248 | 2164-6708 | SURGERY | SCIE | Q3 | 29.4 | 227/321 | 1.1 |
+| Progress in Transplantation | 1526-9248 | 2164-6708 | TRANSPLANTATION | SCIE | Q4 | 15.0 | 26/30 | 1.1 |
+| Progress of Theoretical and Experimental Physics | 2050-3911 | 2050-3911 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q2 | 61.2 | 44/112 | 2.4 |
+| Progress of Theoretical and Experimental Physics | 2050-3911 | 2050-3911 | PHYSICS, PARTICLES &amp; FIELDS | SCIE | Q3 | 46.8 | 17/31 | 2.4 |
+| Progress on Chemistry and Application of Chitin and its Derivatives | 1896-5644 | 1896-5644 | MATERIALS SCIENCE, BIOMATERIALS | ESCI | Q4 | 2.6 | 57/58 | 0.8 |
+| Project Leadership and Society | N/A | 2666-7215 | BUSINESS | ESCI | Q2 | 61.1 | 126/323 | 4.2 |
+| Project Leadership and Society | N/A | 2666-7215 | BUSINESS, FINANCE | ESCI | Q1 | 83.3 | 41/243 | 4.2 |
+| Project Leadership and Society | N/A | 2666-7215 | MANAGEMENT | ESCI | Q2 | 64.7 | 151/426 | 4.2 |
+| Project Management Journal | 8756-9728 | 1938-9507 | MANAGEMENT | SSCI | Q2 | 74.1 | 111/426 | 4.9 |
+| Prolegomena | 1333-4395 | N/A | PHILOSOPHY | AHCI | N/A | N/A | N/A | &lt;0.1 |
+| Prolegomenos-Derechos y Valores | 0121-182X | 1909-7727 | LAW | ESCI | Q4 | 13.9 | 382/443 | 0.1 |
+| Promet-Traffic &amp; Transportation | 0353-5320 | 1848-4069 | TRANSPORTATION SCIENCE &amp; TECHNOLOGY | SCIE | Q4 | 21.9 | 63/80 | 1.4 |
+| Prometeica-Revista de Filosofia y Ciencias | 1852-9488 | 1852-9488 | PHILOSOPHY | ESCI | N/A | N/A | N/A | 0.2 |
+| PROOFTEXTS-A JOURNAL OF JEWISH LITERARY HISTORY | 0272-9601 | 1086-3311 | LITERATURE | AHCI | N/A | N/A | N/A | 0.1 |
+| Propagation of Ornamental Plants | 1311-9109 | N/A | HORTICULTURE | SCIE | Q4 | 5.6 | 43/45 | 0.3 |
+| PROPELLANTS EXPLOSIVES PYROTECHNICS | 0721-3115 | 1521-4087 | CHEMISTRY, APPLIED | SCIE | Q3 | 42.2 | 45/77 | 2.2 |
+| PROPELLANTS EXPLOSIVES PYROTECHNICS | 0721-3115 | 1521-4087 | ENGINEERING, CHEMICAL | SCIE | Q3 | 36.3 | 117/183 | 2.2 |
+| Property Management | 0263-7472 | 1758-731X | MANAGEMENT | ESCI | Q3 | 28.1 | 307/426 | 1.6 |
+| Propulsion and Power Research | 2212-540X | 2212-540X | ENGINEERING, AEROSPACE | SCIE | Q1 | 90.7 | 6/59 | 6.7 |
+| Propulsion and Power Research | 2212-540X | 2212-540X | ENGINEERING, MECHANICAL | SCIE | Q1 | 92.1 | 15/184 | 6.7 |
+| Propulsion and Power Research | 2212-540X | 2212-540X | THERMODYNAMICS | SCIE | Q1 | 90.4 | 8/78 | 6.7 |
+| Prose Studies-History Theory Criticism | 0144-0357 | 1743-9426 | LITERATURE | ESCI | N/A | N/A | N/A | 0.1 |
+| PROSPECTIVA | 0122-1213 | 2389-993X | SOCIAL WORK | ESCI | Q4 | 11.6 | 88/99 | 0.5 |
+| Prospects in Pharmaceutical Sciences | N/A | 2957-0468 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q3 | 36.7 | 226/356 | 2.3 |
+| PROSTAGLANDINS &amp; OTHER LIPID MEDIATORS | 1098-8823 | 2212-196X | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q3 | 31.9 | 224/328 | 2.6 |
+| PROSTAGLANDINS &amp; OTHER LIPID MEDIATORS | 1098-8823 | 2212-196X | CELL BIOLOGY | SCIE | Q3 | 27.3 | 151/207 | 2.6 |
+| PROSTAGLANDINS LEUKOTRIENES AND ESSENTIAL FATTY ACIDS | 0952-3278 | 1532-2823 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q3 | 25.8 | 244/328 | 2.4 |
+| PROSTAGLANDINS LEUKOTRIENES AND ESSENTIAL FATTY ACIDS | 0952-3278 | 1532-2823 | CELL BIOLOGY | SCIE | Q4 | 22.5 | 161/207 | 2.4 |
+| PROSTAGLANDINS LEUKOTRIENES AND ESSENTIAL FATTY ACIDS | 0952-3278 | 1532-2823 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q3 | 32.1 | 135/198 | 2.4 |
+| PROSTATE | 0270-4137 | 1097-0045 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q3 | 39.6 | 120/198 | 2.7 |
+| PROSTATE | 0270-4137 | 1097-0045 | UROLOGY &amp; NEPHROLOGY | SCIE | Q2 | 63.1 | 50/134 | 2.7 |
+| Prostate Cancer | 2090-3111 | 2090-312X | ONCOLOGY | ESCI | Q4 | 20.9 | 264/333 | 1.8 |
+| PROSTATE CANCER AND PROSTATIC DISEASES | 1365-7852 | 1476-5608 | ONCOLOGY | SCIE | Q1 | 83.6 | 55/333 | 6.9 |
+| PROSTATE CANCER AND PROSTATIC DISEASES | 1365-7852 | 1476-5608 | UROLOGY &amp; NEPHROLOGY | SCIE | Q1 | 90.7 | 13/134 | 6.9 |
+| Prostate International | 2287-8882 | 2287-903X | UROLOGY &amp; NEPHROLOGY | SCIE | Q1 | 83.2 | 23/134 | 4.0 |
+| Prosthesis | N/A | 2673-1592 | MATERIALS SCIENCE, BIOMATERIALS | ESCI | Q3 | 28.4 | 42/58 | 2.9 |
+| PROSTHETICS AND ORTHOTICS INTERNATIONAL | 0309-3646 | 1746-1553 | ORTHOPEDICS | SCIE | Q3 | 33.0 | 99/147 | 1.4 |
+| PROSTHETICS AND ORTHOTICS INTERNATIONAL | 0309-3646 | 1746-1553 | REHABILITATION | SCIE | Q3 | 36.9 | 111/175 | 1.4 |
+| Prostor | 1330-0652 | 1333-9117 | ARCHITECTURE | AHCI | N/A | N/A | N/A | 0.2 |
+| Protection and Control of Modern Power Systems | 2367-2617 | 2367-0983 | ENERGY &amp; FUELS | SCIE | Q1 | 91.4 | 17/191 | 13.8 |
+| Protection and Control of Modern Power Systems | 2367-2617 | 2367-0983 | ENGINEERING, ELECTRICAL &amp; ELECTRONIC | SCIE | Q1 | 97.7 | 9/369 | 13.8 |
+| Protection of Metals and Physical Chemistry of Surfaces | 2070-2051 | 2070-206X | METALLURGY &amp; METALLURGICAL ENGINEERING | SCIE | Q4 | 23.2 | 75/97 | 1.1 |
+| Protein &amp; Cell | 1674-800X | 1674-8018 | CELL BIOLOGY | SCIE | Q1 | 93.5 | 14/207 | 18.2 |
+| PROTEIN AND PEPTIDE LETTERS | 0929-8665 | 1875-5305 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q3 | 28.2 | 236/328 | 2.5 |
+| PROTEIN ENGINEERING DESIGN &amp; SELECTION | 1741-0126 | 1741-0134 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 50.5 | 163/328 | 3.5 |
+| PROTEIN ENGINEERING DESIGN &amp; SELECTION | 1741-0126 | 1741-0134 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q2 | 51.4 | 88/180 | 3.5 |
+| PROTEIN EXPRESSION AND PURIFICATION | 1046-5928 | 1096-0279 | BIOCHEMICAL RESEARCH METHODS | SCIE | Q4 | 21.8 | 67/85 | 1.8 |
+| PROTEIN EXPRESSION AND PURIFICATION | 1046-5928 | 1096-0279 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q4 | 13.6 | 284/328 | 1.8 |
+| PROTEIN EXPRESSION AND PURIFICATION | 1046-5928 | 1096-0279 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q4 | 16.9 | 150/180 | 1.8 |
+| PROTEIN JOURNAL | 1572-3887 | 1875-8355 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q4 | 16.3 | 275/328 | 1.9 |
+| PROTEIN SCIENCE | 0961-8368 | 1469-896X | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q1 | 78.2 | 72/328 | 5.6 |
+| PROTEINS-STRUCTURE FUNCTION AND BIOINFORMATICS | 0887-3585 | 1097-0134 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q3 | 45.9 | 178/328 | 3.3 |
+| PROTEINS-STRUCTURE FUNCTION AND BIOINFORMATICS | 0887-3585 | 1097-0134 | BIOPHYSICS | SCIE | Q2 | 67.3 | 27/81 | 3.3 |
+| Proteomes | N/A | 2227-7382 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | ESCI | Q2 | 63.9 | 119/328 | 4.3 |
+| PROTEOMICS | 1615-9853 | 1615-9861 | BIOCHEMICAL RESEARCH METHODS | SCIE | Q2 | 74.7 | 22/85 | 4.1 |
+| PROTEOMICS | 1615-9853 | 1615-9861 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q2 | 60.5 | 130/328 | 4.1 |
+| Proteomics Clinical Applications | 1862-8346 | 1862-8354 | BIOCHEMICAL RESEARCH METHODS | SCIE | Q2 | 54.7 | 39/85 | 2.9 |
+| PROTIST | 1434-4610 | 1618-0941 | MICROBIOLOGY | SCIE | Q4 | 17.1 | 139/167 | 1.9 |
+| PROTOPLASMA | 0033-183X | 1615-6102 | CELL BIOLOGY | SCIE | Q3 | 28.7 | 148/207 | 2.7 |
+| PROTOPLASMA | 0033-183X | 1615-6102 | PLANT SCIENCES | SCIE | Q2 | 61.2 | 111/285 | 2.7 |
+| Proyecto Progreso Arquitectura | 2171-6897 | 2173-1616 | ARCHITECTURE | AHCI | N/A | N/A | N/A | 0.1 |
+| PRX Quantum | N/A | 2691-3399 | PHYSICS, APPLIED | SCIE | Q1 | 92.9 | 14/191 | 12.3 |
+| PRX Quantum | N/A | 2691-3399 | PHYSICS, MULTIDISCIPLINARY | SCIE | Q1 | 94.2 | 7/112 | 12.3 |
+| PRX Quantum | N/A | 2691-3399 | QUANTUM SCIENCE &amp; TECHNOLOGY | SCIE | Q1 | 98.2 | 1/28 | 12.3 |
+| Przeglad Dermatologiczny | 0033-2526 | 2084-9893 | DERMATOLOGY | ESCI | Q3 | 30.8 | 69/99 | 1.4 |
+| Przeglad Nauk Historycznych-Review of Historical Sciences | 1644-857X | 2450-7660 | HISTORY | ESCI | Q3 | 47.1 | 293/553 | 0.2 |
+| Przeglad Sejmowy | 1230-5502 | 1230-5502 | LAW | ESCI | Q4 | 13.9 | 382/443 | 0.1 |
+| Przeglad Socjologii Jakosciowej | N/A | 1733-8069 | SOCIAL ISSUES | ESCI | Q4 | 22.9 | 56/72 | 0.4 |
+| Przeglad Socjologii Jakosciowej | N/A | 1733-8069 | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q4 | 24.5 | 208/275 | 0.4 |
+| Przeglad Socjologii Jakosciowej | N/A | 1733-8069 | SOCIOLOGY | ESCI | Q4 | 16.0 | 187/222 | 0.4 |
+| PRZEMYSL CHEMICZNY | 0033-2496 | 0033-2496 | CHEMISTRY, MULTIDISCIPLINARY | SCIE | Q4 | 1.8 | 246/250 | 0.2 |
+| PRZEMYSL CHEMICZNY | 0033-2496 | 0033-2496 | ENGINEERING, CHEMICAL | SCIE | Q4 | 1.9 | 180/183 | 0.2 |
+| PS-POLITICAL SCIENCE &amp; POLITICS | 1049-0965 | 1537-5935 | POLITICAL SCIENCE | SSCI | Q1 | 79.4 | 69/332 | 2.9 |
+| Psi Chi Journal of Psychological Research | 2164-8204 | 2325-7342 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 24.1 | 169/222 | 0.8 |
+| Psicodebate-Psicologia Cultura y Sociedad | 1515-2251 | 2451-6600 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 7.9 | 205/222 | 0.3 |
+| Psicologia Clinica dello Sviluppo | 1824-078X | 1824-078X | PSYCHOLOGY, DEVELOPMENTAL | ESCI | Q4 | 4.7 | 91/95 | 0.6 |
+| Psicologia Conocimiento y Sociedad | 1688-7026 | 1688-7026 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 4.7 | 212/222 | 0.2 |
+| Psicologia Educativa | 1135-755X | 2174-0526 | EDUCATION &amp; EDUCATIONAL RESEARCH | SSCI | Q2 | 69.1 | 235/760 | 2.1 |
+| Psicologia Educativa | 1135-755X | 2174-0526 | PSYCHOLOGY, EDUCATIONAL | SSCI | Q2 | 51.4 | 36/73 | 2.1 |
+| Psicologia Educativa | 1135-755X | 2174-0526 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 62.8 | 83/222 | 2.1 |
+| Psicologia Sociale | 1827-2517 | 2612-2006 | PSYCHOLOGY, SOCIAL | ESCI | Q4 | 3.2 | 75/77 | 0.5 |
+| Psicologia-Reflexao e Critica | 0102-7972 | 1678-7153 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 72.3 | 62/222 | 2.5 |
+| Psicologica | 0211-2159 | 1576-8597 | PSYCHOLOGY, EXPERIMENTAL | SSCI | Q4 | 4.3 | 100/104 | 1.0 |
+| PSICOTHEMA | 0214-9915 | 1886-144X | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 87.2 | 29/222 | 4.1 |
+| Psihologija | 0048-5705 | N/A | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q3 | 47.5 | 117/222 | 1.6 |
+| Psihologijske teme | 1332-0742 | 1849-0395 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 20.0 | 178/222 | 0.6 |
+| Psikhologicheskaya Nauka i Obrazovanie-Psychological Science and Education | 1814-2052 | 2311-7273 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 21.0 | 601/760 | 0.5 |
+| Psikhologicheskaya Nauka i Obrazovanie-Psychological Science and Education | 1814-2052 | 2311-7273 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 16.0 | 187/222 | 0.5 |
+| PSIKHOLOGICHESKII ZHURNAL | 0205-9592 | N/A | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q4 | 22.7 | 172/222 | 0.7 |
+| PSL Quarterly Review | 2037-3635 | 2037-3643 | ECONOMICS | ESCI | Q4 | 20.5 | 498/626 | 0.6 |
+| Psoriasis-Targets and Therapy | N/A | 2230-326X | DERMATOLOGY | ESCI | Q2 | 75.3 | 25/99 | 3.4 |
+| PsyArt Journal-Online Journal for the Psychological Study of the Arts | N/A | 1088-5870 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 1.6 | 219/222 | &lt;0.1 |
+| PsyCh Journal | 2046-0252 | 2046-0260 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q3 | 44.4 | 124/222 | 1.5 |
+| Psyche-A Journal of Entomology | 0033-2615 | 1687-7438 | ENTOMOLOGY | ESCI | Q2 | 50.5 | 55/110 | 1.4 |
+| PSYCHE-ZEITSCHRIFT FUR PSYCHOANALYSE UND IHRE ANWENDUNGEN | 0033-2623 | N/A | PSYCHOLOGY, PSYCHOANALYSIS | SSCI | Q3 | 35.4 | 16/24 | 0.3 |
+| Psychedelic Medicine | 2831-4425 | 2831-4433 | NEUROSCIENCES | ESCI | Q1 | 79.8 | 67/330 | 5.0 |
+| Psychedelic Medicine | 2831-4425 | 2831-4433 | PHARMACOLOGY &amp; PHARMACY | ESCI | Q1 | 80.5 | 70/356 | 5.0 |
+| Psychedelic Medicine | 2831-4425 | 2831-4433 | PSYCHIATRY | ESCI | Q1 | 86.2 | 41/293 | 5.0 |
+| Psychiatria i Psychologia Kliniczna-JOURNAL OF PSYCHIATRY AND CLINICAL PSYCHOLOGY | 1644-6313 | 1644-6313 | PSYCHIATRY | ESCI | Q4 | 5.6 | 277/293 | 0.4 |
+| Psychiatria Polska | 0033-2674 | N/A | PSYCHIATRY | SCIE | Q3 | 25.4 | 219/293 | 1.5 |
+| PSYCHIATRIC ANNALS | 0048-5713 | 1938-2456 | PSYCHIATRY | SSCI | Q4 | 13.5 | 254/293 | 0.8 |
+| PSYCHIATRIC CLINICS OF NORTH AMERICA | 0193-953X | 1558-3147 | PSYCHIATRY | SSCI | Q2 | 74.6 | 75/293 | 3.8 |
+| PSYCHIATRIC GENETICS | 0955-8829 | 1473-5873 | GENETICS &amp; HEREDITY | SCIE | Q4 | 18.0 | 158/192 | 1.4 |
+| PSYCHIATRIC GENETICS | 0955-8829 | 1473-5873 | NEUROSCIENCES | SCIE | Q4 | 11.4 | 293/330 | 1.4 |
+| PSYCHIATRIC QUARTERLY | 0033-2720 | 1573-6709 | PSYCHIATRY | SSCI | Q2 | 52.7 | 139/293 | 2.6 |
+| PSYCHIATRIC REHABILITATION JOURNAL | 1095-158X | 1559-3126 | PSYCHIATRY | SSCI | Q3 | 36.3 | 187/293 | 1.9 |
+| PSYCHIATRIC REHABILITATION JOURNAL | 1095-158X | 1559-3126 | REHABILITATION | SSCI | Q2 | 56.9 | 76/175 | 1.9 |
+| PSYCHIATRIC SERVICES | 1075-2730 | 1557-9700 | HEALTH POLICY &amp; SERVICES | SSCI | Q1 | 78.0 | 28/125 | 3.3 |
+| PSYCHIATRIC SERVICES | 1075-2730 | 1557-9700 | PSYCHIATRY | SCIE | Q2 | 67.1 | 97/293 | 3.3 |
+| PSYCHIATRIC SERVICES | 1075-2730 | 1557-9700 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE, SSCI | Q2 | 74.6 | 113/443 | 3.3 |
+| PSYCHIATRIE DE L ENFANT | 0079-726X | 2102-5320 | PSYCHIATRY | SCIE, SSCI | Q4 | 0.2 | 293/293 | &lt;0.1 |
+| PSYCHIATRISCHE PRAXIS | 0303-4259 | 1439-0876 | PSYCHIATRY | SSCI | Q4 | 14.2 | 252/293 | 0.9 |
+| Psychiatry and Behavioral Sciences | N/A | 2636-834X | PSYCHIATRY | ESCI | Q4 | 10.1 | 264/293 | 0.6 |
+| PSYCHIATRY AND CLINICAL NEUROSCIENCES | 1323-1316 | 1440-1819 | CLINICAL NEUROLOGY | SCIE | Q1 | 90.7 | 28/296 | 5.9 |
+| PSYCHIATRY AND CLINICAL NEUROSCIENCES | 1323-1316 | 1440-1819 | NEUROSCIENCES | SCIE | Q1 | 84.1 | 53/330 | 5.9 |
+| PSYCHIATRY AND CLINICAL NEUROSCIENCES | 1323-1316 | 1440-1819 | PSYCHIATRY | SCIE | Q1 | 90.6 | 28/293 | 5.9 |
+| Psychiatry and Clinical Neurosciences Reports | 2769-2558 | 2769-2558 | CLINICAL NEUROLOGY | ESCI | Q4 | 19.1 | 240/296 | 1.3 |
+| Psychiatry and Clinical Neurosciences Reports | 2769-2558 | 2769-2558 | NEUROSCIENCES | ESCI | Q4 | 9.5 | 299/330 | 1.3 |
+| Psychiatry and Clinical Neurosciences Reports | 2769-2558 | 2769-2558 | PSYCHIATRY | ESCI | Q4 | 20.6 | 233/293 | 1.3 |
+| Psychiatry and Clinical Psychopharmacology | 2475-0573 | 2475-0581 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q4 | 22.6 | 276/356 | 1.6 |
+| Psychiatry and Clinical Psychopharmacology | 2475-0573 | 2475-0581 | PSYCHIATRY | SCIE | Q3 | 27.5 | 213/293 | 1.6 |
+| Psychiatry International | N/A | 2673-5318 | PSYCHIATRY | ESCI | Q3 | 31.9 | 200/293 | 1.8 |
+| Psychiatry Investigation | N/A | 1976-3026 | PSYCHIATRY | SCIE, SSCI | Q3 | 38.4 | 181/293 | 2.0 |
+| Psychiatry Psychology and Law | 1321-8719 | 1934-1687 | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q2 | 56.2 | 50/113 | 1.6 |
+| Psychiatry Psychology and Law | 1321-8719 | 1934-1687 | LAW | SSCI | Q1 | 80.9 | 85/443 | 1.6 |
+| Psychiatry Psychology and Law | 1321-8719 | 1934-1687 | PSYCHIATRY | SSCI | Q3 | 27.5 | 213/293 | 1.6 |
+| Psychiatry Psychology and Law | 1321-8719 | 1934-1687 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q3 | 47.5 | 117/222 | 1.6 |
+| PSYCHIATRY RESEARCH | 0165-1781 | 1872-7123 | PSYCHIATRY | SCIE, SSCI | Q1 | 87.2 | 38/293 | 5.1 |
+| Psychiatry Research Communications | N/A | 2772-5987 | PSYCHIATRY | ESCI | Q3 | 25.4 | 219/293 | 1.5 |
+| PSYCHIATRY RESEARCH-NEUROIMAGING | 0925-4927 | 1872-7506 | CLINICAL NEUROLOGY | SCIE | Q3 | 43.4 | 168/296 | 2.4 |
+| PSYCHIATRY RESEARCH-NEUROIMAGING | 0925-4927 | 1872-7506 | NEUROIMAGING | SCIE | Q3 | 30.6 | 13/18 | 2.4 |
+| PSYCHIATRY RESEARCH-NEUROIMAGING | 0925-4927 | 1872-7506 | PSYCHIATRY | SCIE | Q3 | 48.6 | 151/293 | 2.4 |
+| PSYCHIATRY-INTERPERSONAL AND BIOLOGICAL PROCESSES | 0033-2747 | 1943-281X | PSYCHIATRY | SCIE, SSCI | Q3 | 36.3 | 187/293 | 1.9 |
+| Psycho-Oncologie | 1778-3798 | 1778-381X | ONCOLOGY | SCIE | Q4 | 5.0 | 317/333 | 0.5 |
+| Psycho-Oncologie | 1778-3798 | 1778-381X | PSYCHOLOGY | SCIE | Q4 | 10.2 | 84/93 | 0.5 |
+| PSYCHO-ONCOLOGY | 1057-9249 | 1099-1611 | ONCOLOGY | SCIE | Q2 | 64.1 | 120/333 | 3.9 |
+| PSYCHO-ONCOLOGY | 1057-9249 | 1099-1611 | PSYCHOLOGY | SCIE | Q1 | 86.6 | 13/93 | 3.9 |
+| PSYCHO-ONCOLOGY | 1057-9249 | 1099-1611 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 85.4 | 33/222 | 3.9 |
+| PSYCHO-ONCOLOGY | 1057-9249 | 1099-1611 | SOCIAL SCIENCES, BIOMEDICAL | SSCI | Q1 | 90.6 | 5/48 | 3.9 |
+| Psychoanalysis and History | 1460-8235 | 1755-201X | HISTORY | AHCI, SSCI | Q2 | 59.8 | 223/553 | 0.3 |
+| Psychoanalysis and History | 1460-8235 | 1755-201X | HISTORY OF SOCIAL SCIENCES | SSCI | Q4 | 12.2 | 40/45 | 0.3 |
+| Psychoanalysis and History | 1460-8235 | 1755-201X | PSYCHOLOGY, PSYCHOANALYSIS | SSCI | Q3 | 35.4 | 16/24 | 0.3 |
+| Psychoanalysis Culture &amp; Society | 1088-0763 | 1543-3390 | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q3 | 38.4 | 170/275 | 0.7 |
+| Psychoanalysis Self and Context | 2472-0038 | 2472-0046 | PSYCHOLOGY, PSYCHOANALYSIS | ESCI | Q2 | 72.9 | 7/24 | 1.0 |
+| PSYCHOANALYTIC DIALOGUES | 1048-1885 | 1940-9222 | PSYCHOLOGY, PSYCHOANALYSIS | SSCI | Q1 | 81.3 | 5/24 | 1.1 |
+| PSYCHOANALYTIC INQUIRY | 0735-1690 | 1940-9133 | PSYCHOLOGY, PSYCHOANALYSIS | SSCI | Q2 | 60.4 | 10/24 | 0.7 |
+| PSYCHOANALYTIC PSYCHOLOGY | 0736-9735 | 1939-1331 | PSYCHOLOGY, CLINICAL | SSCI | Q3 | 29.1 | 131/184 | 1.3 |
+| PSYCHOANALYTIC PSYCHOLOGY | 0736-9735 | 1939-1331 | PSYCHOLOGY, PSYCHOANALYSIS | SSCI | Q1 | 89.6 | 3/24 | 1.3 |
+| Psychoanalytic Psychotherapy | 0266-8734 | 1474-9734 | PSYCHOLOGY, PSYCHOANALYSIS | ESCI | Q1 | 97.9 | 1/24 | 2.1 |
+| PSYCHOANALYTIC QUARTERLY | 0033-2828 | 2167-4086 | PSYCHOLOGY, PSYCHOANALYSIS | SSCI | Q1 | 81.3 | 5/24 | 1.1 |
+| Psychoanalytic Social Work | 1522-8878 | 1522-9033 | SOCIAL WORK | ESCI | Q4 | 3.5 | 96/99 | 0.2 |
+| Psychoanalytic Study of the Child | 0079-7308 | 2474-3356 | PSYCHIATRY | SSCI | Q3 | 25.4 | 219/293 | 1.5 |
+| Psychoanalytic Study of the Child | 0079-7308 | 2474-3356 | PSYCHOLOGY, PSYCHOANALYSIS | SSCI | Q1 | 93.8 | 2/24 | 1.5 |
+| Psychodynamic Practice | 1475-3634 | 1475-3626 | PSYCHOLOGY, CLINICAL | ESCI | Q4 | 2.4 | 180/184 | 0.3 |
+| Psychodynamic Practice | 1475-3634 | 1475-3626 | PSYCHOLOGY, PSYCHOANALYSIS | ESCI | Q3 | 35.4 | 16/24 | 0.3 |
+| Psychogeriatrics | 1346-3500 | 1479-8301 | GERIATRICS &amp; GERONTOLOGY | SCIE | Q3 | 27.1 | 53/72 | 2.1 |
+| Psychogeriatrics | 1346-3500 | 1479-8301 | PSYCHIATRY | SCIE | Q3 | 42.2 | 170/293 | 2.1 |
+| Psycholinguistics | 2309-1797 | 2415-3397 | LINGUISTICS | ESCI | Q3 | 29.6 | 220/312 | 0.6 |
+| PSYCHOLOGIA | 0033-2852 | 1347-5916 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q4 | 16.0 | 187/222 | 0.5 |
+| Psychologica | 0871-4657 | 1647-8606 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 11.0 | 198/222 | 0.4 |
+| PSYCHOLOGICA BELGICA | 0033-2879 | 2054-670X | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 54.7 | 101/222 | 1.8 |
+| PSYCHOLOGICAL ASSESSMENT | 1040-3590 | 1939-134X | PSYCHOLOGY, CLINICAL | SSCI | Q1 | 76.9 | 43/184 | 3.1 |
+| PSYCHOLOGICAL BULLETIN | 0033-2909 | 1939-1455 | PSYCHOLOGY | SCIE | Q1 | 98.4 | 2/93 | 19.9 |
+| PSYCHOLOGICAL BULLETIN | 0033-2909 | 1939-1455 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 98.9 | 3/222 | 19.9 |
+| Psychological Injury &amp; Law | 1938-971X | 1938-9728 | PSYCHOLOGY, CLINICAL | ESCI | Q1 | 76.9 | 43/184 | 3.1 |
+| PSYCHOLOGICAL INQUIRY | 1047-840X | 1532-7965 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 87.6 | 28/222 | 4.3 |
+| PSYCHOLOGICAL MEDICINE | 0033-2917 | 1469-8978 | PSYCHIATRY | SCIE, SSCI | Q1 | 87.5 | 37/293 | 5.2 |
+| PSYCHOLOGICAL MEDICINE | 0033-2917 | 1469-8978 | PSYCHOLOGY | SCIE | Q1 | 90.9 | 9/93 | 5.2 |
+| PSYCHOLOGICAL MEDICINE | 0033-2917 | 1469-8978 | PSYCHOLOGY, CLINICAL | SSCI | Q1 | 93.8 | 12/184 | 5.2 |
+| PSYCHOLOGICAL METHODS | 1082-989X | 1939-1463 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 96.6 | 8/222 | 7.5 |
+| Psychological Perspectives-A Quarterly Journal of Jungian Thought | 0033-2925 | 1556-3030 | PSYCHOLOGY, PSYCHOANALYSIS | ESCI | Q4 | 14.6 | 21/24 | 0.1 |
+| PSYCHOLOGICAL RECORD | 0033-2933 | 2163-3452 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q3 | 32.7 | 150/222 | 1.1 |
+| PSYCHOLOGICAL REPORTS | 0033-2941 | 1558-691X | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 57.0 | 96/222 | 1.9 |
+| PSYCHOLOGICAL RESEARCH-PSYCHOLOGISCHE FORSCHUNG | 0340-0727 | 1430-2772 | PSYCHOLOGY, EXPERIMENTAL | SSCI | Q3 | 48.6 | 54/104 | 2.1 |
+| PSYCHOLOGICAL REVIEW | 0033-295X | 1939-1471 | PSYCHOLOGY | SCIE | Q1 | 91.9 | 8/93 | 5.7 |
+| PSYCHOLOGICAL REVIEW | 0033-295X | 1939-1471 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 92.6 | 17/222 | 5.7 |
+| PSYCHOLOGICAL SCIENCE | 0956-7976 | 1467-9280 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 91.2 | 20/222 | 5.4 |
+| Psychological Science in the Public Interest | 1529-1006 | 2160-0031 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 98.4 | 4/222 | 17.6 |
+| Psychological Services | 1541-1559 | 1939-148X | PSYCHOLOGY, CLINICAL | SSCI | Q3 | 44.8 | 102/184 | 1.8 |
+| PSYCHOLOGICAL STUDIES | 0033-2968 | 0974-9861 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q3 | 32.7 | 150/222 | 1.1 |
+| Psychological Trauma-Theory Research Practice and Policy | 1942-9681 | 1942-969X | PSYCHIATRY | SSCI | Q2 | 56.5 | 128/293 | 2.8 |
+| Psychological Trauma-Theory Research Practice and Policy | 1942-9681 | 1942-969X | PSYCHOLOGY, CLINICAL | SSCI | Q2 | 70.9 | 54/184 | 2.8 |
+| Psychologie du Travail et des Organisations | 1420-2530 | 1420-2530 | PSYCHOLOGY, APPLIED | ESCI | Q4 | 10.9 | 103/115 | 0.7 |
+| Psychologie Francaise | 0033-2984 | 0033-2984 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q4 | 22.7 | 172/222 | 0.7 |
+| PSYCHOLOGIE IN ERZIEHUNG UND UNTERRICHT | 0342-183X | 0342-183X | PSYCHOLOGY, EDUCATIONAL | SSCI | Q4 | 7.5 | 68/73 | 0.8 |
+| PSYCHOLOGISCHE RUNDSCHAU | 0033-3042 | 2190-6238 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q3 | 39.0 | 136/222 | 1.3 |
+| PSYCHOLOGIST | 0952-8229 | 0952-8229 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q4 | 4.7 | 212/222 | 0.2 |
+| PSYCHOLOGY &amp; HEALTH | 0887-0446 | 1476-8321 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 59.7 | 90/222 | 2.0 |
+| PSYCHOLOGY &amp; HEALTH | 0887-0446 | 1476-8321 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SSCI | Q3 | 44.6 | 246/443 | 2.0 |
+| PSYCHOLOGY &amp; MARKETING | 0742-6046 | 1520-6793 | BUSINESS | SSCI | Q1 | 91.5 | 28/323 | 8.2 |
+| PSYCHOLOGY &amp; MARKETING | 0742-6046 | 1520-6793 | PSYCHOLOGY, APPLIED | SSCI | Q1 | 93.5 | 8/115 | 8.2 |
+| Psychology &amp; Sexuality | 1941-9899 | 1941-9902 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q3 | 47.5 | 117/222 | 1.6 |
+| PSYCHOLOGY AND AGING | 0882-7974 | 1939-1498 | GERONTOLOGY | SSCI | Q1 | 80.6 | 10/49 | 3.6 |
+| PSYCHOLOGY AND AGING | 0882-7974 | 1939-1498 | PSYCHOLOGY, DEVELOPMENTAL | SSCI | Q1 | 81.6 | 18/95 | 3.6 |
+| Psychology and Developing Societies | 0971-3336 | 0973-0761 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q3 | 39.0 | 136/222 | 1.3 |
+| Psychology and Law | 2222-5196 | 2222-5196 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 16.0 | 187/222 | 0.5 |
+| PSYCHOLOGY AND PSYCHOTHERAPY-THEORY RESEARCH AND PRACTICE | 1476-0835 | 2044-8341 | PSYCHIATRY | SCIE, SSCI | Q2 | 68.8 | 92/293 | 3.4 |
+| PSYCHOLOGY AND PSYCHOTHERAPY-THEORY RESEARCH AND PRACTICE | 1476-0835 | 2044-8341 | PSYCHOLOGY | SCIE | Q1 | 75.8 | 23/93 | 3.4 |
+| PSYCHOLOGY AND PSYCHOTHERAPY-THEORY RESEARCH AND PRACTICE | 1476-0835 | 2044-8341 | PSYCHOLOGY, CLINICAL | SSCI | Q1 | 81.8 | 34/184 | 3.4 |
+| PSYCHOLOGY CRIME &amp; LAW | 1068-316X | 1477-2744 | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q1 | 76.5 | 27/113 | 2.0 |
+| PSYCHOLOGY CRIME &amp; LAW | 1068-316X | 1477-2744 | LAW | SSCI | Q1 | 87.5 | 56/443 | 2.0 |
+| PSYCHOLOGY CRIME &amp; LAW | 1068-316X | 1477-2744 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 59.7 | 90/222 | 2.0 |
+| Psychology Health &amp; Medicine | 1354-8506 | 1465-3966 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE, SSCI | Q2 | 50.9 | 218/443 | 2.2 |
+| Psychology in Russia-State of the Art | 2074-6857 | 2307-2202 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q2 | 51.1 | 109/222 | 1.7 |
+| PSYCHOLOGY IN THE SCHOOLS | 0033-3085 | 1520-6807 | PSYCHOLOGY, EDUCATIONAL | SSCI | Q2 | 58.2 | 31/73 | 2.2 |
+| Psychology Learning and Teaching-PLAT | 1475-7257 | 2057-3022 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q3 | 27.7 | 161/222 | 0.9 |
+| PSYCHOLOGY OF ADDICTIVE BEHAVIORS | 0893-164X | 1939-1501 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 75.9 | 54/222 | 2.8 |
+| PSYCHOLOGY OF ADDICTIVE BEHAVIORS | 0893-164X | 1939-1501 | SUBSTANCE ABUSE | SSCI | Q2 | 68.0 | 20/61 | 2.8 |
+| Psychology of Aesthetics Creativity and the Arts | 1931-3896 | 1931-390X | HUMANITIES, MULTIDISCIPLINARY | AHCI | N/A | N/A | N/A | 3.0 |
+| Psychology of Aesthetics Creativity and the Arts | 1931-3896 | 1931-390X | PSYCHOLOGY, EXPERIMENTAL | SSCI | Q2 | 72.6 | 29/104 | 3.0 |
+| Psychology of Consciousness-Theory Research and Practice | 2326-5523 | 2326-5531 | PSYCHOLOGY, EXPERIMENTAL | ESCI | Q4 | 21.6 | 82/104 | 1.5 |
+| Psychology of Leaders and Leadership | 2769-6863 | 2769-6898 | PSYCHOLOGY, APPLIED | ESCI | Q4 | 23.0 | 89/115 | 1.2 |
+| Psychology of Men &amp; Masculinities | 1524-9220 | 1939-151X | PSYCHOLOGY, SOCIAL | SSCI | Q3 | 46.1 | 42/77 | 2.1 |
+| Psychology of Music | 0305-7356 | 1741-3087 | MUSIC | AHCI | N/A | N/A | N/A | 1.5 |
+| Psychology of Music | 0305-7356 | 1741-3087 | PSYCHOLOGY, APPLIED | SSCI | Q3 | 32.6 | 78/115 | 1.5 |
+| Psychology of Music | 0305-7356 | 1741-3087 | PSYCHOLOGY, EDUCATIONAL | SSCI | Q3 | 28.1 | 53/73 | 1.5 |
+| Psychology of Music | 0305-7356 | 1741-3087 | PSYCHOLOGY, EXPERIMENTAL | SSCI | Q4 | 21.6 | 82/104 | 1.5 |
+| Psychology of Popular Media | 2689-6567 | 2689-6575 | COMMUNICATION | SSCI | Q2 | 69.8 | 69/227 | 2.2 |
+| Psychology of Popular Media | 2689-6567 | 2689-6575 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 65.5 | 77/222 | 2.2 |
+| Psychology of Religion and Spirituality | 1941-1022 | 1943-1562 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q2 | 54.7 | 101/222 | 1.8 |
+| Psychology of Religion and Spirituality | 1941-1022 | 1943-1562 | RELIGION | AHCI | N/A | N/A | N/A | 1.8 |
+| Psychology of Sexual Orientation and Gender Diversity | 2329-0382 | 2329-0390 | PSYCHOLOGY | SCIE | Q1 | 75.8 | 23/93 | 3.4 |
+| Psychology of Sexual Orientation and Gender Diversity | 2329-0382 | 2329-0390 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 80.0 | 45/222 | 3.4 |
+| PSYCHOLOGY OF SPORT AND EXERCISE | 1469-0292 | 1878-5476 | HOSPITALITY, LEISURE, SPORT &amp; TOURISM | SSCI | Q1 | 77.7 | 32/141 | 3.9 |
+| PSYCHOLOGY OF SPORT AND EXERCISE | 1469-0292 | 1878-5476 | PSYCHOLOGY | SCIE | Q1 | 86.6 | 13/93 | 3.9 |
+| PSYCHOLOGY OF SPORT AND EXERCISE | 1469-0292 | 1878-5476 | PSYCHOLOGY, APPLIED | SSCI | Q1 | 78.7 | 25/115 | 3.9 |
+| PSYCHOLOGY OF SPORT AND EXERCISE | 1469-0292 | 1878-5476 | SPORT SCIENCES | SCIE | Q1 | 84.9 | 21/136 | 3.9 |
+| Psychology of Violence | 2152-0828 | 2152-081X | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q2 | 69.5 | 35/113 | 1.9 |
+| Psychology of Violence | 2152-0828 | 2152-081X | FAMILY STUDIES | SSCI | Q2 | 64.4 | 24/66 | 1.9 |
+| Psychology of Violence | 2152-0828 | 2152-081X | PSYCHOLOGY, CLINICAL | SSCI | Q3 | 48.6 | 95/184 | 1.9 |
+| PSYCHOLOGY OF WOMEN QUARTERLY | 0361-6843 | 1471-6402 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 80.0 | 45/222 | 3.4 |
+| PSYCHOLOGY OF WOMEN QUARTERLY | 0361-6843 | 1471-6402 | WOMENS STUDIES | SSCI | Q1 | 95.1 | 4/71 | 3.4 |
+| PSYCHOLOGY PUBLIC POLICY AND LAW | 1076-8971 | 1939-1528 | HEALTH POLICY &amp; SERVICES | SSCI | Q4 | 19.6 | 101/125 | 1.5 |
+| PSYCHOLOGY PUBLIC POLICY AND LAW | 1076-8971 | 1939-1528 | LAW | SSCI | Q1 | 79.3 | 92/443 | 1.5 |
+| PSYCHOLOGY PUBLIC POLICY AND LAW | 1076-8971 | 1939-1528 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q3 | 44.4 | 124/222 | 1.5 |
+| Psychology Research and Behavior Management | 1179-1578 | 1179-1578 | PSYCHOLOGY, CLINICAL | SSCI | Q1 | 90.5 | 18/184 | 4.5 |
+| Psychology Research and Behavior Management | 1179-1578 | 1179-1578 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 88.5 | 26/222 | 4.5 |
+| Psychology Society &amp; Education | 2171-2085 | 1989-709X | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q3 | 39.0 | 136/222 | 1.3 |
+| Psychology-Journal of the Higher School of Economics | 1813-8918 | 1813-8918 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q4 | 20.0 | 178/222 | 0.6 |
+| PSYCHOMETRIKA | 0033-3123 | 1860-0980 | MATHEMATICS, INTERDISCIPLINARY APPLICATIONS | SCIE | Q1 | 77.0 | 32/137 | 2.9 |
+| PSYCHOMETRIKA | 0033-3123 | 1860-0980 | PSYCHOLOGY, MATHEMATICAL | SSCI | Q2 | 65.4 | 5/13 | 2.9 |
+| PSYCHOMETRIKA | 0033-3123 | 1860-0980 | SOCIAL SCIENCES, MATHEMATICAL METHODS | SSCI | Q1 | 76.4 | 17/70 | 2.9 |
+| PSYCHONEUROENDOCRINOLOGY | 0306-4530 | 1873-3360 | ENDOCRINOLOGY &amp; METABOLISM | SCIE | Q2 | 52.3 | 95/198 | 3.4 |
+| PSYCHONEUROENDOCRINOLOGY | 0306-4530 | 1873-3360 | NEUROSCIENCES | SCIE | Q2 | 56.5 | 144/330 | 3.4 |
+| PSYCHONEUROENDOCRINOLOGY | 0306-4530 | 1873-3360 | PSYCHIATRY | SCIE | Q2 | 68.8 | 92/293 | 3.4 |
+| PSYCHONOMIC BULLETIN &amp; REVIEW | 1069-9384 | 1531-5320 | PSYCHOLOGY, EXPERIMENTAL | SSCI | Q1 | 75.5 | 26/104 | 3.1 |
+| PSYCHONOMIC BULLETIN &amp; REVIEW | 1069-9384 | 1531-5320 | PSYCHOLOGY, MATHEMATICAL | SSCI | Q1 | 80.8 | 3/13 | 3.1 |
+| PSYCHOPATHOLOGY | 0254-4962 | 1423-033X | PSYCHIATRY | SCIE, SSCI | Q2 | 63.3 | 108/293 | 3.1 |
+| PSYCHOPHARMACOLOGY | 0033-3158 | 1432-2072 | NEUROSCIENCES | SCIE | Q2 | 52.9 | 156/330 | 3.3 |
+| PSYCHOPHARMACOLOGY | 0033-3158 | 1432-2072 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q2 | 58.3 | 149/356 | 3.3 |
+| PSYCHOPHARMACOLOGY | 0033-3158 | 1432-2072 | PSYCHIATRY | SCIE | Q2 | 67.1 | 97/293 | 3.3 |
+| PSYCHOPHYSIOLOGY | 0048-5772 | 1469-8986 | NEUROSCIENCES | SCIE | Q3 | 49.5 | 167/330 | 3.2 |
+| PSYCHOPHYSIOLOGY | 0048-5772 | 1469-8986 | PHYSIOLOGY | SCIE | Q2 | 70.2 | 27/89 | 3.2 |
+| PSYCHOPHYSIOLOGY | 0048-5772 | 1469-8986 | PSYCHOLOGY | SCIE | Q2 | 71.5 | 27/93 | 3.2 |
+| PSYCHOPHYSIOLOGY | 0048-5772 | 1469-8986 | PSYCHOLOGY, BIOLOGICAL | SSCI | Q2 | 67.6 | 6/17 | 3.2 |
+| PSYCHOPHYSIOLOGY | 0048-5772 | 1469-8986 | PSYCHOLOGY, EXPERIMENTAL | SSCI | Q1 | 78.4 | 23/104 | 3.2 |
+| Psychoradiology | N/A | 2634-4416 | NEUROIMAGING | ESCI | Q1 | 97.2 | 1/18 | 7.4 |
+| Psychoradiology | N/A | 2634-4416 | PSYCHIATRY | ESCI | Q1 | 93.3 | 20/293 | 7.4 |
+| Psychoradiology | N/A | 2634-4416 | RADIOLOGY, NUCLEAR MEDICINE &amp; MEDICAL IMAGING | ESCI | Q1 | 94.2 | 13/217 | 7.4 |
+| Psychosis-Psychological Social and Integrative Approaches | 1752-2439 | 1752-2447 | PSYCHIATRY | SSCI | Q4 | 10.1 | 264/293 | 0.6 |
+| Psychosis-Psychological Social and Integrative Approaches | 1752-2439 | 1752-2447 | PSYCHOLOGY, CLINICAL | SSCI | Q4 | 6.8 | 172/184 | 0.6 |
+| Psychosocial Intervention | 1132-0559 | 2173-4712 | PSYCHOLOGY, MULTIDISCIPLINARY | SSCI | Q1 | 93.9 | 14/222 | 6.0 |
+| PSYCHOSOMATIC MEDICINE | 0033-3174 | N/A | PSYCHIATRY | SCIE | Q2 | 56.5 | 128/293 | 2.8 |
+| PSYCHOSOMATIC MEDICINE | 0033-3174 | N/A | PSYCHOLOGY | SCIE | Q2 | 65.1 | 33/93 | 2.8 |
+| Psychoterapia | 0239-4170 | 2391-5862 | PSYCHIATRY | ESCI | Q4 | 1.9 | 288/293 | 0.1 |
+| Psychotherapie | 2731-7161 | 2731-717X | PSYCHOLOGY, CLINICAL | SSCI | Q4 | 16.0 | 155/184 | 0.8 |
+| PSYCHOTHERAPIE PSYCHOSOMATIK MEDIZINISCHE PSYCHOLOGIE | 0937-2032 | 1439-1058 | PSYCHOLOGY, CLINICAL | SSCI | Q4 | 16.0 | 155/184 | 0.8 |
+| PSYCHOTHERAPY | 0033-3204 | 1939-1536 | PSYCHOLOGY, CLINICAL | SSCI | Q1 | 79.6 | 38/184 | 3.3 |
+| Psychotherapy and Politics International | 1476-9263 | 1556-9195 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q3 | 27.7 | 161/222 | 0.9 |
+| PSYCHOTHERAPY AND PSYCHOSOMATICS | 0033-3190 | 1423-0348 | PSYCHIATRY | SCIE, SSCI | Q1 | 96.4 | 11/293 | 9.0 |
+| PSYCHOTHERAPY AND PSYCHOSOMATICS | 0033-3190 | 1423-0348 | PSYCHOLOGY | SCIE | Q1 | 95.2 | 5/93 | 9.0 |
+| PSYCHOTHERAPY RESEARCH | 1050-3307 | 1468-4381 | PSYCHOLOGY, CLINICAL | SSCI | Q1 | 85.6 | 27/184 | 3.8 |
+| Psyecology-Bilingual Journal of Environmental Psychology-Revista Bilingue de Psicologia Ambiental | 2171-1976 | 1989-9386 | ENVIRONMENTAL STUDIES | ESCI | Q4 | 19.6 | 163/202 | 1.5 |
+| Psyecology-Bilingual Journal of Environmental Psychology-Revista Bilingue de Psicologia Ambiental | 2171-1976 | 1989-9386 | PSYCHOLOGY, MULTIDISCIPLINARY | ESCI | Q3 | 44.4 | 124/222 | 1.5 |
+| PTERIDINES | 0933-4807 | 2195-4720 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q4 | 1.7 | 323/328 | 0.7 |
+| PTERIDINES | 0933-4807 | 2195-4720 | BIOPHYSICS | SCIE | Q4 | 4.3 | 78/81 | 0.7 |
+| PUBLIC ADMINISTRATION | 0033-3298 | 1467-9299 | POLITICAL SCIENCE | SSCI | Q1 | 95.3 | 16/332 | 4.7 |
+| PUBLIC ADMINISTRATION | 0033-3298 | 1467-9299 | PUBLIC ADMINISTRATION | SSCI | Q1 | 90.2 | 10/97 | 4.7 |
+| PUBLIC ADMINISTRATION AND DEVELOPMENT | 0271-2075 | 1099-162X | DEVELOPMENT STUDIES | SSCI | Q1 | 79.5 | 14/66 | 3.3 |
+| PUBLIC ADMINISTRATION AND DEVELOPMENT | 0271-2075 | 1099-162X | PUBLIC ADMINISTRATION | SSCI | Q1 | 76.8 | 23/97 | 3.3 |
+| Public Administration and Policy-An Asia-Pacific Journal | 1727-2645 | 2517-679X | POLITICAL SCIENCE | ESCI | Q2 | 54.4 | 152/332 | 1.6 |
+| Public Administration and Policy-An Asia-Pacific Journal | 1727-2645 | 2517-679X | PUBLIC ADMINISTRATION | ESCI | Q3 | 41.8 | 57/97 | 1.6 |
+| PUBLIC ADMINISTRATION REVIEW | 0033-3352 | 1540-6210 | PUBLIC ADMINISTRATION | SSCI | Q1 | 97.4 | 3/97 | 5.9 |
+| Public and Private International Law Bulletin | 2651-5377 | 2667-4114 | LAW | ESCI | Q4 | 13.9 | 382/443 | 0.1 |
+| Public Archaeology | 1465-5187 | 1753-5530 | ARCHAEOLOGY | AHCI | N/A | N/A | N/A | 0.4 |
+| Public Budgeting and Finance | 0275-1100 | 1540-5850 | PUBLIC ADMINISTRATION | ESCI | Q4 | 24.2 | 74/97 | 0.7 |
+| PUBLIC CHOICE | 0048-5829 | 1573-7101 | ECONOMICS | SSCI | Q2 | 68.8 | 196/626 | 2.4 |
+| PUBLIC CHOICE | 0048-5829 | 1573-7101 | POLITICAL SCIENCE | SSCI | Q2 | 73.6 | 88/332 | 2.4 |
+| PUBLIC CULTURE | 0899-2363 | 1527-8018 | ANTHROPOLOGY | SSCI | Q2 | 58.4 | 60/143 | 1.1 |
+| PUBLIC CULTURE | 0899-2363 | 1527-8018 | CULTURAL STUDIES | AHCI, SSCI | Q2 | 72.0 | 19/66 | 1.1 |
+| Public Finance Quarterly-Hungary | 0031-496X | 2064-8278 | BUSINESS, FINANCE | ESCI | Q4 | 9.3 | 221/243 | 0.3 |
+| PUBLIC FINANCE REVIEW | 1091-1421 | 1552-7530 | ECONOMICS | ESCI | Q3 | 33.8 | 415/626 | 1.0 |
+| PUBLIC HEALTH | 0033-3506 | 1476-5616 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE, SSCI | Q1 | 78.4 | 96/443 | 3.5 |
+| Public Health Action | 2220-8372 | 2220-8372 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q3 | 32.2 | 301/443 | 1.6 |
+| Public Health Action | 2220-8372 | 2220-8372 | RESPIRATORY SYSTEM | ESCI | Q3 | 26.6 | 79/107 | 1.6 |
+| Public Health Challenges | N/A | 2769-2450 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q3 | 38.5 | 273/443 | 1.8 |
+| Public Health Ethics | 1754-9973 | 1754-9981 | ETHICS | SSCI | Q1 | 91.7 | 7/78 | 4.3 |
+| Public Health Ethics | 1754-9973 | 1754-9981 | MEDICAL ETHICS | SCIE | Q1 | 84.1 | 4/22 | 4.3 |
+| Public Health Ethics | 1754-9973 | 1754-9981 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE, SSCI | Q1 | 85.2 | 66/443 | 4.3 |
+| Public Health Genomics | 1662-4246 | 1662-8063 | GENETICS &amp; HEREDITY | SCIE | Q3 | 37.8 | 120/192 | 2.2 |
+| Public Health Genomics | 1662-4246 | 1662-8063 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE, SSCI | Q2 | 50.9 | 218/443 | 2.2 |
+| Public Health in Practice | 2666-5352 | 2666-5352 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q2 | 50.9 | 218/443 | 2.2 |
+| PUBLIC HEALTH NURSING | 0737-1209 | 1525-1446 | NURSING | SCIE, SSCI | Q3 | 48.7 | 100/194 | 1.8 |
+| PUBLIC HEALTH NURSING | 0737-1209 | 1525-1446 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE, SSCI | Q3 | 38.5 | 273/443 | 1.8 |
+| PUBLIC HEALTH NUTRITION | 1368-9800 | 1475-2727 | NUTRITION &amp; DIETETICS | SCIE | Q3 | 47.8 | 60/114 | 3.0 |
+| PUBLIC HEALTH NUTRITION | 1368-9800 | 1475-2727 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q2 | 70.1 | 133/443 | 3.0 |
+| PUBLIC HEALTH REPORTS | 0033-3549 | 1468-2877 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE, SSCI | Q2 | 52.9 | 209/443 | 2.3 |
+| Public Health Research &amp; Practice | 2204-2091 | 2204-2091 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q2 | 50.9 | 218/443 | 2.2 |
+| PUBLIC HEALTH REVIEWS | N/A | 2107-6952 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | ESCI | Q1 | 89.7 | 46/443 | 5.2 |
+| PUBLIC HISTORIAN | 0272-3433 | N/A | HISTORY | AHCI | Q2 | 59.8 | 223/553 | 0.3 |
+| Public History Review | 1037-9851 | 1833-4989 | HISTORY | ESCI | Q2 | 59.8 | 223/553 | 0.3 |
+| Public Integrity | 1099-9922 | 1558-0989 | PUBLIC ADMINISTRATION | ESCI | Q3 | 38.7 | 60/97 | 1.4 |
+| Public Law Review | 1034-3024 | 1034-3024 | LAW | ESCI | Q3 | 45.0 | 244/443 | 0.5 |
+| Public Library Quarterly | 0161-6846 | 1541-1540 | INFORMATION SCIENCE &amp; LIBRARY SCIENCE | ESCI | Q2 | 56.1 | 76/172 | 1.8 |
+| Public Management Review | 1471-9037 | 1471-9045 | MANAGEMENT | SSCI | Q1 | 76.6 | 100/426 | 5.2 |
+| Public Management Review | 1471-9037 | 1471-9045 | PUBLIC ADMINISTRATION | SSCI | Q1 | 92.3 | 8/97 | 5.2 |
+| PUBLIC MONEY &amp; MANAGEMENT | 0954-0962 | 1467-9302 | BUSINESS, FINANCE | SSCI | Q2 | 64.0 | 88/243 | 2.6 |
+| PUBLIC MONEY &amp; MANAGEMENT | 0954-0962 | 1467-9302 | PUBLIC ADMINISTRATION | SSCI | Q2 | 64.4 | 35/97 | 2.6 |
+| PUBLIC OPINION QUARTERLY | 0033-362X | 1537-5331 | COMMUNICATION | SSCI | Q1 | 93.6 | 15/227 | 4.6 |
+| PUBLIC OPINION QUARTERLY | 0033-362X | 1537-5331 | POLITICAL SCIENCE | SSCI | Q1 | 94.1 | 20/332 | 4.6 |
+| PUBLIC OPINION QUARTERLY | 0033-362X | 1537-5331 | SOCIAL SCIENCES, INTERDISCIPLINARY | SSCI | Q1 | 96.2 | 11/275 | 4.6 |
+| Public Organization Review | 1566-7170 | 1573-7098 | PUBLIC ADMINISTRATION | ESCI | Q3 | 38.7 | 60/97 | 1.4 |
+| Public Performance &amp; Management Review | 1530-9576 | 1557-9271 | PUBLIC ADMINISTRATION | SSCI | Q1 | 82.0 | 18/97 | 3.9 |
+| PUBLIC PERSONNEL MANAGEMENT | 0091-0260 | 1945-7421 | INDUSTRIAL RELATIONS &amp; LABOR | SSCI | Q2 | 75.0 | 14/54 | 3.2 |
+| PUBLIC PERSONNEL MANAGEMENT | 0091-0260 | 1945-7421 | PUBLIC ADMINISTRATION | SSCI | Q2 | 74.7 | 25/97 | 3.2 |
+| Public Policy and Administration | 0952-0767 | 1749-4192 | PUBLIC ADMINISTRATION | SSCI | Q1 | 95.4 | 5/97 | 5.5 |
+| Public Relations Inquiry | 2046-147X | 2046-1488 | COMMUNICATION | ESCI | Q1 | 80.0 | 46/227 | 2.7 |
+| PUBLIC RELATIONS REVIEW | 0363-8111 | 1873-4537 | BUSINESS | SSCI | Q2 | 64.2 | 116/323 | 4.4 |
+| PUBLIC RELATIONS REVIEW | 0363-8111 | 1873-4537 | COMMUNICATION | SSCI | Q1 | 92.7 | 17/227 | 4.4 |
+| Public Sector Economics | N/A | 2459-8860 | ECONOMICS | ESCI | Q4 | 20.5 | 498/626 | 0.6 |
+| Public Sector Economics | N/A | 2459-8860 | PUBLIC ADMINISTRATION | ESCI | Q4 | 22.2 | 76/97 | 0.6 |
+| Public Transport | 1866-749X | 1613-7159 | TRANSPORTATION SCIENCE &amp; TECHNOLOGY | ESCI | Q2 | 50.6 | 40/80 | 3.2 |
+| PUBLIC UNDERSTANDING OF SCIENCE | 0963-6625 | 1361-6609 | COMMUNICATION | SSCI | Q1 | 91.4 | 20/227 | 4.3 |
+| PUBLIC UNDERSTANDING OF SCIENCE | 0963-6625 | 1361-6609 | HISTORY &amp; PHILOSOPHY OF SCIENCE | AHCI, SSCI | Q1 | 98.6 | 2/111 | 4.3 |
+| Public Works Management &amp; Policy | 1087-724X | 1552-7549 | PUBLIC ADMINISTRATION | ESCI | Q3 | 46.9 | 52/97 | 1.9 |
+| Public-Art Culture Ideas | 0845-4450 | 2048-6928 | ART | ESCI | N/A | N/A | N/A | 0.1 |
+| Publicacion Electronica de la Asociacion Paleontologica Argentina | N/A | 2469-0228 | PALEONTOLOGY | ESCI | Q4 | 21.6 | 46/58 | 0.9 |
+| PUBLICACIONS MATEMATIQUES | 0214-1493 | 0214-1493 | MATHEMATICS | SCIE | Q3 | 47.5 | 259/492 | 0.7 |
+| PUBLICATIONES MATHEMATICAE DEBRECEN | 0033-3883 | 2064-2849 | MATHEMATICS | SCIE | Q3 | 26.5 | 362/492 | 0.5 |
+| Publications | N/A | 2304-6775 | INFORMATION SCIENCE &amp; LIBRARY SCIENCE | ESCI | Q1 | 75.3 | 43/172 | 3.4 |
+| Publications de l Institut Mathematique-Beograd | 0350-1302 | 0350-1302 | MATHEMATICS | ESCI | Q3 | 26.5 | 362/492 | 0.5 |
+| Publications de l Institut Mathematique-Beograd | 0350-1302 | 0350-1302 | MATHEMATICS, APPLIED | ESCI | Q4 | 12.0 | 304/345 | 0.5 |
+| Publications Mathematiques de l IHES | 0073-8301 | 1618-1913 | MATHEMATICS | SCIE | Q1 | 98.1 | 10/492 | 3.3 |
+| PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF AUSTRALIA | 1323-3580 | 1448-6083 | ASTRONOMY &amp; ASTROPHYSICS | SCIE | Q2 | 73.8 | 23/86 | 4.0 |
+| PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF JAPAN | 0004-6264 | 2053-051X | ASTRONOMY &amp; ASTROPHYSICS | SCIE | Q2 | 59.9 | 35/86 | 2.7 |
+| PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF THE PACIFIC | 0004-6280 | 1538-3873 | ASTRONOMY &amp; ASTROPHYSICS | SCIE | Q1 | 86.6 | 12/86 | 6.8 |
+| Publications of the English Goethe Society | 0959-3683 | 1749-6284 | LITERATURE, GERMAN, DUTCH, SCANDINAVIAN | AHCI | N/A | N/A | N/A | 0.1 |
+| PUBLICATIONS OF THE RESEARCH INSTITUTE FOR MATHEMATICAL SCIENCES | 0034-5318 | 1663-4926 | MATHEMATICS | SCIE | Q3 | 26.5 | 362/492 | 0.5 |
+| PUBLISHING HISTORY | 0309-2445 | 0309-2445 | HISTORY | AHCI | Q3 | 47.1 | 293/553 | 0.2 |
+| PUBLISHING RESEARCH QUARTERLY | 1053-8801 | 1936-4792 | INFORMATION SCIENCE &amp; LIBRARY SCIENCE | ESCI | Q3 | 46.8 | 92/172 | 1.3 |
+| PUBLIUS-THE JOURNAL OF FEDERALISM | 0048-5950 | 1747-7107 | POLITICAL SCIENCE | SSCI | Q1 | 77.0 | 77/332 | 2.5 |
+| Puerto Rico Health Sciences Journal | 0738-0658 | 2373-6011 | PUBLIC, ENVIRONMENTAL &amp; OCCUPATIONAL HEALTH | SCIE | Q4 | 2.4 | 433/443 | 0.3 |
+| Pulmonary Circulation | 2045-8932 | 2045-8940 | CARDIAC &amp; CARDIOVASCULAR SYSTEMS | SCIE | Q2 | 50.8 | 117/237 | 2.4 |
+| Pulmonary Circulation | 2045-8932 | 2045-8940 | RESPIRATORY SYSTEM | SCIE | Q3 | 47.2 | 57/107 | 2.4 |
+| Pulmonary Medicine | 2090-1836 | 2090-1844 | RESPIRATORY SYSTEM | ESCI | Q3 | 32.2 | 73/107 | 1.9 |
+| PULMONARY PHARMACOLOGY &amp; THERAPEUTICS | 1094-5539 | N/A | PHARMACOLOGY &amp; PHARMACY | SCIE | Q2 | 67.6 | 116/356 | 3.8 |
+| PULMONARY PHARMACOLOGY &amp; THERAPEUTICS | 1094-5539 | N/A | RESPIRATORY SYSTEM | SCIE | Q2 | 74.3 | 28/107 | 3.8 |
+| Pulmonary Therapy | 2364-1754 | 2364-1746 | RESPIRATORY SYSTEM | ESCI | Q2 | 66.8 | 36/107 | 3.4 |
+| Pulmonology | 2531-0429 | 2531-0437 | RESPIRATORY SYSTEM | SCIE | Q1 | 85.5 | 16/107 | 5.3 |
+| PULP &amp; PAPER-CANADA | 0316-4004 | 1923-3515 | MATERIALS SCIENCE, PAPER &amp; WOOD | SCIE | Q4 | 10.4 | 22/24 | 0.2 |
+| Pulse | 2235-8676 | 2235-8668 | PERIPHERAL VASCULAR DISEASE | ESCI | Q2 | 73.5 | 27/100 | 3.4 |
+| PUNISHMENT &amp; SOCIETY-INTERNATIONAL JOURNAL OF PENOLOGY | 1462-4745 | 1741-3095 | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q2 | 63.3 | 42/113 | 1.8 |
+| Punjab University Journal of Mathematics | N/A | 1016-2526 | MATHEMATICS | ESCI | Q2 | 63.7 | 179/492 | 0.9 |
+| Punto Genero | 0719-0417 | 0719-0417 | SOCIAL ISSUES | ESCI | Q4 | 3.5 | 70/72 | 0.1 |
+| Pure and Applied Analysis | 2578-5893 | 2578-5885 | MATHEMATICS | ESCI | Q1 | 91.2 | 44/492 | 1.8 |
+| Pure and Applied Analysis | 2578-5893 | 2578-5885 | MATHEMATICS, APPLIED | ESCI | Q2 | 74.3 | 89/345 | 1.8 |
+| PURE AND APPLIED CHEMISTRY | 0033-4545 | 1365-3075 | CHEMISTRY, MULTIDISCIPLINARY | SCIE | Q3 | 30.2 | 175/250 | 1.7 |
+| PURE AND APPLIED GEOPHYSICS | 0033-4553 | 1420-9136 | GEOCHEMISTRY &amp; GEOPHYSICS | SCIE | Q2 | 51.0 | 51/103 | 2.1 |
+| Pure and Applied Mathematics Quarterly | 1558-8599 | 1558-8602 | MATHEMATICS | SCIE | Q2 | 63.7 | 179/492 | 0.9 |
+| Pure and Applied Mathematics Quarterly | 1558-8599 | 1558-8602 | MATHEMATICS, APPLIED | SCIE | Q3 | 34.9 | 225/345 | 0.9 |
+| Purinergic Signalling | 1573-9538 | 1573-9546 | NEUROSCIENCES | SCIE | Q3 | 33.5 | 220/330 | 2.5 |
+| Pythagoras | 1012-2346 | 2223-7895 | EDUCATION, SCIENTIFIC DISCIPLINES | ESCI | Q4 | 18.5 | 73/89 | 0.6 |

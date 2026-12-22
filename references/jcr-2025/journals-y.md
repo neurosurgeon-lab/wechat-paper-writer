@@ -1,0 +1,60 @@
+# JCR 2025：Y
+
+[返回索引](README.md)
+
+## Journals
+
+| Journal name | Abbreviated journal | ISSN | eISSN | Editions | 2025 JIF | JIF quartile | JIF percentile | JIF rank |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| YAKUGAKU ZASSHI-JOURNAL OF THE PHARMACEUTICAL SOCIETY OF JAPAN | YAKUGAKU ZASSHI | 0031-6903 | 1347-5231 | SCIE | 0.4 | Q4 | 2.4 | 348/356 |
+| YALE FRENCH STUDIES | YALE FR STUD | 0044-0078 | 2325-8691 | AHCI | 0.6 | N/A | N/A | N/A |
+| YALE JOURNAL OF BIOLOGY AND MEDICINE | YALE J BIOL MED | 0044-0086 | 1551-4056 | SCIE | 4.8 | Q1 | 84.4 | 17/106 |
+| Yale Journal on Regulation | YALE J REGUL | 0741-9457 | 2376-5925 | SSCI | 3.1 | Q1 | 96.0 | 18/443 |
+| YALE LAW JOURNAL | YALE LAW J | 0044-0094 | 1939-8611 | SSCI | 5.4 | Q1 | 99.4 | 3/443 |
+| YALE REVIEW | YALE REV | 0044-0124 | 1467-9736 | AHCI | 0.2 | N/A | N/A | N/A |
+| Yazyk i Kultura-Language and Culture | YAZYK KULT | 1999-6195 | 2311-3235 | ESCI | 0.3 | N/A | N/A | N/A |
+| Yearbook of Phraseology | YEARB PHRASEOL | 1868-632X | 1868-6338 | ESCI | 0.3 | N/A | N/A | N/A |
+| YEAST | YEAST | 0749-503X | 1097-0061 | SCIE | 2.2 | Q3 | 31.8 | 23/33 |
+| YONAGO ACTA MEDICA | YONAGO ACTA MED | 0513-5710 | 1346-8049 | SCIE | 1.0 | Q4 | 19.1 | 155/191 |
+| YONSEI MEDICAL JOURNAL | YONSEI MED J | 0513-5796 | 1976-2437 | SCIE | 3.1 | Q1 | 79.0 | 71/336 |
+| Yorkshire Archaeological Journal | YORKS ARCHAEOL J | 0084-4276 | 2045-0664 | ESCI | 0.1 | N/A | N/A | N/A |
+| Young | YOUNG | 1103-3088 | 1741-3222 | SSCI | 1.2 | Q2 | 55.5 | 123/275 |
+| Young Consumers | YOUNG CONSUM | 1758-7212 | 1747-3616 | ESCI | 6.0 | Q1 | 78.2 | 71/323 |
+| Youth | YOUTH-BASEL | N/A | 2673-995X | ESCI | 1.6 | Q2 | 67.1 | 91/275 |
+| YOUTH &amp; SOCIETY | YOUTH SOC | 0044-118X | 1552-8499 | SSCI | 1.9 | Q2 | 72.5 | 76/275 |
+| Youth Justice-An International Journal | YOUTH JUSTICE | 1473-2254 | 1747-6283 | SSCI | 1.6 | Q2 | 56.2 | 50/113 |
+| Youth Violence and Juvenile Justice | YOUTH VIOLENCE JUV J | 1541-2040 | 1556-9330 | SSCI | 1.4 | Q3 | 40.3 | 68/113 |
+| Yuksekogretim Dergisi | YUKSEKOGRETIM DERG | 2146-796X | 2146-7978 | ESCI | 0.4 | Q4 | 16.8 | 633/760 |
+| Yuyan Kexue-Linguistic Sciences | YUYAN KEXUE | 1671-9484 | 1671-9484 | ESCI | &lt;0.1 | N/A | N/A | N/A |
+
+## Category_Quartiles
+
+| Journal name | ISSN | eISSN | Category | Edition | JIF quartile | JIF percentile | JIF rank | 2025 JIF |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| YAKUGAKU ZASSHI-JOURNAL OF THE PHARMACEUTICAL SOCIETY OF JAPAN | 0031-6903 | 1347-5231 | PHARMACOLOGY &amp; PHARMACY | SCIE | Q4 | 2.4 | 348/356 | 0.4 |
+| YALE FRENCH STUDIES | 0044-0078 | 2325-8691 | LITERATURE, ROMANCE | AHCI | N/A | N/A | N/A | 0.6 |
+| YALE JOURNAL OF BIOLOGY AND MEDICINE | 0044-0086 | 1551-4056 | BIOLOGY | SCIE | Q1 | 84.4 | 17/106 | 4.8 |
+| Yale Journal on Regulation | 0741-9457 | 2376-5925 | LAW | SSCI | Q1 | 96.0 | 18/443 | 3.1 |
+| YALE LAW JOURNAL | 0044-0094 | 1939-8611 | LAW | SSCI | Q1 | 99.4 | 3/443 | 5.4 |
+| YALE REVIEW | 0044-0124 | 1467-9736 | LITERARY REVIEWS | AHCI | N/A | N/A | N/A | 0.2 |
+| Yazyk i Kultura-Language and Culture | 1999-6195 | 2311-3235 | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | 0.3 |
+| Yearbook of Phraseology | 1868-632X | 1868-6338 | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | 0.3 |
+| YEAST | 0749-503X | 1097-0061 | BIOCHEMISTRY &amp; MOLECULAR BIOLOGY | SCIE | Q4 | 21.5 | 258/328 | 2.2 |
+| YEAST | 0749-503X | 1097-0061 | BIOTECHNOLOGY &amp; APPLIED MICROBIOLOGY | SCIE | Q3 | 29.7 | 127/180 | 2.2 |
+| YEAST | 0749-503X | 1097-0061 | MICROBIOLOGY | SCIE | Q4 | 24.3 | 127/167 | 2.2 |
+| YEAST | 0749-503X | 1097-0061 | MYCOLOGY | SCIE | Q3 | 31.8 | 23/33 | 2.2 |
+| YONAGO ACTA MEDICA | 0513-5710 | 1346-8049 | MEDICINE, RESEARCH &amp; EXPERIMENTAL | SCIE | Q4 | 19.1 | 155/191 | 1.0 |
+| YONSEI MEDICAL JOURNAL | 0513-5796 | 1976-2437 | MEDICINE, GENERAL &amp; INTERNAL | SCIE | Q1 | 79.0 | 71/336 | 3.1 |
+| Yorkshire Archaeological Journal | 0084-4276 | 2045-0664 | ARCHAEOLOGY | ESCI | N/A | N/A | N/A | 0.1 |
+| Young | 1103-3088 | 1741-3222 | SOCIAL SCIENCES, INTERDISCIPLINARY | SSCI | Q2 | 55.5 | 123/275 | 1.2 |
+| Young | 1103-3088 | 1741-3222 | SOCIOLOGY | SSCI | Q3 | 38.5 | 137/222 | 1.2 |
+| Young Consumers | 1758-7212 | 1747-3616 | BUSINESS | ESCI | Q1 | 78.2 | 71/323 | 6.0 |
+| Youth | N/A | 2673-995X | FAMILY STUDIES | ESCI | Q2 | 58.3 | 28/66 | 1.6 |
+| Youth | N/A | 2673-995X | SOCIAL SCIENCES, INTERDISCIPLINARY | ESCI | Q2 | 67.1 | 91/275 | 1.6 |
+| YOUTH &amp; SOCIETY | 0044-118X | 1552-8499 | SOCIAL ISSUES | SSCI | Q2 | 57.6 | 31/72 | 1.9 |
+| YOUTH &amp; SOCIETY | 0044-118X | 1552-8499 | SOCIAL SCIENCES, INTERDISCIPLINARY | SSCI | Q2 | 72.5 | 76/275 | 1.9 |
+| YOUTH &amp; SOCIETY | 0044-118X | 1552-8499 | SOCIOLOGY | SSCI | Q2 | 63.7 | 81/222 | 1.9 |
+| Youth Justice-An International Journal | 1473-2254 | 1747-6283 | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q2 | 56.2 | 50/113 | 1.6 |
+| Youth Violence and Juvenile Justice | 1541-2040 | 1556-9330 | CRIMINOLOGY &amp; PENOLOGY | SSCI | Q3 | 40.3 | 68/113 | 1.4 |
+| Yuksekogretim Dergisi | 2146-796X | 2146-7978 | EDUCATION &amp; EDUCATIONAL RESEARCH | ESCI | Q4 | 16.8 | 633/760 | 0.4 |
+| Yuyan Kexue-Linguistic Sciences | 1671-9484 | 1671-9484 | LANGUAGE &amp; LINGUISTICS | ESCI | N/A | N/A | N/A | &lt;0.1 |
